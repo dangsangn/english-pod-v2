@@ -16,7 +16,9 @@ import LeechBadge from './LeechBadge'
 import StageBadge from './StageBadge'
 
 const SWIPE_THRESHOLD = 100 // px of horizontal drag that counts as an answer
-const TAP_SLOP = 6 // px of movement still treated as a tap
+// px of movement still treated as a tap. A finger drifts several px during a
+// tap; at 6 px, taps on a revealed card often counted as aborted swipes.
+const TAP_SLOP = 12
 const MAX_TILT = 15 // deg; the tilt follows the drag but must not spin the card
 
 /** The two answers a flashcard gives by itself. */
@@ -66,7 +68,9 @@ export default function Flashcard({
 
   const onPointerMove = (e: PointerEvent<HTMLDivElement>) => {
     if (start.current === null || !canSwipe) return
-    setDx(e.clientX - start.current)
+    // Within the tap slop the card stays put, so a tap doesn't wiggle it.
+    const moved = e.clientX - start.current
+    setDx(Math.abs(moved) < TAP_SLOP ? 0 : moved)
   }
 
   const onPointerUp = (e: PointerEvent<HTMLDivElement>) => {
@@ -118,9 +122,12 @@ export default function Flashcard({
       onPointerCancel={onPointerCancel}
     >
       <div className='absolute inset-0 perspective-[1400px]'>
+        {/* will-change: each new card is a fresh element, so without it the
+            first flip has to build its layers (and paint both faces, shadows
+            included) at the moment of the tap. */}
         <div
           className={classNames(
-            'relative w-full h-full transform-3d transition-transform duration-500 ease-[cubic-bezier(.2,.8,.2,1)]',
+            'relative w-full h-full transform-3d will-change-transform transition-transform duration-500 ease-[cubic-bezier(.2,.8,.2,1)]',
             flipped && 'rotate-y-180',
           )}
         >
