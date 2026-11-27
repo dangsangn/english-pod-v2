@@ -4,7 +4,7 @@ import useSWR from 'swr'
 import { Eye, EyeOff } from 'lucide-react'
 import { decorateVocab, normalizeText } from '../lib/vocabulary'
 import { addLineTranslateButtons } from '../lib/lineTranslate'
-import { speak } from '../lib/speech'
+import { speakWord } from '../lib/speech'
 import { highlightVocab } from '../lib/highlightVocab'
 import { isLeech, stageOf } from '../lib/srs'
 import { useSrs } from '../lib/srsStore'
@@ -123,7 +123,7 @@ const Transcript = ({ episode }: { episode: Episode }) => {
       if (mark === activeButtonRef.current) return closeLookup()
       const entry = vocab?.find((v) => v.word === mark.dataset.word)
       if (!entry) return
-      speak(entry.word)
+      speakWord(entry.word)
       openLookup({ kind: 'word', target: { entry, rect: mark.getBoundingClientRect() } }, mark)
       return
     }
@@ -133,7 +133,7 @@ const Transcript = ({ episode }: { episode: Episode }) => {
     const vocabWord = target.closest<HTMLElement>('.word')
     if (vocabWord) {
       const text = vocabWord.dataset.speak || vocabWord.textContent?.trim()
-      if (text) speak(text)
+      if (text) speakWord(text)
       return
     }
 

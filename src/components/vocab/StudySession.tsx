@@ -11,7 +11,7 @@ import {
   synonymsOf,
   useExamples,
 } from '../../lib/examples'
-import { speak } from '../../lib/speech'
+import { speakWord } from '../../lib/speech'
 import { useNow } from '../../lib/hooks'
 import Flashcard from './Flashcard'
 import SessionHeader from './SessionHeader'
@@ -54,7 +54,7 @@ export default function StudySession({ episodeId, episode, lessonStep, onExit }:
   const word = card?.word
 
   useEffect(() => {
-    if (autoSpeak && word) speak(word)
+    if (autoSpeak && word) speakWord(word)
   }, [turn, word, autoSpeak])
 
   // From the lesson bar: running the queue out with at least one answer completes the step.

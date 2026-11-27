@@ -1,5 +1,5 @@
 import { Volume2 } from 'lucide-react'
-import { speak } from '../../lib/speech'
+import { speakWord } from '../../lib/speech'
 import type { RelatedWord } from '../../types'
 
 /**
@@ -22,7 +22,7 @@ export default function RelatedList({ label, items }: { label: string; items: Re
               )}
               <button
                 type='button'
-                onClick={() => speak(item.en)}
+                onClick={() => speakWord(item.en)}
                 title='Nghe phát âm'
                 aria-label={`Nghe phát âm ${item.en}`}
                 className='-my-1 p-1 rounded-full text-zinc-400 hover:text-emerald-600 hover:bg-black/5 dark:hover:bg-white/10'

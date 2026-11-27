@@ -4,7 +4,7 @@ import classNames from 'classnames'
 import type { Example } from '../../lib/examples'
 import { meaningOf } from '../../lib/quiz'
 import type { StoredCard } from '../../lib/srsStore'
-import { speak } from '../../lib/speech'
+import { speakWord } from '../../lib/speech'
 import ExampleSentence from './ExampleSentence'
 import { ContinueButton, QuestionCard } from './QuestionParts'
 
@@ -50,7 +50,7 @@ export default function ChoiceQuestion({
   const correct = picked === answerIndex
 
   useEffect(() => {
-    if (listen || autoSpeak) speak(card.word)
+    if (listen || autoSpeak) speakWord(card.word)
   }, [card.word, listen, autoSpeak])
 
   const pick = (i: number) => {
@@ -79,7 +79,7 @@ export default function ChoiceQuestion({
     return () => window.removeEventListener('keydown', onKey)
   })
 
-  const say = () => speak(card.word)
+  const say = () => speakWord(card.word)
   const meaning = meaningOf(card)
 
   return (

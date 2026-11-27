@@ -9,7 +9,7 @@ import type { StoredCard, Summary } from '../../lib/srsStore'
 import type { Episode } from '../../types'
 import { coreDeckName } from '../../lib/coreDecks'
 import { collocationsOf, exampleOf, synonymsOf, useExamples } from '../../lib/examples'
-import { speak } from '../../lib/speech'
+import { speakWord } from '../../lib/speech'
 import { STAGES } from './stages'
 import ExampleSentence from './ExampleSentence'
 import RelatedList from './RelatedList'
@@ -294,7 +294,7 @@ function WordRow({ card, now, open, onToggle, onOpenEpisode }: WordRowProps) {
       <div className='flex items-start gap-3 p-3'>
         <button
           type='button'
-          onClick={() => speak(card.word)}
+          onClick={() => speakWord(card.word)}
           title='Nghe phát âm'
           className='w-9 h-9 mt-0.5 flex-none rounded-full flex items-center justify-center bg-rose-50 text-rose-500 hover:bg-rose-100 dark:bg-rose-500/10 dark:text-rose-300 dark:hover:bg-rose-500/20'
         >

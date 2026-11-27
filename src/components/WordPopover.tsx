@@ -2,7 +2,7 @@ import type { RefObject } from 'react'
 import { Volume2, X } from 'lucide-react'
 import { cardId, isLeech, stageOf } from '../lib/srs'
 import { useSrs } from '../lib/srsStore'
-import { speak } from '../lib/speech'
+import { speakWord } from '../lib/speech'
 import FloatingCard from './FloatingCard'
 import LeechBadge from './vocab/LeechBadge'
 import StageBadge from './vocab/StageBadge'
@@ -49,7 +49,7 @@ export default function WordPopover({ target, anchor, onClose }: WordPopoverProp
         </div>
         <button
           type='button'
-          onClick={() => speak(word)}
+          onClick={() => speakWord(word)}
           title='Nghe từ'
           aria-label='Nghe từ'
           className='p-2 rounded-full text-zinc-500 hover:bg-zinc-100 dark:text-zinc-300 dark:hover:bg-zinc-800'

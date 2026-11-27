@@ -5,7 +5,7 @@ import classNames from 'classnames'
 import { isLeech, stageOf } from '../../lib/srs'
 import type { RelatedWord } from '../../types'
 import type { StoredCard } from '../../lib/srsStore'
-import { speak } from '../../lib/speech'
+import { speakWord } from '../../lib/speech'
 import { STAGE_BY_KEY } from './stages'
 import type { StageStyle } from './stages'
 import type { Example } from '../../lib/examples'
@@ -105,7 +105,7 @@ export default function Flashcard({
     setDx(0)
   }
 
-  const say = () => speak(card.word)
+  const say = () => speakWord(card.word)
 
   const lean = Math.min(1, Math.abs(dx) / SWIPE_THRESHOLD)
 

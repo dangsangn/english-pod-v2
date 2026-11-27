@@ -6,7 +6,7 @@ import { checkSpelling, lettersOf, maskWord, meaningOf } from '../../lib/quiz'
 import type { SpellToken } from '../../lib/quiz'
 import type { StoredCard } from '../../lib/srsStore'
 import type { Example } from '../../lib/examples'
-import { speak } from '../../lib/speech'
+import { speak, speakWord } from '../../lib/speech'
 import ExampleSentence from './ExampleSentence'
 import { ContinueButton, QuestionCard } from './QuestionParts'
 
@@ -85,7 +85,8 @@ export default function SpellQuestion({
 
   const finish = (outcome: 'right' | 'wrong') => {
     setResult(outcome)
-    speak(spoken ?? card.word)
+    if (spoken) speak(spoken)
+    else speakWord(card.word)
   }
 
   const check = () => {
@@ -200,7 +201,7 @@ export default function SpellQuestion({
             {card.ipa && <span className='text-zinc-400 dark:text-zinc-500'>/{card.ipa}/</span>}
             <button
               type='button'
-              onClick={() => speak(card.word)}
+              onClick={() => speakWord(card.word)}
               title='Nghe phát âm'
               aria-label='Nghe phát âm'
               className='p-1.5 rounded-full text-zinc-500 hover:bg-black/5 dark:text-zinc-400 dark:hover:bg-white/10'

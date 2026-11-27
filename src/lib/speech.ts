@@ -22,7 +22,8 @@
 //    words are being spoken. Starting that clip takes a moment, so it keeps
 //    running for a few seconds after a word: the next tap speaks at once.
 
-import { pickVoice as bestVoice } from './voices.ts'
+import { pickVoice } from './voices.ts'
+import { normalizeText } from './vocabulary.ts'
 
 const synth = typeof window !== 'undefined' ? window.speechSynthesis : undefined
 
@@ -35,16 +36,17 @@ const IS_IOS =
     // iPadOS reports itself as a Mac.
     (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1))
 
-let englishVoice: SpeechSynthesisVoice | null = null
+let voices: SpeechSynthesisVoice[] = []
 
-function pickVoice() {
-  englishVoice = bestVoice(synth?.getVoices() ?? [])
+function refreshVoices() {
+  voices = synth?.getVoices() ?? []
+  return voices
 }
 
 if (synth) {
-  pickVoice()
+  refreshVoices()
   // Voices load asynchronously (always on Chrome, sometimes on iOS).
-  synth.addEventListener?.('voiceschanged', pickVoice)
+  synth.addEventListener?.('voiceschanged', refreshVoices)
 }
 
 // ------------------------------------------------------------ (4) silent switch
@@ -150,17 +152,49 @@ function holdPlaybackSession(utterance: SpeechSynthesisUtterance): Promise<void>
 // iOS garbage-collects an utterance that nothing references, cutting it off.
 let current: SpeechSynthesisUtterance | null = null
 
+const VOICE_ERRORS = new Set<SpeechSynthesisErrorCode>([
+  'network',
+  'synthesis-unavailable',
+  'synthesis-failed',
+  'voice-unavailable',
+])
+
+function applyVoice(utterance: SpeechSynthesisUtterance, voice: SpeechSynthesisVoice | null) {
+  utterance.lang = voice?.lang || 'en-US'
+  if (voice) utterance.voice = voice
+}
+
+/** Read a headword or phrase at the selected voice's natural pace. */
+export function speakWord(text: string | null | undefined) {
+  // Parentheses mark a slot in entries such as "ask (someone) out".
+  const word = normalizeText(text).replace(/\((some(?:one|body|thing)(?:['’]s)?)\)/gi, '$1')
+  speak(word, { rate: 1 })
+}
+
 /**
- * Read English aloud, a touch slower than normal for learners: slower still
- * drags the voice and sounds less natural. `rate` overrides the speed
- * (dictation offers a slow one).
+ * Read sentences a little slower for learners. Dictation can set its own rate.
  */
 export function speak(text: string | null | undefined, { rate = 0.9 }: { rate?: number } = {}) {
   if (!text || !synth) return
+  const available = voices.length ? voices : refreshVoices()
+  playUtterance(
+    text,
+    rate,
+    pickVoice(available),
+    pickVoice(available.filter((voice) => voice.localService)),
+  )
+}
+
+function playUtterance(
+  text: string,
+  rate: number,
+  voice: SpeechSynthesisVoice | null,
+  fallback: SpeechSynthesisVoice | null = null,
+) {
+  if (!synth) return
   const utterance = new SpeechSynthesisUtterance(text)
-  utterance.lang = 'en-US'
   utterance.rate = rate
-  if (englishVoice) utterance.voice = englishVoice
+  applyVoice(utterance, voice)
   current = utterance
 
   // A paused engine (iOS after the tab was backgrounded) ignores new speech.
@@ -169,7 +203,16 @@ export function speak(text: string | null | undefined, { rate = 0.9 }: { rate?: 
   const wasBusy = synth.speaking || synth.pending
   if (wasBusy) synth.cancel()
 
-  holdPlaybackSession(utterance).then(() => {
+  const sessionReady = holdPlaybackSession(utterance)
+  if (voice && fallback && fallback !== voice) {
+    utterance.addEventListener('error', (event) => {
+      if (current === utterance && VOICE_ERRORS.has(event.error)) {
+        playUtterance(text, rate, fallback)
+      }
+    })
+  }
+
+  sessionReady.then(() => {
     if (current !== utterance) return // a newer word took over meanwhile
     if (wasBusy && IS_IOS) {
       // See (2) above. Speech is already unlocked if something was playing, so
@@ -211,7 +254,7 @@ export function unlockOnFirstGesture() {
     // the first real word the wait.
     const silent = new SpeechSynthesisUtterance(' ')
     silent.volume = 0
-    if (englishVoice) silent.voice = englishVoice
+    applyVoice(silent, pickVoice(voices.length ? voices : refreshVoices()))
     synth.speak(silent)
   }
   for (const type of EVENTS) window.addEventListener(type, unlock, true)

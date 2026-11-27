@@ -13,9 +13,8 @@ export type VoiceInfo = Pick<SpeechSynthesisVoice, 'name' | 'lang' | 'localServi
 const ROBOTIC =
   /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Kathy|Ralph|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/i
 
-// Voices that sound natural out of the box, across Apple, Google and Microsoft,
-// best first: the order breaks ties.
-const NATURAL = [
+// Known standard voices. Explicit quality labels take priority over this list.
+const CLEAR_STANDARD = [
   'Samantha',
   'Ava',
   'Allison',
@@ -27,29 +26,29 @@ const NATURAL = [
   'Joelle',
   'Noelle',
   'Nicky',
-  'Microsoft Aria',
-  'Microsoft Jenny',
-  'Microsoft Guy',
   'Google US English',
 ]
 
-function naturalBonus(name: string): number {
-  const i = NATURAL.findIndex((n) => name === n || name.startsWith(`${n} `))
-  return i === -1 ? 0 : 30 + (NATURAL.length - i) / NATURAL.length
-}
-
 function score(voice: VoiceInfo): number {
-  if (!/^en[-_]/i.test(voice.lang)) return -Infinity
-  if (ROBOTIC.test(voice.name)) return -100
-  let s = 0
-  if (/\bpremium\b/i.test(voice.name)) s += 60
-  else if (/\b(enhanced|neural|natural)\b/i.test(voice.name)) s += 50
-  s += naturalBonus(voice.name)
-  if (/^en[-_]US$/i.test(voice.lang)) s += 20
-  // A local voice starts at once; a network one (Chrome's Google voices) waits
-  // for a round trip, so it only wins on quality.
-  if (voice.localService) s += 5
-  return s
+  if (!/^en(?:[-_]|$)/i.test(voice.lang)) return -Infinity
+
+  // The vocabulary's IPA uses American English. Match that accent among
+  // high-quality voices, then favor neural or Premium over Enhanced.
+  const accent = /^en[-_]US(?:[-_]|$)/i.test(voice.lang) ? 20 : 0
+  const local = voice.localService ? 5 : 0
+  const name = voice.name.trim()
+  if (ROBOTIC.test(name)) return -100 + accent + local
+
+  if (/\b(premium|neural|natural)\b/i.test(name)) return 70 + accent + local
+  if (/\benhanced\b/i.test(name)) return 60 + accent + local
+  if (/\bcompact\b/i.test(name)) return accent + local
+
+  const standard = CLEAR_STANDARD.findIndex(
+    (known) => name === known || name.startsWith(`${known} `),
+  )
+  const quality =
+    standard === -1 ? 0 : 30 + (CLEAR_STANDARD.length - standard) / CLEAR_STANDARD.length
+  return quality + accent + local
 }
 
 /** The best English voice among `voices`, or null when there is none. */
