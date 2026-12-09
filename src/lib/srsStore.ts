@@ -25,7 +25,7 @@ import {
 } from './srs.ts'
 import type { Card, CardContent, CardState, Rating, Stage } from './srs'
 import { uuid } from './uuid.ts'
-import { isCoreDeck, vocabFile } from './coreDecks.ts'
+import { isCoreDeck, isCoreStudyWord, vocabFile } from './coreDecks.ts'
 import { hasMigratedSrs, LEGACY_SRS_KEY, openSrsPersistence } from './srsPersistence.ts'
 import type { SrsPersistence } from './srsPersistence.ts'
 
@@ -281,6 +281,11 @@ function subscribe(listener: () => void) {
 
 export function useSrs() {
   return useSyncExternalStore(subscribe, () => state)
+}
+
+/** Subscribe to a field or another snapshot that is stable between updates. */
+export function useSrsValue<T>(select: (state: SrsState) => T): T {
+  return useSyncExternalStore(subscribe, () => select(state))
 }
 
 export function getSrsState() {
@@ -544,6 +549,17 @@ export function mergeLesson(
 const lessonTime = (progress: LessonProgress) =>
   Math.max(0, ...LESSON_STEPS.map((step) => progress[step] ?? 0))
 
+/** Apply the current Top 1000 selection to existing cards without wiping their reviews. */
+export function studyCards(s: SrsState, episodeId: number | null = null): StoredCard[] {
+  return Object.values(s.cards).filter((card) => {
+    const selected = isCoreStudyWord(card.id)
+    if (episodeId !== null) {
+      return card.episodeIds.includes(episodeId) && (selected || !isCoreDeck(episodeId))
+    }
+    return selected || !card.episodeIds.length || card.episodeIds.some((id) => !isCoreDeck(id))
+  })
+}
+
 /**
  * Counts per garden stage, optionally for one episode, plus what is due and
  * what could be studied ahead of schedule (studied, but not due yet).
@@ -559,8 +575,7 @@ export function summarize(s: SrsState, now: number, episodeId: number | null = n
     ahead: 0,
     freshToday: 0,
   }
-  for (const card of Object.values(s.cards)) {
-    if (episodeId !== null && !card.episodeIds.includes(episodeId)) continue
+  for (const card of studyCards(s, episodeId)) {
     counts[stageOf(card)]++
     counts.total++
     if (isDue(card, now)) counts.due++
@@ -581,9 +596,7 @@ export function summarize(s: SrsState, now: number, episodeId: number | null = n
  * the studied cards, soonest-due first. So there is always something to study.
  */
 export function buildQueue(s: SrsState, now: number, episodeId: number | null = null): string[] {
-  const inScope = Object.values(s.cards).filter(
-    (c) => episodeId === null || c.episodeIds.includes(episodeId),
-  )
+  const inScope = studyCards(s, episodeId)
   const due = inScope.filter((c) => isDue(c, now)).sort((a, b) => a.due - b.due)
   const fresh = inScope
     .filter((c) => c.state === 'new')
@@ -613,11 +626,14 @@ export async function addDeckById(id: number): Promise<number> {
   const res = await fetch(vocabFile(id))
   if (!res.ok) throw new Error('Vocabulary missing')
   const entries: unknown = await res.json()
-  if (!Array.isArray(entries) || entries.length === 0) {
-    throw new Error('Vocabulary empty')
-  }
-  addDeck(id, entries)
-  return entries.length
+  if (!Array.isArray(entries)) throw new Error('Vocabulary missing')
+  // An older cached file can still contain the unfiltered Top 1000 entries.
+  const selected = isCoreDeck(id)
+    ? entries.filter((entry) => isCoreStudyWord(cardId(entry?.word)))
+    : entries
+  if (selected.length === 0) throw new Error('Vocabulary empty')
+  addDeck(id, selected)
+  return selected.length
 }
 
 export function addEpisodeDeck(episode: Episode): Promise<number> {

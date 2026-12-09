@@ -1505,35 +1505,6 @@
     "exEp": 144
   },
   {
-    "word": "woman",
-    "ipa": "ˈwʊmən",
-    "def": "an adult female person",
-    "vi": "phụ nữ, người đàn bà",
-    "viDef": "người trưởng thành giới nữ",
-    "ex": "Who is that woman over there?",
-    "exHit": "woman",
-    "exVi": "Người phụ nữ đằng kia là ai vậy?",
-    "syn": [
-      {
-        "en": "lady",
-        "vi": "quý bà, phụ nữ",
-        "ipa": "ˈleɪdi"
-      }
-    ],
-    "col": [
-      {
-        "en": "young woman",
-        "vi": "cô gái trẻ",
-        "ipa": "jʌŋ ˈwʊmən"
-      },
-      {
-        "en": "old woman",
-        "vi": "bà cụ",
-        "ipa": "oʊld ˈwʊmən"
-      }
-    ]
-  },
-  {
     "word": "part",
     "ipa": "pɑɹt",
     "def": "one piece of a whole",
@@ -3568,46 +3539,6 @@
         "ipa": "bʊk ə flaɪt"
       }
     ]
-  },
-  {
-    "word": "eat",
-    "ipa": "it",
-    "def": "put food in your mouth and swallow",
-    "vi": "ăn",
-    "viDef": "cho đồ ăn vào miệng và nuốt",
-    "ex": "I'm hungry, let's grab a bite to eat.",
-    "exHit": "eat",
-    "exVi": "Tớ đói rồi, mình đi kiếm gì ăn đi.",
-    "syn": [
-      {
-        "en": "have",
-        "vi": "ăn, dùng",
-        "ipa": "hæv"
-      },
-      {
-        "en": "grab a bite",
-        "vi": "ăn nhanh (thân mật)",
-        "ipa": "ɡɹæb ə baɪt"
-      }
-    ],
-    "col": [
-      {
-        "en": "eat out",
-        "vi": "đi ăn ngoài",
-        "ipa": "it aʊt"
-      },
-      {
-        "en": "something to eat",
-        "vi": "gì đó để ăn",
-        "ipa": "ˈsʌmθɪŋ tu it"
-      },
-      {
-        "en": "start eating",
-        "vi": "bắt đầu ăn",
-        "ipa": "stɑɹt ˈitɪŋ"
-      }
-    ],
-    "exEp": 200
   },
   {
     "word": "low",

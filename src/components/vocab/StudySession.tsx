@@ -3,15 +3,17 @@ import classNames from 'classnames'
 import { formatDelay, previewDelay, RATINGS, schedule } from '../../lib/srs'
 import type { Rating } from '../../lib/srs'
 import { buildQueue, markLesson, rateCard, useSrs } from '../../lib/srsStore'
+import type { StoredCard } from '../../lib/srsStore'
 import { coreDeckName, isCoreDeck } from '../../lib/coreDecks'
 import {
   collocationsOf,
-  episodeIdsOf,
   exampleOf,
+  loadExamples,
   synonymsOf,
   useExamples,
 } from '../../lib/examples'
 import { speakWord } from '../../lib/speech'
+import { prefetchFlashcardArt } from '../../lib/flashcardArt'
 import { useNow } from '../../lib/hooks'
 import Flashcard from './Flashcard'
 import SessionHeader from './SessionHeader'
@@ -26,14 +28,7 @@ const REQUEUE_GAP = 3
 
 export default function StudySession({ episodeId, episode, lessonStep, onExit }: SessionProps) {
   const srs = useSrs()
-  const now = useNow()
-  const [start] = useState(() => {
-    const queue = buildQueue(srs, Date.now(), episodeId)
-    return { queue, episodeIds: episodeIdsOf(queue.map((id) => srs.cards[id])) }
-  })
-  const [queue, setQueue] = useState(start.queue)
-  // Cards show at once; their example sentences appear when the files arrive.
-  const examplesReady = useExamples(start.episodeIds)
+  const [queue, setQueue] = useState(() => buildQueue(srs, Date.now(), episodeId))
   // `flipped` is which face is showing; `revealed` is whether the meaning has
   // been seen at all. The card can be turned back and forth freely, and the
   // rating buttons stay available once the answer has been revealed.
@@ -50,12 +45,22 @@ export default function StudySession({ episodeId, episode, lessonStep, onExit }:
   }))
 
   const card = queue.length ? srs.cards[queue[0]] : null
+  const upcoming = srs.cards[queue[1]]
+  // Keep the first card usable while its own example and related words load.
+  const examplesReady = useExamples(card?.episodeIds ?? [])
   const autoSpeak = srs.settings.autoSpeak
   const word = card?.word
 
   useEffect(() => {
     if (autoSpeak && word) speakWord(word)
   }, [turn, word, autoSpeak])
+
+  useEffect(() => {
+    if (revealed && upcoming) {
+      void loadExamples(upcoming.episodeIds)
+      return prefetchFlashcardArt(upcoming.word, upcoming.def)
+    }
+  }, [revealed, upcoming])
 
   // From the lesson bar: running the queue out with at least one answer completes the step.
   const finished = queue.length === 0
@@ -99,9 +104,9 @@ export default function StudySession({ episodeId, episode, lessonStep, onExit }:
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.target instanceof HTMLInputElement) return
-      if (e.key === ' ' || e.key === 'Enter') {
+      if ((e.key === ' ' || e.key === 'Enter') && !(e.target instanceof HTMLButtonElement)) {
         e.preventDefault()
-        flip()
+        if (!e.repeat) flip()
       } else if (e.key === 'Escape') {
         onExit()
       } else if (revealed) {
@@ -151,44 +156,76 @@ export default function StudySession({ episodeId, episode, lessonStep, onExit }:
         />
       </div>
 
-      <footer className='pb-5 sm:pb-8 pt-2'>
-        {revealed ? (
-          <div className='grid grid-cols-4 gap-2 vocab-rise-in'>
-            {RATINGS.map((rating) => {
-              const style = RATING_STYLES[rating]
-              return (
-                <button
-                  type='button'
-                  key={rating}
-                  onClick={() => rate(rating)}
-                  className={classNames(
-                    'flex flex-col items-center gap-0.5 py-3 rounded-2xl border font-semibold active:scale-95 transition',
-                    style.className,
-                  )}
-                >
-                  <span>{style.label}</span>
-                  <span className='text-[11px] font-medium opacity-75'>
-                    {formatDelay(previewDelay(card, rating, now))}
-                  </span>
-                </button>
-              )
-            })}
-          </div>
-        ) : (
-          <button
-            type='button'
-            onClick={flip}
-            className='w-full py-4 rounded-2xl bg-zinc-900 text-white dark:bg-white dark:text-zinc-900 font-bold text-base shadow-lg active:scale-[0.99] transition'
-          >
-            Hiện nghĩa
-          </button>
-        )}
-        <p className='mt-3 text-center text-xs text-zinc-400 hidden sm:block'>
-          {revealed
-            ? 'Space để lật lại · phím 1–4 để chấm · vuốt phải = Đã thuộc, vuốt trái = Chưa thuộc'
-            : 'Nhấn Space để lật thẻ'}
-        </p>
-      </footer>
+      <StudyControls card={card} revealed={revealed} onFlip={flip} onRate={rate} />
     </div>
+  )
+}
+
+function StudyControls({
+  card,
+  revealed,
+  onFlip,
+  onRate,
+}: {
+  card: StoredCard
+  revealed: boolean
+  onFlip: () => void
+  onRate: (rating: Rating) => void
+}) {
+  const now = useNow()
+
+  return (
+    <footer className='pb-5 sm:pb-8 pt-2'>
+      {/* Both controls occupy the same grid cell so revealing the ratings
+          cannot change the space available to the card during its flip. */}
+      <div className='grid'>
+        <button
+          type='button'
+          onClick={onFlip}
+          inert={revealed}
+          className={classNames(
+            'col-start-1 row-start-1 self-center w-full py-4 rounded-2xl bg-zinc-900 text-white dark:bg-white dark:text-zinc-900 font-bold text-base shadow-lg active:scale-[0.99] transition',
+            revealed && 'invisible',
+          )}
+        >
+          Hiện nghĩa
+        </button>
+        <div
+          inert={!revealed}
+          className={classNames(
+            'col-start-1 row-start-1 grid grid-cols-4 gap-2',
+            revealed ? 'vocab-rise-in' : 'invisible',
+          )}
+        >
+          {RATINGS.map((rating) => {
+            const style = RATING_STYLES[rating]
+            return (
+              <button
+                type='button'
+                key={rating}
+                onClick={() => onRate(rating)}
+                className={classNames(
+                  'flex flex-col items-center gap-0.5 py-3 rounded-2xl border font-semibold active:scale-95 transition',
+                  style.className,
+                )}
+              >
+                <span>{style.label}</span>
+                <span className='text-[11px] font-medium opacity-75'>
+                  {formatDelay(previewDelay(card, rating, now))}
+                </span>
+              </button>
+            )
+          })}
+        </div>
+      </div>
+      <div className='mt-3 hidden sm:grid text-center text-xs text-zinc-400'>
+        <p className={classNames('col-start-1 row-start-1', revealed && 'invisible')}>
+          Nhấn Space để lật thẻ
+        </p>
+        <p className={classNames('col-start-1 row-start-1', !revealed && 'invisible')}>
+          Space để lật lại · phím 1–4 để chấm · vuốt phải = Đã thuộc, vuốt trái = Chưa thuộc
+        </p>
+      </div>
+    </footer>
   )
 }

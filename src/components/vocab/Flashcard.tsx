@@ -1,7 +1,8 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { MouseEvent, PointerEvent, ReactNode, SyntheticEvent } from 'react'
 import { Check, Layers, RotateCcw, Volume2 } from 'lucide-react'
 import classNames from 'classnames'
+import { flashcardImageUrl, useFlashcardArt } from '../../lib/flashcardArt'
 import { isLeech, stageOf } from '../../lib/srs'
 import type { RelatedWord } from '../../types'
 import type { StoredCard } from '../../lib/srsStore'
@@ -20,6 +21,16 @@ const SWIPE_THRESHOLD = 100 // px of horizontal drag that counts as an answer
 // tap; at 6 px, taps on a revealed card often counted as aborted swipes.
 const TAP_SLOP = 12
 const MAX_TILT = 15 // deg; the tilt follows the drag but must not spin the card
+const SWIPE_DURATION = 180
+
+interface Drag {
+  pointerId: number
+  x: number
+  y: number
+  moved: boolean
+  offset: number
+  frame: number
+}
 
 /** The two answers a flashcard gives by itself. */
 type CardAnswer = 'good' | 'again'
@@ -52,164 +63,241 @@ export default function Flashcard({
   onFlip,
   onAnswer,
 }: FlashcardProps) {
-  const [dx, setDx] = useState(0)
-  const [flying, setFlying] = useState(false)
-  const [dragging, setDragging] = useState(false)
-  const start = useRef<number | null>(null)
+  const [failedImage, setFailedImage] = useState<string | null>(null)
+  const swipe = useRef<HTMLDivElement>(null)
+  const feedback = useRef<HTMLDivElement>(null)
+  const drag = useRef<Drag | null>(null)
+  const answerTimer = useRef<number | null>(null)
+
+  useEffect(() => {
+    return () => {
+      if (drag.current) cancelAnimationFrame(drag.current.frame)
+      if (answerTimer.current !== null) window.clearTimeout(answerTimer.current)
+    }
+  }, [])
 
   const stage = STAGE_BY_KEY[stageOf(card)]
+  const illustration = useFlashcardArt(card.word, card.def)
 
-  const onPointerDown = (e: PointerEvent<HTMLDivElement>) => {
-    if (flying) return
-    start.current = e.clientX
-    setDragging(true)
-    e.currentTarget.setPointerCapture(e.pointerId)
+  const moveCard = (offset: number, animate: boolean) => {
+    if (!swipe.current || !feedback.current) return
+    const tilt = Math.max(-MAX_TILT, Math.min(MAX_TILT, offset / 18))
+    swipe.current.style.transition = animate ? `transform ${SWIPE_DURATION}ms ease-out` : ''
+    swipe.current.style.transform = offset
+      ? `translate3d(${offset}px, 0, 0) rotate(${tilt}deg)`
+      : ''
+    feedback.current.style.opacity = String(Math.min(1, Math.abs(offset) / SWIPE_THRESHOLD))
+    if (offset) {
+      const direction = offset > 0 ? 'good' : 'again'
+      if (feedback.current.dataset.direction !== direction) {
+        feedback.current.dataset.direction = direction
+      }
+    }
   }
 
-  const onPointerMove = (e: PointerEvent<HTMLDivElement>) => {
-    if (start.current === null || !canSwipe) return
-    // Within the tap slop the card stays put, so a tap doesn't wiggle it.
-    const moved = e.clientX - start.current
-    setDx(Math.abs(moved) < TAP_SLOP ? 0 : moved)
-  }
-
-  const onPointerUp = (e: PointerEvent<HTMLDivElement>) => {
-    if (start.current === null) return
-    const moved = canSwipe ? e.clientX - start.current : 0
-    start.current = null
-    setDragging(false)
-
-    if (Math.abs(moved) < TAP_SLOP) {
-      setDx(0)
-      onFlip()
-      return
-    }
-    if (Math.abs(moved) < SWIPE_THRESHOLD) {
-      setDx(0)
-      return
-    }
-    flyOut(moved > 0 ? 'good' : 'again')
+  const endDrag = () => {
+    if (!drag.current) return
+    cancelAnimationFrame(drag.current.frame)
+    drag.current = null
   }
 
   // Let the card fly off before answering; the parent then remounts us.
   const flyOut = (rating: CardAnswer) => {
-    if (flying) return
-    setFlying(true)
-    setDx((rating === 'good' ? 1 : -1) * window.innerWidth)
-    setTimeout(() => onAnswer(rating), 180)
+    if (answerTimer.current !== null) return
+    endDrag()
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      onAnswer(rating)
+      return
+    }
+    moveCard((rating === 'good' ? 1 : -1) * window.innerWidth, true)
+    answerTimer.current = window.setTimeout(() => onAnswer(rating), SWIPE_DURATION)
   }
 
-  const onPointerCancel = () => {
-    start.current = null
-    setDragging(false)
-    setDx(0)
+  const onPointerDown = (e: PointerEvent<HTMLDivElement>) => {
+    if (!e.isPrimary || e.button !== 0 || drag.current || answerTimer.current !== null) return
+    drag.current = {
+      pointerId: e.pointerId,
+      x: e.clientX,
+      y: e.clientY,
+      moved: false,
+      offset: 0,
+      frame: 0,
+    }
+    e.currentTarget.setPointerCapture(e.pointerId)
+  }
+
+  const onPointerMove = (e: PointerEvent<HTMLDivElement>) => {
+    const active = drag.current
+    if (!active || active.pointerId !== e.pointerId) return
+    const moved = e.clientX - active.x
+    if (Math.abs(moved) >= TAP_SLOP || Math.abs(e.clientY - active.y) >= TAP_SLOP) {
+      active.moved = true
+    }
+    if (!canSwipe) return
+    const offset = Math.abs(moved) < TAP_SLOP ? 0 : moved
+    if (offset === active.offset) return
+    active.offset = offset
+    if (!active.frame) {
+      active.frame = requestAnimationFrame(() => {
+        active.frame = 0
+        moveCard(active.offset, false)
+      })
+    }
+  }
+
+  const onPointerUp = (e: PointerEvent<HTMLDivElement>) => {
+    const active = drag.current
+    if (!active || active.pointerId !== e.pointerId) return
+    const moved = e.clientX - active.x
+    endDrag()
+
+    if (!active.moved && Math.abs(moved) < TAP_SLOP && Math.abs(e.clientY - active.y) < TAP_SLOP) {
+      onFlip()
+      return
+    }
+    if (canSwipe && Math.abs(moved) >= SWIPE_THRESHOLD) {
+      flyOut(moved > 0 ? 'good' : 'again')
+    } else if (swipe.current?.style.transform) {
+      moveCard(0, true)
+    }
+  }
+
+  const onPointerCancel = (e: PointerEvent<HTMLDivElement>) => {
+    if (drag.current?.pointerId !== e.pointerId) return
+    endDrag()
+    moveCard(0, true)
   }
 
   const say = () => speakWord(card.word)
 
-  const lean = Math.min(1, Math.abs(dx) / SWIPE_THRESHOLD)
-
   return (
-    <div
-      className='relative mx-auto w-full max-w-md aspect-[3/4] max-h-[64vh] touch-pan-y select-none cursor-pointer vocab-pop-in'
-      style={{
-        transform: `translateX(${dx}px) rotate(${Math.max(-MAX_TILT, Math.min(MAX_TILT, dx / 18))}deg)`,
-        transition: dragging && !flying ? 'none' : 'transform 200ms ease-out',
-      }}
-      onPointerDown={onPointerDown}
-      onPointerMove={onPointerMove}
-      onPointerUp={onPointerUp}
-      onPointerCancel={onPointerCancel}
-    >
-      <div className='absolute inset-0 perspective-[1400px]'>
-        {/* will-change: each new card is a fresh element, so without it the
-            first flip has to build its layers (and paint both faces, shadows
-            included) at the moment of the tap. */}
+    <div className='relative mx-auto w-full max-w-md aspect-[3/4] max-h-[64vh] vocab-pop-in'>
+      <div
+        ref={swipe}
+        className='absolute inset-0 touch-pan-y select-none cursor-pointer motion-reduce:transition-none!'
+        onPointerDown={onPointerDown}
+        onPointerMove={onPointerMove}
+        onPointerUp={onPointerUp}
+        onPointerCancel={onPointerCancel}
+        onLostPointerCapture={onPointerCancel}
+      >
         <div
-          className={classNames(
-            'relative w-full h-full transform-3d will-change-transform transition-transform duration-500 ease-[cubic-bezier(.2,.8,.2,1)]',
-            flipped && 'rotate-y-180',
-          )}
-        >
-          {/* Front: the word */}
-          <Face>
-            <Badges card={card} stage={stage} />
-            <div className='flex-1 flex flex-col items-center justify-center text-center gap-3'>
-              <h2 className='text-4xl sm:text-5xl font-bold tracking-tight break-words text-emerald-600 dark:text-emerald-400'>
-                {card.word}
-              </h2>
-              {card.ipa && <p className='text-lg text-zinc-400 dark:text-zinc-500'>/{card.ipa}/</p>}
-            </div>
-            <CardActions onAnswer={flyOut} onSpeak={say} />
-            {!canSwipe && (
-              <p className='mt-2 text-center text-xs text-zinc-400'>Chạm thẻ để xem nghĩa</p>
+          aria-hidden='true'
+          className='pointer-events-none absolute inset-0 rounded-[2rem] shadow-2xl shadow-rose-900/10 dark:shadow-black/40'
+        />
+        <div className='absolute inset-0 perspective-[1400px]'>
+          <div
+            className={classNames(
+              'relative w-full h-full transform-3d will-change-transform transition-transform duration-320 ease-[cubic-bezier(.4,0,.2,1)] motion-reduce:transition-none',
+              flipped && 'rotate-y-180',
             )}
-          </Face>
-
-          {/* Back: the meaning */}
-          <Face className='rotate-y-180 p-5!'>
-            <div className='flex items-start justify-between gap-2'>
+          >
+            {/* Front: the word and its visual hint. */}
+            <Face active={!flipped}>
               <Badges card={card} stage={stage} />
-              <RelatedButton synonyms={synonyms ?? []} collocations={collocations ?? []} />
-            </div>
-            {/* min-h-0 + overflow: on a very short screen the content still
-                scrolls inside the card rather than overflowing it. */}
-            <div className='flex-1 min-h-0 overflow-y-auto flex flex-col justify-center-safe gap-2'>
-              <div className='text-center'>
-                <div className='flex items-center justify-center gap-1.5'>
-                  <h2 className='text-2xl font-bold tracking-tight break-words text-emerald-600 dark:text-emerald-400'>
-                    {card.word}
-                  </h2>
-                </div>
-                {(card.ipa || card.type) && (
-                  <p className='text-sm text-zinc-400 dark:text-zinc-500'>
-                    {card.ipa && `/${card.ipa}/`}
-                    {card.ipa && card.type && ' · '}
-                    {card.type && <span className='italic'>{card.type}</span>}
-                  </p>
+              <div className='flex-1 min-h-0 flex flex-col items-center justify-center text-center gap-3'>
+                {illustration !== null && illustration?.file !== failedImage && (
+                  <div className='pointer-events-none aspect-square min-h-0 w-36 max-h-[55%] sm:w-44'>
+                    {illustration && (
+                      <img
+                        src={flashcardImageUrl(illustration.file)}
+                        alt={illustration.alt}
+                        width={256}
+                        height={256}
+                        className='h-full w-full rounded-2xl object-contain'
+                        draggable={false}
+                        decoding='async'
+                        onError={() => setFailedImage(illustration.file)}
+                      />
+                    )}
+                  </div>
                 )}
-                <p className='vi-text mt-1 text-3xl font-bold text-indigo-600 dark:text-indigo-400'>
-                  {card.vi}
-                </p>
+                <h2 className='text-4xl sm:text-5xl font-bold tracking-tight break-words text-emerald-600 dark:text-emerald-400'>
+                  {card.word}
+                </h2>
+                {card.ipa && (
+                  <p className='text-lg text-zinc-400 dark:text-zinc-500'>/{card.ipa}/</p>
+                )}
               </div>
-              {/* Definition: the English one, with its Vietnamese (viDef) underneath. */}
-              {(card.def || card.viDef) && (
-                <Section label='Definition'>
-                  {card.def && (
-                    <p className='text-base text-zinc-700 dark:text-zinc-300'>{card.def}</p>
-                  )}
-                  {card.viDef && (
-                    <p className='vi-text text-sm font-medium text-indigo-600 dark:text-indigo-400'>
-                      {card.viDef}
+              <CardActions onAnswer={flyOut} onSpeak={say} />
+              <p
+                className={classNames(
+                  'mt-2 text-center text-xs text-zinc-400',
+                  canSwipe && 'invisible',
+                )}
+              >
+                Chạm thẻ để xem nghĩa
+              </p>
+            </Face>
+
+            {/* Back: the meaning */}
+            <Face active={flipped} className='rotate-y-180 p-5!'>
+              <div className='flex items-start justify-between gap-2'>
+                <Badges card={card} stage={stage} />
+                <RelatedButton
+                  active={flipped}
+                  synonyms={synonyms ?? []}
+                  collocations={collocations ?? []}
+                />
+              </div>
+              {/* min-h-0 + overflow: on a very short screen the content still
+                scrolls inside the card rather than overflowing it. */}
+              <div className='flex-1 min-h-0 overflow-y-auto flex flex-col justify-center-safe gap-2'>
+                <div className='text-center'>
+                  <div className='flex items-center justify-center gap-1.5'>
+                    <h2 className='text-2xl font-bold tracking-tight break-words text-emerald-600 dark:text-emerald-400'>
+                      {card.word}
+                    </h2>
+                  </div>
+                  {(card.ipa || card.type) && (
+                    <p className='text-sm text-zinc-400 dark:text-zinc-500'>
+                      {card.ipa && `/${card.ipa}/`}
+                      {card.ipa && card.type && ' · '}
+                      {card.type && <span className='italic'>{card.type}</span>}
                     </p>
                   )}
-                </Section>
-              )}
-              {example && (
-                <Section label='Example'>
-                  <ExampleSentence example={example} />
-                </Section>
-              )}
-            </div>
-            <CardActions onAnswer={flyOut} onSpeak={say} />
-          </Face>
+                  <p className='vi-text mt-1 text-3xl font-bold text-indigo-600 dark:text-indigo-400'>
+                    {card.vi}
+                  </p>
+                </div>
+                {/* Definition: the English one, with its Vietnamese (viDef) underneath. */}
+                {(card.def || card.viDef) && (
+                  <Section label='Definition'>
+                    {card.def && (
+                      <p className='text-base text-zinc-700 dark:text-zinc-300'>{card.def}</p>
+                    )}
+                    {card.viDef && (
+                      <p className='vi-text text-sm font-medium text-indigo-600 dark:text-indigo-400'>
+                        {card.viDef}
+                      </p>
+                    )}
+                  </Section>
+                )}
+                {example && (
+                  <Section label='Example'>
+                    <ExampleSentence example={example} active={flipped} />
+                  </Section>
+                )}
+              </div>
+              <CardActions onAnswer={flyOut} onSpeak={say} />
+            </Face>
+          </div>
+        </div>
+
+        <div
+          ref={feedback}
+          hidden={!canSwipe}
+          aria-hidden='true'
+          className='group pointer-events-none absolute inset-0 opacity-0'
+        >
+          <span className='absolute top-8 left-8 hidden -rotate-12 rounded-xl border-4 border-emerald-500 px-4 py-1.5 text-2xl font-black tracking-wider text-emerald-500 group-data-[direction=good]:block'>
+            ĐÃ THUỘC
+          </span>
+          <span className='absolute top-8 right-8 hidden rotate-12 rounded-xl border-4 border-rose-500 px-4 py-1.5 text-2xl font-black tracking-wider text-rose-500 group-data-[direction=again]:block'>
+            CHƯA THUỘC
+          </span>
         </div>
       </div>
-
-      {/* Swipe feedback, stamped on top of the card while dragging */}
-      {canSwipe && dx !== 0 && (
-        <div
-          className={classNames(
-            'pointer-events-none absolute top-8 px-4 py-1.5 rounded-xl border-4 text-2xl font-black tracking-wider',
-            dx > 0
-              ? 'left-8 -rotate-12 border-emerald-500 text-emerald-500'
-              : 'right-8 rotate-12 border-rose-500 text-rose-500',
-          )}
-          style={{ opacity: lean }}
-        >
-          {dx > 0 ? 'ĐÃ THUỘC' : 'CHƯA THUỘC'}
-        </div>
-      )}
     </div>
   )
 }
@@ -302,14 +390,17 @@ function Section({ label, children }: { label: string; children: ReactNode }) {
  * in a floating card, so they never change the card's layout.
  */
 function RelatedButton({
+  active,
   synonyms,
   collocations,
 }: {
+  active: boolean
   synonyms: RelatedWord[]
   collocations: RelatedWord[]
 }) {
   const button = useRef<HTMLButtonElement>(null)
   const [openAt, setOpenAt] = useState<DOMRect | null>(null)
+  if (!active && openAt) setOpenAt(null)
   // Presses here, and in the floating card (React bubbles them through the
   // portal), must neither start a drag nor flip the card.
   const stop = (e: SyntheticEvent) => e.stopPropagation()
@@ -356,11 +447,21 @@ function RelatedButton({
   )
 }
 
-function Face({ className, children }: { className?: string; children: ReactNode }) {
+function Face({
+  active,
+  className,
+  children,
+}: {
+  active: boolean
+  className?: string
+  children: ReactNode
+}) {
   return (
     <div
+      inert={!active}
+      aria-hidden={!active}
       className={classNames(
-        'absolute inset-0 backface-hidden flex flex-col p-6 rounded-[2rem] bg-white dark:bg-zinc-900 border border-black/[0.04] dark:border-white/10 shadow-2xl shadow-rose-900/10 dark:shadow-black/40',
+        'absolute inset-0 backface-hidden flex flex-col p-6 rounded-[2rem] bg-white dark:bg-zinc-900 border border-black/[0.04] dark:border-white/10',
         className,
       )}
     >

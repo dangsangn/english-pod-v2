@@ -3121,36 +3121,6 @@
     ]
   },
   {
-    "word": "dog",
-    "ipa": "dɔɡ",
-    "def": "an animal often kept as a pet",
-    "vi": "con chó",
-    "viDef": "con vật thường được nuôi làm thú cưng",
-    "ex": "Who is going to look after a dog or a cat?",
-    "exHit": "dog",
-    "exVi": "Ai sẽ chăm con chó hay con mèo đó?",
-    "syn": [
-      {
-        "en": "puppy",
-        "vi": "chó con",
-        "ipa": "ˈpʌpi"
-      }
-    ],
-    "col": [
-      {
-        "en": "walk the dog",
-        "vi": "dắt chó đi dạo",
-        "ipa": "wɔk ðə dɔɡ"
-      },
-      {
-        "en": "hot dog",
-        "vi": "bánh mì kẹp xúc xích",
-        "ipa": "hɑt dɔɡ"
-      }
-    ],
-    "exEp": 240
-  },
-  {
     "word": "social",
     "ipa": "ˈsoʊʃəl",
     "def": "about meeting and being with people",

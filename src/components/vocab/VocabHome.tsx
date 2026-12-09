@@ -20,6 +20,7 @@ import {
   addEpisodeDeck,
   removeDeck,
   streakOf,
+  studyCards,
   summarize,
   updateSettings,
   useSrs,
@@ -50,9 +51,10 @@ export default function VocabHome({ episodes, onOpenEpisode }: VocabHomeProps) {
   const doneToday = srs.days[dayKey(now)]?.reviews || 0
   const goal = doneToday + overall.due + overall.freshToday
   // The games draw wrong answers from the whole garden, so they need a few words.
-  const canPlay = Object.keys(srs.cards).length >= MIN_POOL
+  const cards = studyCards(srs)
+  const canPlay = cards.length >= MIN_POOL
 
-  const nextDue = Object.values(srs.cards)
+  const nextDue = cards
     .filter((c) => c.state !== 'new' && c.due > now)
     .reduce((min, c) => Math.min(min, c.due), Infinity)
 
@@ -64,7 +66,7 @@ export default function VocabHome({ episodes, onOpenEpisode }: VocabHomeProps) {
           id,
           badge: `T${coreGroup(id)}`,
           title: coreDeckName(id),
-          detail: '1000 từ phổ biến',
+          detail: 'Từ phổ biến đã chọn lọc',
           listenable: false,
         }
       }

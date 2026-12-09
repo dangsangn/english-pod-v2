@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Loader2, Play, Sparkles } from 'lucide-react'
 import { navigate, useNow } from '../../lib/hooks'
-import { CORE_DECK_IDS, coreDeckName, vocabFile } from '../../lib/coreDecks'
+import { CORE_DECK_IDS, CORE_STUDY_WORD_COUNT, coreDeckName, vocabFile } from '../../lib/coreDecks'
 import { addDeckById, summarize, useSrs } from '../../lib/srsStore'
 
 /**
@@ -42,12 +42,12 @@ export default function CoreCard() {
           <Sparkles size={20} />
         </div>
         <div className='flex-1 min-w-0'>
-          <h2 className='font-bold'>1000 từ phổ biến</h2>
+          <h2 className='font-bold'>{CORE_STUDY_WORD_COUNT} từ phổ biến</h2>
           <p className='text-sm text-zinc-500 dark:text-zinc-400'>
             {counts
               ? `${coreDeckName(id)} · ${learned}/${counts.total} từ đã học`
               : added.length === 0
-                ? 'Những từ gặp nhiều nhất trong hội thoại, 100 từ mỗi nhóm.'
+                ? 'Từ vựng hội thoại đã chọn lọc theo 10 nhóm.'
                 : `Nhóm tiếp theo: ${coreDeckName(id)}`}
           </p>
         </div>
@@ -71,7 +71,7 @@ export default function CoreCard() {
         ) : (
           <Play size={14} fill='currentColor' />
         )}
-        {counts ? 'Học tiếp' : added.length === 0 ? 'Học 100 từ đầu tiên' : 'Học 100 từ tiếp theo'}
+        {counts ? 'Học tiếp' : added.length === 0 ? 'Học nhóm đầu tiên' : 'Học nhóm tiếp theo'}
       </button>
       {status === 'error' && (
         <p className='mt-3 text-sm text-rose-600'>Không tải được nhóm từ này. Thử lại sau nhé.</p>

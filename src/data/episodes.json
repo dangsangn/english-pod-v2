@@ -115,6 +115,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0010pb.mp3",
     "audio_path": "0001-0010/0010/englishpod_C0010pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0001-0010/0010/englishpod_C0010dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0010",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0010.html"
@@ -127,6 +128,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0011pb.mp3",
     "audio_path": "0011-0020/0011/englishpod_C0011pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0011-0020/0011/englishpod_C0011dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0011",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0011.html"
@@ -139,6 +141,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0012pb.mp3",
     "audio_path": "0011-0020/0012/englishpod_C0012pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0011-0020/0012/englishpod_C0012dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0012",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0012.html"
@@ -151,6 +154,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0013pb.mp3",
     "audio_path": "0011-0020/0013/englishpod_C0013pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0011-0020/0013/englishpod_C0013dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0013",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0013.html"
@@ -175,6 +179,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0015pb.mp3",
     "audio_path": "0011-0020/0015/englishpod_C0015pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0011-0020/0015/englishpod_C0015dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0015",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0015.html"
@@ -211,6 +216,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0018pb.mp3",
     "audio_path": "0011-0020/0018/englishpod_D0018pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0011-0020/0018/englishpod_D0018dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0018",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0018.html"
@@ -223,6 +229,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0019pb.mp3",
     "audio_path": "0011-0020/0019/englishpod_C0019pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0011-0020/0019/englishpod_C0019dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0019",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0019.html"
@@ -247,6 +254,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0021pb.mp3",
     "audio_path": "0021-0030/0021/englishpod_C0021pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0021-0030/0021/englishpod_C0021dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0021",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0021.html"
@@ -259,6 +267,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0022pb.mp3",
     "audio_path": "0021-0030/0022/englishpod_C0022pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0021-0030/0022/englishpod_C0022dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0022",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0022.html"
@@ -295,6 +304,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0025pb.mp3",
     "audio_path": "0021-0030/0025/englishpod_D0025pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0021-0030/0025/englishpod_D0025dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0025",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0025.html"
@@ -307,6 +317,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0026pb.mp3",
     "audio_path": "0021-0030/0026/englishpod_B0026pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0021-0030/0026/englishpod_B0026dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0026",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0026.html"
@@ -319,6 +330,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0027pb.mp3",
     "audio_path": "0021-0030/0027/englishpod_B0027pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0021-0030/0027/englishpod_B0027dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0027",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0027.html"
@@ -331,6 +343,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0028pb.mp3",
     "audio_path": "0021-0030/0028/englishpod_C0028pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0021-0030/0028/englishpod_C0028dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0028",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0028.html"
@@ -343,6 +356,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0029pb.mp3",
     "audio_path": "0021-0030/0029/englishpod_E0029pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0021-0030/0029/englishpod_E0029dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0029",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0029.html"
@@ -355,6 +369,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0030pb.mp3",
     "audio_path": "0021-0030/0030/englishpod_C0030pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0021-0030/0030/englishpod_C0030dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0030",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0030.html"
@@ -367,6 +382,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0031pb.mp3",
     "audio_path": "0031-0040/0031/englishpod_B0031pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0031-0040/0031/englishpod_B0031dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0031",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0031.html"
@@ -379,6 +395,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0032pb.mp3",
     "audio_path": "0031-0040/0032/englishpod_C0032pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0031-0040/0032/englishpod_C0032dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0032",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0032.html"
@@ -391,6 +408,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0033pb.mp3",
     "audio_path": "0031-0040/0033/englishpod_B0033pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0031-0040/0033/englishpod_B0033dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0033",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0033.html"
@@ -403,6 +421,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0034pb.mp3",
     "audio_path": "0031-0040/0034/englishpod_D0034pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0031-0040/0034/englishpod_D0034dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0034",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0034.html"
@@ -415,6 +434,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0035pb.mp3",
     "audio_path": "0031-0040/0035/englishpod_C0035pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0031-0040/0035/englishpod_C0035dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0035",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0035.html"
@@ -427,6 +447,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0036pb.mp3",
     "audio_path": "0031-0040/0036/englishpod_B0036pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0031-0040/0036/englishpod_B0036dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0036",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0036.html"
@@ -439,6 +460,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0037pb.mp3",
     "audio_path": "0031-0040/0037/englishpod_C0037pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0031-0040/0037/englishpod_C0037dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0037",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0037.html"
@@ -451,6 +473,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0038pb.mp3",
     "audio_path": "0031-0040/0038/englishpod_C0038pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0031-0040/0038/englishpod_C0038dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0038",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0038.html"
@@ -463,6 +486,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0039pb.mp3",
     "audio_path": "0031-0040/0039/englishpod_B0039pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0031-0040/0039/englishpod_B0039dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0039",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0039.html"
@@ -475,6 +499,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0040pb.mp3",
     "audio_path": "0031-0040/0040/englishpod_B0040pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0031-0040/0040/englishpod_B0040dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0040",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0040.html"
@@ -487,6 +512,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0041pb.mp3",
     "audio_path": "0041-0050/0041/englishpod_C0041pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0041-0050/0041/englishpod_C0041dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0041",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0041.html"
@@ -499,6 +525,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0042pb.mp3",
     "audio_path": "0041-0050/0042/englishpod_B0042pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0041-0050/0042/englishpod_B0042dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0042",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0042.html"
@@ -511,6 +538,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0043pb.mp3",
     "audio_path": "0041-0050/0043/englishpod_C0043pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0041-0050/0043/englishpod_C0043dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0043",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0043.html"
@@ -523,6 +551,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0044pb.mp3",
     "audio_path": "0041-0050/0044/englishpod_B0044pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0041-0050/0044/englishpod_B0044dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0044",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0044.html"
@@ -535,6 +564,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0045pb.mp3",
     "audio_path": "0041-0050/0045/englishpod_C0045pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0041-0050/0045/englishpod_C0045dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0045",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0045.html"
@@ -547,6 +577,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0046pb.mp3",
     "audio_path": "0041-0050/0046/englishpod_D0046pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0041-0050/0046/englishpod_D0046dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0046",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0046.html"
@@ -559,6 +590,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0047pb.mp3",
     "audio_path": "0041-0050/0047/englishpod_E0047pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0041-0050/0047/englishpod_E0047dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0047",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0047.html"
@@ -571,6 +603,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0048pb.mp3",
     "audio_path": "0041-0050/0048/englishpod_C0048pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0041-0050/0048/englishpod_C0048dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0048",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0048.html"
@@ -583,6 +616,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0049pb.mp3",
     "audio_path": "0041-0050/0049/englishpod_C0049pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0041-0050/0049/englishpod_C0049dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0049",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0049.html"
@@ -595,6 +629,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0050pb.mp3",
     "audio_path": "0041-0050/0050/englishpod_C0050pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0041-0050/0050/englishpod_C0050dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0050",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0050.html"
@@ -607,6 +642,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0051pb.mp3",
     "audio_path": "0051-0060/0051/englishpod_C0051pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0051-0060/0051/englishpod_C0051dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0051",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0051.html"
@@ -619,6 +655,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0052pb.mp3",
     "audio_path": "0051-0060/0052/englishpod_C0052pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0051-0060/0052/englishpod_C0052dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0052",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0052.html"
@@ -631,6 +668,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0053pb.mp3",
     "audio_path": "0051-0060/0053/englishpod_C0053pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0051-0060/0053/englishpod_C0053dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0053",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0053.html"
@@ -643,6 +681,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0054pb.mp3",
     "audio_path": "0051-0060/0054/englishpod_C0054pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0051-0060/0054/englishpod_C0054dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0054",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0054.html"
@@ -655,6 +694,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0055pb.mp3",
     "audio_path": "0051-0060/0055/englishpod_C0055pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0051-0060/0055/englishpod_C0055dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0055",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0055.html"
@@ -667,6 +707,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0056pb.mp3",
     "audio_path": "0051-0060/0056/englishpod_C0056pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0051-0060/0056/englishpod_C0056dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0056",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0056.html"
@@ -679,6 +720,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0057pb.mp3",
     "audio_path": "0051-0060/0057/englishpod_C0057pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0051-0060/0057/englishpod_C0057dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0057",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0057.html"
@@ -691,6 +733,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0058pb.mp3",
     "audio_path": "0051-0060/0058/englishpod_C0058pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0051-0060/0058/englishpod_C0058dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0058",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0058.html"
@@ -703,6 +746,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0059pb.mp3",
     "audio_path": "0051-0060/0059/englishpod_E0059pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0051-0060/0059/englishpod_E0059dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0059",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0059.html"
@@ -715,6 +759,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0060pb.mp3",
     "audio_path": "0051-0060/0060/englishpod_C0060pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0051-0060/0060/englishpod_C0060dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0060",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0060.html"
@@ -727,6 +772,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0061pb.mp3",
     "audio_path": "0061-0070/0061/englishpod_C0061pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0061-0070/0061/englishpod_C0061dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0061",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0061.html"
@@ -739,6 +785,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0062pb.mp3",
     "audio_path": "0061-0070/0062/englishpod_C0062pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0061-0070/0062/englishpod_C0062dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0062",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0062.html"
@@ -751,6 +798,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0063pb.mp3",
     "audio_path": "0061-0070/0063/englishpod_C0063pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0061-0070/0063/englishpod_C0063dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0063",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0063.html"
@@ -763,6 +811,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0064pb.mp3",
     "audio_path": "0061-0070/0064/englishpod_C0064pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0061-0070/0064/englishpod_C0064dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0064",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0064.html"
@@ -775,6 +824,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0065pb.mp3",
     "audio_path": "0061-0070/0065/englishpod_C0065pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0061-0070/0065/englishpod_C0065dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0065",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0065.html"
@@ -787,6 +837,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0066pb.mp3",
     "audio_path": "0061-0070/0066/englishpod_B0066pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0061-0070/0066/englishpod_B0066dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0066",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0066.html"
@@ -799,6 +850,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0067pb.mp3",
     "audio_path": "0061-0070/0067/englishpod_C0067pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0061-0070/0067/englishpod_C0067dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0067",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0067.html"
@@ -811,6 +863,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0068pb.mp3",
     "audio_path": "0061-0070/0068/englishpod_D0068pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0061-0070/0068/englishpod_D0068dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0068",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0068.html"
@@ -823,6 +876,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0069pb.mp3",
     "audio_path": "0061-0070/0069/englishpod_C0069pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0061-0070/0069/englishpod_C0069dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0069",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0069.html"
@@ -835,6 +889,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0070pb.mp3",
     "audio_path": "0061-0070/0070/englishpod_F0070pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0061-0070/0070/englishpod_F0070dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0070",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0070.html"
@@ -847,6 +902,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0071pb.mp3",
     "audio_path": "0071-0080/0071/englishpod_C0071pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0071-0080/0071/englishpod_C0071dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0071",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0071.html"
@@ -859,6 +915,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0072pb.mp3",
     "audio_path": "0071-0080/0072/englishpod_C0072pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0071-0080/0072/englishpod_C0072dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0072",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0072.html"
@@ -871,6 +928,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0073pb.mp3",
     "audio_path": "0071-0080/0073/englishpod_B0073pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0071-0080/0073/englishpod_B0073dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0073",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0073.html"
@@ -883,6 +941,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0074pb.mp3",
     "audio_path": "0071-0080/0074/englishpod_D0074pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0071-0080/0074/englishpod_D0074dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0074",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0074.html"
@@ -895,6 +954,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0075pb.mp3",
     "audio_path": "0071-0080/0075/englishpod_C0075pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0071-0080/0075/englishpod_C0075dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0075",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0075.html"
@@ -907,6 +967,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0076pb.mp3",
     "audio_path": "0071-0080/0076/englishpod_B0076pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0071-0080/0076/englishpod_B0076dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0076",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0076.html"
@@ -919,6 +980,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0077pb.mp3",
     "audio_path": "0071-0080/0077/englishpod_C0077pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0071-0080/0077/englishpod_C0077dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0077",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0077.html"
@@ -931,6 +993,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0078pb.mp3",
     "audio_path": "0071-0080/0078/englishpod_E0078pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0071-0080/0078/englishpod_E0078dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0078",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0078.html"
@@ -943,6 +1006,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0079pb.mp3",
     "audio_path": "0071-0080/0079/englishpod_B0079pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0071-0080/0079/englishpod_B0079dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0079",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0079.html"
@@ -955,6 +1019,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0080pb.mp3",
     "audio_path": "0071-0080/0080/englishpod_D0080pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0071-0080/0080/englishpod_D0080dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0080",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0080.html"
@@ -967,6 +1032,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0081pb.mp3",
     "audio_path": "0081-0090/0081/englishpod_B0081pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0081-0090/0081/englishpod_B0081dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0081",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0081.html"
@@ -979,6 +1045,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0082pb.mp3",
     "audio_path": "0081-0090/0082/englishpod_C0082pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0081-0090/0082/englishpod_C0082dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0082",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0082.html"
@@ -991,6 +1058,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0083pb.mp3",
     "audio_path": "0081-0090/0083/englishpod_C0083pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0081-0090/0083/englishpod_C0083dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0083",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0083.html"
@@ -1003,6 +1071,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0084pb.mp3",
     "audio_path": "0081-0090/0084/englishpod_B0084pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0081-0090/0084/englishpod_B0084dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0084",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0084.html"
@@ -1015,6 +1084,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0085pb.mp3",
     "audio_path": "0081-0090/0085/englishpod_B0085pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0081-0090/0085/englishpod_B0085dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0085",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0085.html"
@@ -1027,6 +1097,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0086pb.mp3",
     "audio_path": "0081-0090/0086/englishpod_C0086pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0081-0090/0086/englishpod_C0086dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0086",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0086.html"
@@ -1039,6 +1110,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0087pb.mp3",
     "audio_path": "0081-0090/0087/englishpod_B0087pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0081-0090/0087/englishpod_B0087dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0087",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0087.html"
@@ -1051,6 +1123,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0088pb.mp3",
     "audio_path": "0081-0090/0088/englishpod_B0088pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0081-0090/0088/englishpod_B0088dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0088",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0088.html"
@@ -1063,6 +1136,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0089pb.mp3",
     "audio_path": "0081-0090/0089/englishpod_C0089pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0081-0090/0089/englishpod_C0089dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0089",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0089.html"
@@ -1075,6 +1149,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0090pb.mp3",
     "audio_path": "0081-0090/0090/englishpod_D0090pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0081-0090/0090/englishpod_D0090dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0090",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0090.html"
@@ -1087,6 +1162,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0091pb.mp3",
     "audio_path": "0091-0100/0091/englishpod_D0091pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0091-0100/0091/englishpod_D0091dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0091",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0091.html"
@@ -1099,6 +1175,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0092pb.mp3",
     "audio_path": "0091-0100/0092/englishpod_B0092pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0091-0100/0092/englishpod_B0092dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0092",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0092.html"
@@ -1111,6 +1188,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0093pb.mp3",
     "audio_path": "0091-0100/0093/englishpod_D0093pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0091-0100/0093/englishpod_D0093dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0093",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0093.html"
@@ -1123,6 +1201,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0094pb.mp3",
     "audio_path": "0091-0100/0094/englishpod_E0094pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0091-0100/0094/englishpod_E0094dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0094",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0094.html"
@@ -1135,6 +1214,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0095pb.mp3",
     "audio_path": "0091-0100/0095/englishpod_C0095pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0091-0100/0095/englishpod_C0095dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0095",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0095.html"
@@ -1147,6 +1227,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0096pb.mp3",
     "audio_path": "0091-0100/0096/englishpod_C0096pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0091-0100/0096/englishpod_C0096dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0096",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0096.html"
@@ -1159,6 +1240,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0097pb.mp3",
     "audio_path": "0091-0100/0097/englishpod_D0097pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0091-0100/0097/englishpod_D0097dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0097",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0097.html"
@@ -1171,6 +1253,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0098pb.mp3",
     "audio_path": "0091-0100/0098/englishpod_C0098pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0091-0100/0098/englishpod_C0098dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0098",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0098.html"
@@ -1183,6 +1266,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0099pb.mp3",
     "audio_path": "0091-0100/0099/englishpod_E0099pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0091-0100/0099/englishpod_E0099dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0099",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0099.html"
@@ -1195,6 +1279,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0100pb.mp3",
     "audio_path": "0091-0100/0100/englishpod_C0100pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0091-0100/0100/englishpod_C0100dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0100",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0100.html"
@@ -1207,6 +1292,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0101pb.mp3",
     "audio_path": "0101-0110/0101/englishpod_B0101pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0101-0110/0101/englishpod_B0101dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0101",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0101.html"
@@ -1219,6 +1305,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0102pb.mp3",
     "audio_path": "0101-0110/0102/englishpod_E0102pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0101-0110/0102/englishpod_E0102dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0102",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0102.html"
@@ -1231,6 +1318,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0103pb.mp3",
     "audio_path": "0101-0110/0103/englishpod_B0103pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0101-0110/0103/englishpod_B0103dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0103",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0103.html"
@@ -1243,6 +1331,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0104pb.mp3",
     "audio_path": "0101-0110/0104/englishpod_E0104pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0101-0110/0104/englishpod_E0104dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0104",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0104.html"
@@ -1255,6 +1344,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0105pb.mp3",
     "audio_path": "0101-0110/0105/englishpod_C0105pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0101-0110/0105/englishpod_C0105dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0105",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0105.html"
@@ -1267,6 +1357,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0106pb.mp3",
     "audio_path": "0101-0110/0106/englishpod_C0106pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0101-0110/0106/englishpod_C0106dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0106",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0106.html"
@@ -1279,6 +1370,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0107pb.mp3",
     "audio_path": "0101-0110/0107/englishpod_D0107pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0101-0110/0107/englishpod_D0107dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0107",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0107.html"
@@ -1291,6 +1383,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0108pb.mp3",
     "audio_path": "0101-0110/0108/englishpod_D0108pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0101-0110/0108/englishpod_D0108dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0108",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0108.html"
@@ -1303,6 +1396,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0109pb.mp3",
     "audio_path": "0101-0110/0109/englishpod_C0109pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0101-0110/0109/englishpod_C0109dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0109",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0109.html"
@@ -1315,6 +1409,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0110pb.mp3",
     "audio_path": "0101-0110/0110/englishpod_B0110pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0101-0110/0110/englishpod_B0110dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0110",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0110.html"
@@ -1327,6 +1422,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0111pb.mp3",
     "audio_path": "0111-0120/0111/englishpod_B0111pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0111-0120/0111/englishpod_B0111dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0111",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0111.html"
@@ -1339,6 +1435,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0112pb.mp3",
     "audio_path": "0111-0120/0112/englishpod_C0112pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0111-0120/0112/englishpod_C0112dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0112",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0112.html"
@@ -1351,6 +1448,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0113pb.mp3",
     "audio_path": "0111-0120/0113/englishpod_B0113pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0111-0120/0113/englishpod_B0113dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0113",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0113.html"
@@ -1363,6 +1461,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0114pb.mp3",
     "audio_path": "0111-0120/0114/englishpod_C0114pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0111-0120/0114/englishpod_C0114dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0114",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0114.html"
@@ -1375,6 +1474,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0115pb.mp3",
     "audio_path": "0111-0120/0115/englishpod_B0115pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0111-0120/0115/englishpod_B0115dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0115",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0115.html"
@@ -1387,6 +1487,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0116pb.mp3",
     "audio_path": "0111-0120/0116/englishpod_E0116pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0111-0120/0116/englishpod_E0116dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0116",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0116.html"
@@ -1399,6 +1500,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0117pb.mp3",
     "audio_path": "0111-0120/0117/englishpod_D0117pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0111-0120/0117/englishpod_D0117dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0117",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0117.html"
@@ -1411,6 +1513,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0118pb.mp3",
     "audio_path": "0111-0120/0118/englishpod_C0118pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0111-0120/0118/englishpod_C0118dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0118",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0118.html"
@@ -1423,6 +1526,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0119pb.mp3",
     "audio_path": "0111-0120/0119/englishpod_B0119pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0111-0120/0119/englishpod_B0119dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0119",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0119.html"
@@ -1435,6 +1539,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0120pb.mp3",
     "audio_path": "0111-0120/0120/englishpod_D0120pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0111-0120/0120/englishpod_D0120dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0120",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0120.html"
@@ -1447,6 +1552,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0121pb.mp3",
     "audio_path": "0121-0130/0121/englishpod_E0121pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0121-0130/0121/englishpod_E0121dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0121",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0121.html"
@@ -1459,6 +1565,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0122pb.mp3",
     "audio_path": "0121-0130/0122/englishpod_B0122pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0121-0130/0122/englishpod_B0122dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0122",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0122.html"
@@ -1471,6 +1578,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0123pb.mp3",
     "audio_path": "0121-0130/0123/englishpod_C0123pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0121-0130/0123/englishpod_C0123dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0123",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0123.html"
@@ -1483,6 +1591,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0124pb.mp3",
     "audio_path": "0121-0130/0124/englishpod_D0124pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0121-0130/0124/englishpod_D0124dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0124",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0124.html"
@@ -1495,6 +1604,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0125pb.mp3",
     "audio_path": "0121-0130/0125/englishpod_B0125pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0121-0130/0125/englishpod_B0125dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0125",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0125.html"
@@ -1507,6 +1617,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0126pb.mp3",
     "audio_path": "0121-0130/0126/englishpod_C0126pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0121-0130/0126/englishpod_C0126dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0126",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0126.html"
@@ -1519,6 +1630,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0127pb.mp3",
     "audio_path": "0121-0130/0127/englishpod_B0127pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0121-0130/0127/englishpod_B0127dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0127",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0127.html"
@@ -1531,6 +1643,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0128pb.mp3",
     "audio_path": "0121-0130/0128/englishpod_D0128pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0121-0130/0128/englishpod_D0128dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0128",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0128.html"
@@ -1543,6 +1656,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0129pb.mp3",
     "audio_path": "0121-0130/0129/englishpod_E0129pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0121-0130/0129/englishpod_E0129dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0129",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0129.html"
@@ -1555,6 +1669,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0130pb.mp3",
     "audio_path": "0121-0130/0130/englishpod_B0130pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0121-0130/0130/englishpod_B0130dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0130",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0130.html"
@@ -1567,6 +1682,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0131pb.mp3",
     "audio_path": "0131-0140/0131/englishpod_B0131pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0131-0140/0131/englishpod_B0131dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0131",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0131.html"
@@ -1579,6 +1695,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0132pb.mp3",
     "audio_path": "0131-0140/0132/englishpod_D0132pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0131-0140/0132/englishpod_D0132dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0132",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0132.html"
@@ -1591,6 +1708,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0133pb.mp3",
     "audio_path": "0131-0140/0133/englishpod_C0133pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0131-0140/0133/englishpod_C0133dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0133",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0133.html"
@@ -1603,6 +1721,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0134pb.mp3",
     "audio_path": "0131-0140/0134/englishpod_B0134pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0131-0140/0134/englishpod_B0134dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0134",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0134.html"
@@ -1615,6 +1734,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0135pb.mp3",
     "audio_path": "0131-0140/0135/englishpod_B0135pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0131-0140/0135/englishpod_B0135dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0135",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0135.html"
@@ -1627,6 +1747,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0136pb.mp3",
     "audio_path": "0131-0140/0136/englishpod_E0136pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0131-0140/0136/englishpod_E0136dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0136",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0136.html"
@@ -1639,6 +1760,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0137pb.mp3",
     "audio_path": "0131-0140/0137/englishpod_D0137pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0131-0140/0137/englishpod_D0137dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0137",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0137.html"
@@ -1651,6 +1773,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0138pb.mp3",
     "audio_path": "0131-0140/0138/englishpod_B0138pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0131-0140/0138/englishpod_B0138dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0138",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0138.html"
@@ -1663,6 +1786,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0139pb.mp3",
     "audio_path": "0131-0140/0139/englishpod_B0139pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0131-0140/0139/englishpod_B0139dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0139",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0139.html"
@@ -1675,6 +1799,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0140pb.mp3",
     "audio_path": "0131-0140/0140/englishpod_B0140pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0131-0140/0140/englishpod_B0140dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0140",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0140.html"
@@ -1687,6 +1812,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0141pb.mp3",
     "audio_path": "0141-0150/0141/englishpod_C0141pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0141-0150/0141/englishpod_C0141dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0141",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0141.html"
@@ -1699,6 +1825,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0142pb.mp3",
     "audio_path": "0141-0150/0142/englishpod_B0142pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0141-0150/0142/englishpod_B0142dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0142",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0142.html"
@@ -1711,6 +1838,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0143pb.mp3",
     "audio_path": "0141-0150/0143/englishpod_C0143pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0141-0150/0143/englishpod_C0143dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0143",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0143.html"
@@ -1723,6 +1851,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0144pb.mp3",
     "audio_path": "0141-0150/0144/englishpod_E0144pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0141-0150/0144/englishpod_E0144dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0144",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0144.html"
@@ -1735,6 +1864,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0145pb.mp3",
     "audio_path": "0141-0150/0145/englishpod_B0145pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0141-0150/0145/englishpod_B0145dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0145",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0145.html"
@@ -1747,6 +1877,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0146pb.mp3",
     "audio_path": "0141-0150/0146/englishpod_D0146pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0141-0150/0146/englishpod_D0146dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0146",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0146.html"
@@ -1759,6 +1890,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0147pb.mp3",
     "audio_path": "0141-0150/0147/englishpod_C0147pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0141-0150/0147/englishpod_C0147dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0147",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0147.html"
@@ -1771,6 +1903,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0148pb.mp3",
     "audio_path": "0141-0150/0148/englishpod_D0148pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0141-0150/0148/englishpod_D0148dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0148",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0148.html"
@@ -1783,6 +1916,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0149pb.mp3",
     "audio_path": "0141-0150/0149/englishpod_B0149pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0141-0150/0149/englishpod_B0149dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0149",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0149.html"
@@ -1795,6 +1929,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0150pb.mp3",
     "audio_path": "0141-0150/0150/englishpod_B0150pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0141-0150/0150/englishpod_B0150dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0150",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0150.html"
@@ -1807,6 +1942,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0151pb.mp3",
     "audio_path": "0151-0160/0151/englishpod_E0151pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0151-0160/0151/englishpod_E0151dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0151",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0151.html"
@@ -1819,6 +1955,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0152pb.mp3",
     "audio_path": "0151-0160/0152/englishpod_C0152pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0151-0160/0152/englishpod_C0152dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0152",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0152.html"
@@ -1831,6 +1968,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0153pb.mp3",
     "audio_path": "0151-0160/0153/englishpod_D0153pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0151-0160/0153/englishpod_D0153dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0153",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0153.html"
@@ -1843,6 +1981,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0154pb.mp3",
     "audio_path": "0151-0160/0154/englishpod_B0154pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0151-0160/0154/englishpod_B0154dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0154",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0154.html"
@@ -1855,6 +1994,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0155pb.mp3",
     "audio_path": "0151-0160/0155/englishpod_C0155pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0151-0160/0155/englishpod_C0155dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0155",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0155.html"
@@ -1867,6 +2007,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0156pb.mp3",
     "audio_path": "0151-0160/0156/englishpod_F0156pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0151-0160/0156/englishpod_F0156dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0156",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0156.html"
@@ -1879,6 +2020,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0157pb.mp3",
     "audio_path": "0151-0160/0157/englishpod_B0157pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0151-0160/0157/englishpod_B0157dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0157",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0157.html"
@@ -1891,6 +2033,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0158pb.mp3",
     "audio_path": "0151-0160/0158/englishpod_C0158pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0151-0160/0158/englishpod_C0158dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0158",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0158.html"
@@ -1903,6 +2046,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0159pb.mp3",
     "audio_path": "0151-0160/0159/englishpod_C0159pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0151-0160/0159/englishpod_C0159dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0159",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0159.html"
@@ -1915,6 +2059,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0160pb.mp3",
     "audio_path": "0151-0160/0160/englishpod_D0160pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0151-0160/0160/englishpod_D0160dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0160",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0160.html"
@@ -1927,6 +2072,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0161pb.mp3",
     "audio_path": "0161-0170/0161/englishpod_0161pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0161-0170/0161/englishpod_0161dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0161",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0161.html"
@@ -1939,6 +2085,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0162pb.mp3",
     "audio_path": "0161-0170/0162/englishpod_0162pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0161-0170/0162/englishpod_0162dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0162",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0162.html"
@@ -1951,6 +2098,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0163pb.mp3",
     "audio_path": "0161-0170/0163/englishpod_0163pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0161-0170/0163/englishpod_0163dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0163",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0163.html"
@@ -1975,6 +2123,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0165pb.mp3",
     "audio_path": "0161-0170/0165/englishpod_0165pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0161-0170/0165/englishpod_0165dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0165",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0165.html"
@@ -1987,6 +2136,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0166pb.mp3",
     "audio_path": "0161-0170/0166/englishpod_0166pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0161-0170/0166/englishpod_0166dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0166",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0166.html"
@@ -1999,6 +2149,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0167pb.mp3",
     "audio_path": "0161-0170/0167/englishpod_0167pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0161-0170/0167/englishpod_0167dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0167",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0167.html"
@@ -2011,6 +2162,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0168pb.mp3",
     "audio_path": "0161-0170/0168/englishpod_0168pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0161-0170/0168/englishpod_0168dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0168",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0168.html"
@@ -2023,6 +2175,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0169pb.mp3",
     "audio_path": "0161-0170/0169/englishpod_0169pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0161-0170/0169/englishpod_0169dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0169",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0169.html"
@@ -2035,6 +2188,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0170pb.mp3",
     "audio_path": "0161-0170/0170/englishpod_0170pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0161-0170/0170/englishpod_0170dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0170",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0170.html"
@@ -2047,6 +2201,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0171pb.mp3",
     "audio_path": "0171-0180/0171/englishpod_0171pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0171-0180/0171/englishpod_0171dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0171",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0171.html"
@@ -2059,6 +2214,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0172pb.mp3",
     "audio_path": "0171-0180/0172/englishpod_0172pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0171-0180/0172/englishpod_0172dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0172",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0172.html"
@@ -2071,6 +2227,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0173pb.mp3",
     "audio_path": "0171-0180/0173/englishpod_0173pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0171-0180/0173/englishpod_0173dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0173",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0173.html"
@@ -2083,6 +2240,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0174pb.mp3",
     "audio_path": "0171-0180/0174/englishpod_0174pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0171-0180/0174/englishpod_0174dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0174",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0174.html"
@@ -2095,6 +2253,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0175pb.mp3",
     "audio_path": "0171-0180/0175/englishpod_0175pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0171-0180/0175/englishpod_0175dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0175",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0175.html"
@@ -2107,6 +2266,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0176pb.mp3",
     "audio_path": "0171-0180/0176/englishpod_0176pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0171-0180/0176/englishpod_0176dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0176",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0176.html"
@@ -2119,6 +2279,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0177pb.mp3",
     "audio_path": "0171-0180/0177/englishpod_0177pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0171-0180/0177/englishpod_0177dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0177",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0177.html"
@@ -2131,6 +2292,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0178pb.mp3",
     "audio_path": "0171-0180/0178/englishpod_0178pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0171-0180/0178/englishpod_0178dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0178",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0178.html"
@@ -2143,6 +2305,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0179pb.mp3",
     "audio_path": "0171-0180/0179/englishpod_C0179pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0171-0180/0179/englishpod_C0179dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0179",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0179.html"
@@ -2155,6 +2318,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0180pb.mp3",
     "audio_path": "0171-0180/0180/englishpod_B0180pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0171-0180/0180/englishpod_B0180dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0180",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0180.html"
@@ -2167,6 +2331,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0181pb.mp3",
     "audio_path": "0181-0190/0181/englishpod_0181pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0181-0190/0181/englishpod_0181dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0181",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0181.html"
@@ -2179,6 +2344,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0182pb.mp3",
     "audio_path": "0181-0190/0182/englishpod_0182pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0181-0190/0182/englishpod_0182dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0182",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0182.html"
@@ -2191,6 +2357,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0183pb.mp3",
     "audio_path": "0181-0190/0183/englishpod_0183pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0181-0190/0183/englishpod_0183dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0183",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0183.html"
@@ -2203,6 +2370,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0184pb.mp3",
     "audio_path": "0181-0190/0184/englishpod_0184pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0181-0190/0184/englishpod_0184dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0184",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0184.html"
@@ -2215,6 +2383,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0185pb.mp3",
     "audio_path": "0181-0190/0185/englishpod_0185pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0181-0190/0185/englishpod_0185dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0185",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0185.html"
@@ -2227,6 +2396,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0186pb.mp3",
     "audio_path": "0181-0190/0186/englishpod_0186pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0181-0190/0186/englishpod_0186dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0186",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0186.html"
@@ -2239,6 +2409,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0187pb.mp3",
     "audio_path": "0181-0190/0187/englishpod_0187pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0181-0190/0187/englishpod_0187dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0187",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0187.html"
@@ -2251,6 +2422,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0188pb.mp3",
     "audio_path": "0181-0190/0188/englishpod_0188pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0181-0190/0188/englishpod_0188dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0188",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0188.html"
@@ -2263,6 +2435,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0189pb.mp3",
     "audio_path": "0181-0190/0189/englishpod_0189pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0181-0190/0189/englishpod_0189dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0189",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0189.html"
@@ -2275,6 +2448,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0190pb.mp3",
     "audio_path": "0181-0190/0190/englishpod_0190pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0181-0190/0190/englishpod_0190dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0190",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0190.html"
@@ -2287,6 +2461,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0191pb.mp3",
     "audio_path": "0191-0200/0191/englishpod_0191pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0191-0200/0191/englishpod_0191dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0191",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0191.html"
@@ -2299,6 +2474,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0192pb.mp3",
     "audio_path": "0191-0200/0192/englishpod_0192pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0191-0200/0192/englishpod_0192dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0192",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0192.html"
@@ -2311,6 +2487,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0193pb.mp3",
     "audio_path": "0191-0200/0193/englishpod_0193pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0191-0200/0193/englishpod_0193dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0193",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0193.html"
@@ -2323,6 +2500,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0194pb.mp3",
     "audio_path": "0191-0200/0194/englishpod_0194pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0191-0200/0194/englishpod_0194dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0194",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0194.html"
@@ -2335,6 +2513,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0195pb.mp3",
     "audio_path": "0191-0200/0195/englishpod_0195pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0191-0200/0195/englishpod_0195dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0195",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0195.html"
@@ -2347,6 +2526,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0196pb.mp3",
     "audio_path": "0191-0200/0196/englishpod_0196pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0191-0200/0196/englishpod_0196dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0196",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0196.html"
@@ -2359,6 +2539,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0197pb.mp3",
     "audio_path": "0191-0200/0197/englishpod_0197pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0191-0200/0197/englishpod_0197dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0197",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0197.html"
@@ -2371,6 +2552,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0198pb.mp3",
     "audio_path": "0191-0200/0198/englishpod_0198pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0191-0200/0198/englishpod_0198dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0198",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0198.html"
@@ -2383,6 +2565,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0199pb.mp3",
     "audio_path": "0191-0200/0199/englishpod_0199pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0191-0200/0199/englishpod_0199dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0199",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0199.html"
@@ -2395,6 +2578,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0200pb.mp3",
     "audio_path": "0191-0200/0200/englishpod_0200pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0191-0200/0200/englishpod_0200dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0200",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0200.html"
@@ -2407,6 +2591,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0201pb.mp3",
     "audio_path": "0201-0210/0201/englishpod_0201pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0201-0210/0201/englishpod_0201dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0201",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0201.html"
@@ -2419,6 +2604,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0202pb.mp3",
     "audio_path": "0201-0210/0202/englishpod_0202pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0201-0210/0202/englishpod_0202dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0202",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0202.html"
@@ -2431,6 +2617,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0203pb.mp3",
     "audio_path": "0201-0210/0203/englishpod_0203pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0201-0210/0203/englishpod_0203dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0203",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0203.html"
@@ -2443,6 +2630,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0204pb.mp3",
     "audio_path": "0201-0210/0204/englishpod_0204pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0201-0210/0204/englishpod_0204dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0204",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0204.html"
@@ -2455,6 +2643,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0205pb.mp3",
     "audio_path": "0201-0210/0205/englishpod_0205pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0201-0210/0205/englishpod_0205dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0205",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0205.html"
@@ -2467,6 +2656,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0206pb.mp3",
     "audio_path": "0201-0210/0206/englishpod_0206pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0201-0210/0206/englishpod_0206dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0206",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0206.html"
@@ -2479,6 +2669,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0207pb.mp3",
     "audio_path": "0201-0210/0207/englishpod_0207pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0201-0210/0207/englishpod_0207dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0207",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0207.html"
@@ -2491,6 +2682,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0208pb.mp3",
     "audio_path": "0201-0210/0208/englishpod_0208pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0201-0210/0208/englishpod_0208dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0208",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0208.html"
@@ -2503,6 +2695,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0209pb.mp3",
     "audio_path": "0201-0210/0209/englishpod_0209pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0201-0210/0209/englishpod_0209dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0209",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0209.html"
@@ -2515,6 +2708,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0210pb.mp3",
     "audio_path": "0201-0210/0210/englishpod_0210pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0201-0210/0210/englishpod_0210dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0210",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0210.html"
@@ -2527,6 +2721,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0211pb.mp3",
     "audio_path": "0211-0220/0211/englishpod_0211pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0211-0220/0211/englishpod_0211dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0211",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0211.html"
@@ -2539,6 +2734,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0212pb.mp3",
     "audio_path": "0211-0220/0212/englishpod_0212pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0211-0220/0212/englishpod_0212dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0212",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0212.html"
@@ -2551,6 +2747,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0213pb.mp3",
     "audio_path": "0211-0220/0213/englishpod_0213pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0211-0220/0213/englishpod_0213dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0213",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0213.html"
@@ -2563,6 +2760,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0214pb.mp3",
     "audio_path": "0211-0220/0214/englishpod_0214pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0211-0220/0214/englishpod_0214dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0214",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0214.html"
@@ -2575,6 +2773,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0215pb.mp3",
     "audio_path": "0211-0220/0215/englishpod_0215pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0211-0220/0215/englishpod_0215dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0215",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0215.html"
@@ -2587,6 +2786,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0216pb.mp3",
     "audio_path": "0211-0220/0216/englishpod_0216pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0211-0220/0216/englishpod_0216dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0216",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0216.html"
@@ -2599,6 +2799,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0217pb.mp3",
     "audio_path": "0211-0220/0217/englishpod_0217pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0211-0220/0217/englishpod_0217dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0217",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0217.html"
@@ -2611,6 +2812,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0218pb.mp3",
     "audio_path": "0211-0220/0218/englishpod_0218pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0211-0220/0218/englishpod_0218dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0218",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0218.html"
@@ -2623,6 +2825,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0219pb.mp3",
     "audio_path": "0211-0220/0219/englishpod_0219pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0211-0220/0219/englishpod_0219dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0219",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0219.html"
@@ -2635,6 +2838,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0220pb.mp3",
     "audio_path": "0211-0220/0220/englishpod_0220pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0211-0220/0220/englishpod_0220dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0220",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0220.html"
@@ -2647,6 +2851,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0221pb.mp3",
     "audio_path": "0221-0230/0221/englishpod_0221pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0221-0230/0221/englishpod_0221dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0221",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0221.html"
@@ -2659,6 +2864,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0222pb.mp3",
     "audio_path": "0221-0230/0222/englishpod_0222pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0221-0230/0222/englishpod_0222dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0222",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0222.html"
@@ -2671,6 +2877,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0223pb.mp3",
     "audio_path": "0221-0230/0223/englishpod_0223pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0221-0230/0223/englishpod_0223dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0223",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0223.html"
@@ -2683,6 +2890,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0224pb.mp3",
     "audio_path": "0221-0230/0224/englishpod_0224pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0221-0230/0224/englishpod_0224dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0224",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0224.html"
@@ -2695,6 +2903,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0225pb.mp3",
     "audio_path": "0221-0230/0225/englishpod_0225pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0221-0230/0225/englishpod_0225dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0225",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0225.html"
@@ -2707,6 +2916,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0226pb.mp3",
     "audio_path": "0221-0230/0226/englishpod_0226pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0221-0230/0226/englishpod_0226dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0226",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0226.html"
@@ -2719,6 +2929,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0227pb.mp3",
     "audio_path": "0221-0230/0227/englishpod_0227pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0221-0230/0227/englishpod_0227dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0227",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0227.html"
@@ -2731,6 +2942,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0228pb.mp3",
     "audio_path": "0221-0230/0228/englishpod_0228pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0221-0230/0228/englishpod_0228dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0228",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0228.html"
@@ -2743,6 +2955,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0229pb.mp3",
     "audio_path": "0221-0230/0229/englishpod_0229pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0221-0230/0229/englishpod_0229dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0229",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0229.html"
@@ -2755,6 +2968,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0230pb.mp3",
     "audio_path": "0221-0230/0230/englishpod_0230pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0221-0230/0230/englishpod_0230dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0230",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0230.html"
@@ -2767,6 +2981,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0231pb.mp3",
     "audio_path": "0231-0240/0231/englishpod_0231pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0231-0240/0231/englishpod_0231dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0231",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0231.html"
@@ -2779,6 +2994,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0232pb.mp3",
     "audio_path": "0231-0240/0232/englishpod_0232pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0231-0240/0232/englishpod_0232dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0232",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0232.html"
@@ -2791,6 +3007,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0233pb.mp3",
     "audio_path": "0231-0240/0233/englishpod_0233pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0231-0240/0233/englishpod_0233dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0233",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0233.html"
@@ -2803,6 +3020,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0234pb.mp3",
     "audio_path": "0231-0240/0234/englishpod_0234pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0231-0240/0234/englishpod_0234dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0234",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0234.html"
@@ -2815,6 +3033,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0235pb.mp3",
     "audio_path": "0231-0240/0235/englishpod_0235pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0231-0240/0235/englishpod_0235dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0235",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0235.html"
@@ -2827,6 +3046,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0236pb.mp3",
     "audio_path": "0231-0240/0236/englishpod_0236pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0231-0240/0236/englishpod_0236dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0236",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0236.html"
@@ -2839,6 +3059,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0237pb.mp3",
     "audio_path": "0231-0240/0237/englishpod_0237pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0231-0240/0237/englishpod_0237dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0237",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0237.html"
@@ -2851,6 +3072,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0238pb.mp3",
     "audio_path": "0231-0240/0238/englishpod_0238pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0231-0240/0238/englishpod_0238dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0238",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0238.html"
@@ -2863,6 +3085,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0239pb.mp3",
     "audio_path": "0231-0240/0239/englishpod_0239pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0231-0240/0239/englishpod_0239dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0239",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0239.html"
@@ -2875,6 +3098,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0240pb.mp3",
     "audio_path": "0231-0240/0240/englishpod_0240pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0231-0240/0240/englishpod_0240dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0240",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0240.html"
@@ -2887,6 +3111,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0241pb.mp3",
     "audio_path": "0241-0250/0241/englishpod_0241pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0241-0250/0241/englishpod_0241dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0241",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0241.html"
@@ -2899,6 +3124,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0242pb.mp3",
     "audio_path": "0241-0250/0242/englishpod_0242pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0241-0250/0242/englishpod_0242dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0242",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0242.html"
@@ -2911,6 +3137,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0243pb.mp3",
     "audio_path": "0241-0250/0243/englishpod_0243pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0241-0250/0243/englishpod_0243dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0243",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0243.html"
@@ -2923,6 +3150,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0244pb.mp3",
     "audio_path": "0241-0250/0244/englishpod_0244pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0241-0250/0244/englishpod_0244dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0244",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0244.html"
@@ -2935,6 +3163,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0245pb.mp3",
     "audio_path": "0241-0250/0245/englishpod_0245pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0241-0250/0245/englishpod_0245dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0245",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0245.html"
@@ -2947,6 +3176,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0246pb.mp3",
     "audio_path": "0241-0250/0246/englishpod_0246pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0241-0250/0246/englishpod_0246dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0246",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0246.html"
@@ -2959,6 +3189,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0247pb.mp3",
     "audio_path": "0241-0250/0247/englishpod_0247pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0241-0250/0247/englishpod_0247dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0247",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0247.html"
@@ -2971,6 +3202,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0248pb.mp3",
     "audio_path": "0241-0250/0248/englishpod_0248pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0241-0250/0248/englishpod_0248dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0248",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0248.html"
@@ -2983,6 +3215,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0249pb.mp3",
     "audio_path": "0241-0250/0249/englishpod_0249pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0241-0250/0249/englishpod_0249dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0249",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0249.html"
@@ -2995,6 +3228,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0250pb.mp3",
     "audio_path": "0241-0250/0250/englishpod_0250pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0241-0250/0250/englishpod_0250dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0250",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0250.html"
@@ -3007,6 +3241,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0251pb.mp3",
     "audio_path": "0251-0260/0251/englishpod_0251pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0251-0260/0251/englishpod_0251dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0251",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0251.html"
@@ -3019,6 +3254,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0252pb.mp3",
     "audio_path": "0251-0260/0252/englishpod_0252pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0251-0260/0252/englishpod_0252dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0252",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0252.html"
@@ -3031,6 +3267,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0253pb.mp3",
     "audio_path": "0251-0260/0253/englishpod_0253pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0251-0260/0253/englishpod_0253dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0253",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0253.html"
@@ -3043,6 +3280,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0254pb.mp3",
     "audio_path": "0251-0260/0254/englishpod_0254pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0251-0260/0254/englishpod_0254dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0254",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0254.html"
@@ -3055,6 +3293,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0255pb.mp3",
     "audio_path": "0251-0260/0255/englishpod_0255pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0251-0260/0255/englishpod_0255dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0255",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0255.html"
@@ -3067,6 +3306,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0256pb.mp3",
     "audio_path": "0251-0260/0256/englishpod_0256pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0251-0260/0256/englishpod_0256dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0256",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0256.html"
@@ -3079,6 +3319,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0257pb.mp3",
     "audio_path": "0251-0260/0257/englishpod_0257pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0251-0260/0257/englishpod_0257dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0257",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0257.html"
@@ -3091,6 +3332,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0258pb.mp3",
     "audio_path": "0251-0260/0258/englishpod_0258pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0251-0260/0258/englishpod_0258dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0258",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0258.html"
@@ -3103,6 +3345,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0259pb.mp3",
     "audio_path": "0251-0260/0259/englishpod_0259pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0251-0260/0259/englishpod_0259dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0259",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0259.html"
@@ -3115,6 +3358,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0260pb.mp3",
     "audio_path": "0251-0260/0260/englishpod_0260pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0251-0260/0260/englishpod_0260dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0260",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0260.html"
@@ -3127,6 +3371,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0261pb.mp3",
     "audio_path": "0261-0270/0261/englishpod_0261pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0261-0270/0261/englishpod_0261dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0261",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0261.html"
@@ -3139,6 +3384,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0262pb.mp3",
     "audio_path": "0261-0270/0262/englishpod_0262pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0261-0270/0262/englishpod_0262dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0262",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0262.html"
@@ -3151,6 +3397,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0263pb.mp3",
     "audio_path": "0261-0270/0263/englishpod_0263pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0261-0270/0263/englishpod_0263dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0263",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0263.html"
@@ -3163,6 +3410,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0264pb.mp3",
     "audio_path": "0261-0270/0264/englishpod_0264pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0261-0270/0264/englishpod_0264dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0264",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0264.html"
@@ -3175,6 +3423,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0265pb.mp3",
     "audio_path": "0261-0270/0265/englishpod_0265pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0261-0270/0265/englishpod_0265dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0265",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0265.html"
@@ -3187,6 +3436,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0266pb.mp3",
     "audio_path": "0261-0270/0266/englishpod_0266pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0261-0270/0266/englishpod_0266dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0266",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0266.html"
@@ -3199,6 +3449,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0267pb.mp3",
     "audio_path": "0261-0270/0267/englishpod_0267pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0261-0270/0267/englishpod_0267dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0267",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0267.html"
@@ -3211,6 +3462,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0268pb.mp3",
     "audio_path": "0261-0270/0268/englishpod_0268pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0261-0270/0268/englishpod_0268dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0268",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0268.html"
@@ -3223,6 +3475,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0269pb.mp3",
     "audio_path": "0261-0270/0269/englishpod_0269pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0261-0270/0269/englishpod_0269dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0269",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0269.html"
@@ -3235,6 +3488,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0270pb.mp3",
     "audio_path": "0261-0270/0270/englishpod_0270pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0261-0270/0270/englishpod_0270dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0270",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0270.html"
@@ -3247,6 +3501,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0271pb.mp3",
     "audio_path": "0271-0280/0271/englishpod_0271pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0271-0280/0271/englishpod_0271dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0271",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0271.html"
@@ -3259,6 +3514,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0272pb.mp3",
     "audio_path": "0271-0280/0272/englishpod_0272pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0271-0280/0272/englishpod_0272dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0272",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0272.html"
@@ -3271,6 +3527,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0273pb.mp3",
     "audio_path": "0271-0280/0273/englishpod_0273pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0271-0280/0273/englishpod_0273dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0273",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0273.html"
@@ -3283,6 +3540,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0274pb.mp3",
     "audio_path": "0271-0280/0274/englishpod_0274pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0271-0280/0274/englishpod_0274dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0274",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0274.html"
@@ -3295,6 +3553,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0275pb.mp3",
     "audio_path": "0271-0280/0275/englishpod_0275pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0271-0280/0275/englishpod_0275dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0275",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0275.html"
@@ -3307,6 +3566,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0276pb.mp3",
     "audio_path": "0271-0280/0276/englishpod_0276pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0271-0280/0276/englishpod_0276dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0276",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0276.html"
@@ -3319,6 +3579,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0277pb.mp3",
     "audio_path": "0271-0280/0277/englishpod_0277pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0271-0280/0277/englishpod_0277dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0277",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0277.html"
@@ -3331,6 +3592,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0278pb.mp3",
     "audio_path": "0271-0280/0278/englishpod_0278pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0271-0280/0278/englishpod_0278dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0278",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0278.html"
@@ -3343,6 +3605,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0279pb.mp3",
     "audio_path": "0271-0280/0279/englishpod_0279pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0271-0280/0279/englishpod_0279dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0279",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0279.html"
@@ -3355,6 +3618,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0280pb.mp3",
     "audio_path": "0271-0280/0280/englishpod_0280pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0271-0280/0280/englishpod_0280dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0280",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0280.html"
@@ -3367,6 +3631,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0281pb.mp3",
     "audio_path": "0281-0290/0281/englishpod_0281pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0281-0290/0281/englishpod_0281dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0281",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0281.html"
@@ -3379,6 +3644,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0282pb.mp3",
     "audio_path": "0281-0290/0282/englishpod_0282pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0281-0290/0282/englishpod_0282dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0282",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0282.html"
@@ -3391,6 +3657,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0283pb.mp3",
     "audio_path": "0281-0290/0283/englishpod_0283pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0281-0290/0283/englishpod_0283dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0283",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0283.html"
@@ -3403,6 +3670,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0284pb.mp3",
     "audio_path": "0281-0290/0284/englishpod_0284pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0281-0290/0284/englishpod_0284dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0284",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0284.html"
@@ -3415,6 +3683,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0285pb.mp3",
     "audio_path": "0281-0290/0285/englishpod_0285pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0281-0290/0285/englishpod_0285dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0285",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0285.html"
@@ -3427,6 +3696,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0286pb.mp3",
     "audio_path": "0281-0290/0286/englishpod_0286pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0281-0290/0286/englishpod_0286dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0286",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0286.html"
@@ -3439,6 +3709,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0287pb.mp3",
     "audio_path": "0281-0290/0287/englishpod_0287pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0281-0290/0287/englishpod_0287dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0287",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0287.html"
@@ -3451,6 +3722,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0288pb.mp3",
     "audio_path": "0281-0290/0288/englishpod_0288pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0281-0290/0288/englishpod_0288dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0288",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0288.html"
@@ -3463,6 +3735,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0289pb.mp3",
     "audio_path": "0281-0290/0289/englishpod_0289pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0281-0290/0289/englishpod_0289dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0289",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0289.html"
@@ -3475,6 +3748,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0290pb.mp3",
     "audio_path": "0281-0290/0290/englishpod_0290pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0281-0290/0290/englishpod_0290dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0290",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0290.html"
@@ -3487,6 +3761,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0291pb.mp3",
     "audio_path": "0291-0300/0291/englishpod_0291pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0291-0300/0291/englishpod_0291dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0291",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0291.html"
@@ -3499,6 +3774,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0292pb.mp3",
     "audio_path": "0291-0300/0292/englishpod_0292pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0291-0300/0292/englishpod_0292dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0292",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0292.html"
@@ -3511,6 +3787,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0293pb.mp3",
     "audio_path": "0291-0300/0293/englishpod_0293pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0291-0300/0293/englishpod_0293dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0293",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0293.html"
@@ -3523,6 +3800,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0294pb.mp3",
     "audio_path": "0291-0300/0294/englishpod_0294pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0291-0300/0294/englishpod_0294dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0294",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0294.html"
@@ -3535,6 +3813,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0295pb.mp3",
     "audio_path": "0291-0300/0295/englishpod_0295pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0291-0300/0295/englishpod_0295dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0295",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0295.html"
@@ -3547,6 +3826,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0296pb.mp3",
     "audio_path": "0291-0300/0296/englishpod_0296pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0291-0300/0296/englishpod_0296dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0296",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0296.html"
@@ -3559,6 +3839,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0297pb.mp3",
     "audio_path": "0291-0300/0297/englishpod_0297pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0291-0300/0297/englishpod_0297dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0297",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0297.html"
@@ -3571,6 +3852,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0298pb.mp3",
     "audio_path": "0291-0300/0298/englishpod_0298pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0291-0300/0298/englishpod_0298dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0298",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0298.html"
@@ -3583,6 +3865,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0299pb.mp3",
     "audio_path": "0291-0300/0299/englishpod_0299pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0291-0300/0299/englishpod_0299dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0299",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0299.html"
@@ -3595,6 +3878,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0300pb.mp3",
     "audio_path": "0291-0300/0300/englishpod_0300pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0291-0300/0300/englishpod_0300dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0300",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0300.html"
@@ -3607,6 +3891,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0301pb.mp3",
     "audio_path": "0301-0310/0301/englishpod_0301pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0301-0310/0301/englishpod_0301dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0301",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0301.html"
@@ -3619,6 +3904,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0302pb.mp3",
     "audio_path": "0301-0310/0302/englishpod_0302pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0301-0310/0302/englishpod_0302dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0302",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0302.html"
@@ -3631,6 +3917,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0303pb.mp3",
     "audio_path": "0301-0310/0303/englishpod_0303pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0301-0310/0303/englishpod_0303dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0303",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0303.html"
@@ -3643,6 +3930,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0304pb.mp3",
     "audio_path": "0301-0310/0304/englishpod_0304pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0301-0310/0304/englishpod_0304dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0304",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0304.html"
@@ -3655,6 +3943,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0305pb.mp3",
     "audio_path": "0301-0310/0305/englishpod_0305pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0301-0310/0305/englishpod_0305dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0305",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0305.html"
@@ -3667,6 +3956,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0306pb.mp3",
     "audio_path": "0301-0310/0306/englishpod_0306pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0301-0310/0306/englishpod_0306dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0306",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0306.html"
@@ -3679,6 +3969,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0307pb.mp3",
     "audio_path": "0301-0310/0307/englishpod_0307pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0301-0310/0307/englishpod_0307dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0307",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0307.html"
@@ -3691,6 +3982,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0308pb.mp3",
     "audio_path": "0301-0310/0308/englishpod_0308pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0301-0310/0308/englishpod_0308dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0308",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0308.html"
@@ -3703,6 +3995,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0309pb.mp3",
     "audio_path": "0301-0310/0309/englishpod_0309pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0301-0310/0309/englishpod_0309dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0309",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0309.html"
@@ -3715,6 +4008,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0310pb.mp3",
     "audio_path": "0301-0310/0310/englishpod_0310pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0301-0310/0310/englishpod_0310dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0310",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0310.html"
@@ -3727,6 +4021,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0311pb.mp3",
     "audio_path": "0311-0320/0311/englishpod_0311pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0311-0320/0311/englishpod_0311dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0311",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0311.html"
@@ -3739,6 +4034,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0312pb.mp3",
     "audio_path": "0311-0320/0312/englishpod_0312pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0311-0320/0312/englishpod_0312dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0312",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0312.html"
@@ -3751,6 +4047,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0313pb.mp3",
     "audio_path": "0311-0320/0313/englishpod_0313pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0311-0320/0313/englishpod_0313dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0313",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0313.html"
@@ -3763,6 +4060,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0314pb.mp3",
     "audio_path": "0311-0320/0314/englishpod_0314pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0311-0320/0314/englishpod_0314dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0314",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0314.html"
@@ -3775,6 +4073,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0315pb.mp3",
     "audio_path": "0311-0320/0315/englishpod_0315pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0311-0320/0315/englishpod_0315dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0315",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0315.html"
@@ -3787,6 +4086,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0316pb.mp3",
     "audio_path": "0311-0320/0316/englishpod_0316pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0311-0320/0316/englishpod_0316dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0316",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0316.html"
@@ -3799,6 +4099,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0317pb.mp3",
     "audio_path": "0311-0320/0317/englishpod_0317pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0311-0320/0317/englishpod_0317dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0317",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0317.html"
@@ -3811,6 +4112,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0318pb.mp3",
     "audio_path": "0311-0320/0318/englishpod_0318pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0311-0320/0318/englishpod_0318dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0318",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0318.html"
@@ -3823,6 +4125,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0319pb.mp3",
     "audio_path": "0311-0320/0319/englishpod_0319pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0311-0320/0319/englishpod_0319dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0319",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0319.html"
@@ -3835,6 +4138,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0320pb.mp3",
     "audio_path": "0311-0320/0320/englishpod_0320pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0311-0320/0320/englishpod_0320dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0320",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0320.html"
@@ -3847,6 +4151,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0321pb.mp3",
     "audio_path": "0321-0330/0321/englishpod_0321pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0321-0330/0321/englishpod_0321dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0321",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0321.html"
@@ -3859,6 +4164,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0322pb.mp3",
     "audio_path": "0321-0330/0322/englishpod_0322pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0321-0330/0322/englishpod_0322dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0322",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0322.html"
@@ -3871,6 +4177,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0323pb.mp3",
     "audio_path": "0321-0330/0323/englishpod_0323pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0321-0330/0323/englishpod_0323dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0323",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0323.html"
@@ -3883,6 +4190,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0324pb.mp3",
     "audio_path": "0321-0330/0324/englishpod_0324pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0321-0330/0324/englishpod_0324dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0324",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0324.html"
@@ -3895,6 +4203,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0325pb.mp3",
     "audio_path": "0321-0330/0325/englishpod_0325pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0321-0330/0325/englishpod_0325dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0325",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0325.html"
@@ -3907,6 +4216,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0326pb.mp3",
     "audio_path": "0321-0330/0326/englishpod_0326pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0321-0330/0326/englishpod_0326dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0326",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0326.html"
@@ -3919,6 +4229,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0327pb.mp3",
     "audio_path": "0321-0330/0327/englishpod_0327pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0321-0330/0327/englishpod_0327dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0327",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0327.html"
@@ -3931,6 +4242,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0328pb.mp3",
     "audio_path": "0321-0330/0328/englishpod_0328pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0321-0330/0328/englishpod_0328dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0328",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0328.html"
@@ -3943,6 +4255,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0329pb.mp3",
     "audio_path": "0321-0330/0329/englishpod_0329pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0321-0330/0329/englishpod_0329dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0329",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0329.html"
@@ -3955,6 +4268,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0330pb.mp3",
     "audio_path": "0321-0330/0330/englishpod_0330pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0321-0330/0330/englishpod_0330dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0330",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0330.html"
@@ -3967,6 +4281,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0331pb.mp3",
     "audio_path": "0331-0340/0331/englishpod_0331pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0331-0340/0331/englishpod_0331dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0331",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0331.html"
@@ -3979,6 +4294,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0332pb.mp3",
     "audio_path": "0331-0340/0332/englishpod_0332pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0331-0340/0332/englishpod_0332dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0332",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0332.html"
@@ -3991,6 +4307,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0333pb.mp3",
     "audio_path": "0331-0340/0333/englishpod_0333pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0331-0340/0333/englishpod_0333dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0333",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0333.html"
@@ -4003,6 +4320,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0334pb.mp3",
     "audio_path": "0331-0340/0334/englishpod_0334pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0331-0340/0334/englishpod_0334dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0334",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0334.html"
@@ -4015,6 +4333,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0335pb.mp3",
     "audio_path": "0331-0340/0335/englishpod_0335pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0331-0340/0335/englishpod_0335dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0335",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0335.html"
@@ -4027,6 +4346,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0336pb.mp3",
     "audio_path": "0331-0340/0336/englishpod_0336pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0331-0340/0336/englishpod_0336dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0336",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0336.html"
@@ -4039,6 +4359,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0337pb.mp3",
     "audio_path": "0331-0340/0337/englishpod_0337pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0331-0340/0337/englishpod_0337dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0337",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0337.html"
@@ -4051,6 +4372,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0338pb.mp3",
     "audio_path": "0331-0340/0338/englishpod_0338pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0331-0340/0338/englishpod_0338dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0338",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0338.html"
@@ -4063,6 +4385,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0339pb.mp3",
     "audio_path": "0331-0340/0339/englishpod_0339pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0331-0340/0339/englishpod_0339dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0339",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0339.html"
@@ -4075,6 +4398,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0340pb.mp3",
     "audio_path": "0331-0340/0340/englishpod_0340pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0331-0340/0340/englishpod_0340dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0340",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0340.html"
@@ -4087,6 +4411,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0341pb.mp3",
     "audio_path": "0341-0350/0341/englishpod_0341pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0341-0350/0341/englishpod_0341dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0341",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0341.html"
@@ -4099,6 +4424,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0342pb.mp3",
     "audio_path": "0341-0350/0342/englishpod_0342pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0341-0350/0342/englishpod_0342dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0342",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0342.html"
@@ -4111,6 +4437,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0343pb.mp3",
     "audio_path": "0341-0350/0343/englishpod_0343pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0341-0350/0343/englishpod_0343dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0343",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0343.html"
@@ -4123,6 +4450,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0344pb.mp3",
     "audio_path": "0341-0350/0344/englishpod_0344pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0341-0350/0344/englishpod_0344dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0344",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0344.html"
@@ -4135,6 +4463,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0345pb.mp3",
     "audio_path": "0341-0350/0345/englishpod_0345pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0341-0350/0345/englishpod_0345dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0345",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0345.html"
@@ -4147,6 +4476,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0346pb.mp3",
     "audio_path": "0341-0350/0346/englishpod_0346pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0341-0350/0346/englishpod_0346dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0346",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0346.html"
@@ -4159,6 +4489,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0347pb.mp3",
     "audio_path": "0341-0350/0347/englishpod_0347pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0341-0350/0347/englishpod_0347dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0347",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0347.html"
@@ -4171,6 +4502,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0348pb.mp3",
     "audio_path": "0341-0350/0348/englishpod_0348pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0341-0350/0348/englishpod_0348dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0348",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0348.html"
@@ -4183,6 +4515,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0349pb.mp3",
     "audio_path": "0341-0350/0349/englishpod_0349pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0341-0350/0349/englishpod_0349dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0349",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0349.html"
@@ -4195,6 +4528,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0350pb.mp3",
     "audio_path": "0341-0350/0350/englishpod_0350pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0341-0350/0350/englishpod_0350dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0350",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0350.html"
@@ -4207,6 +4541,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0351pb.mp3",
     "audio_path": "0351-0360/0351/englishpod_0351pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0351-0360/0351/englishpod_0351dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0351",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0351.html"
@@ -4219,6 +4554,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0352pb.mp3",
     "audio_path": "0351-0360/0352/englishpod_0352pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0351-0360/0352/englishpod_0352dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0352",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0352.html"
@@ -4231,6 +4567,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0353pb.mp3",
     "audio_path": "0351-0360/0353/englishpod_0353pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0351-0360/0353/englishpod_0353dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0353",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0353.html"
@@ -4243,6 +4580,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0354pb.mp3",
     "audio_path": "0351-0360/0354/englishpod_0354pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0351-0360/0354/englishpod_0354dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0354",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0354.html"
@@ -4255,6 +4593,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0355pb.mp3",
     "audio_path": "0351-0360/0355/englishpod_0355pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0351-0360/0355/englishpod_0355dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0355",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0355.html"
@@ -4267,6 +4606,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0356pb.mp3",
     "audio_path": "0351-0360/0356/englishpod_0356pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0351-0360/0356/englishpod_0356dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0356",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0356.html"
@@ -4279,6 +4619,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0357pb.mp3",
     "audio_path": "0351-0360/0357/englishpod_0357pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0351-0360/0357/englishpod_0357dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0357",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0357.html"
@@ -4291,6 +4632,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0358pb.mp3",
     "audio_path": "0351-0360/0358/englishpod_0358pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0351-0360/0358/englishpod_0358dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0358",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0358.html"
@@ -4303,6 +4645,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0359pb.mp3",
     "audio_path": "0351-0360/0359/englishpod_0359pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0351-0360/0359/englishpod_0359dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0359",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0359.html"
@@ -4315,6 +4658,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0360pb.mp3",
     "audio_path": "0351-0360/0360/englishpod_0360pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0351-0360/0360/englishpod_0360dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0360",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0360.html"
@@ -4327,6 +4671,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0361pb.mp3",
     "audio_path": "0361-0365/0361/englishpod_0361pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0361-0365/0361/englishpod_0361dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0361",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0361.html"
@@ -4339,6 +4684,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0362pb.mp3",
     "audio_path": "0361-0365/0362/englishpod_0362pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0361-0365/0362/englishpod_0362dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0362",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0362.html"
@@ -4351,6 +4697,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0363pb.mp3",
     "audio_path": "0361-0365/0363/englishpod_0363pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0361-0365/0363/englishpod_0363dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0363",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0363.html"
@@ -4363,6 +4710,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0364pb.mp3",
     "audio_path": "0361-0365/0364/englishpod_0364pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0361-0365/0364/englishpod_0364dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0364",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0364.html"
@@ -4375,6 +4723,7 @@
     "mp3": "https://archive.org/download/englishpod_all/englishpod_0365pb.mp3",
     "audio_path": "0361-0365/0365/englishpod_0365pb.mp3",
     "audio_kind": "pb",
+    "dialogue_path": "0361-0365/0365/englishpod_0365dg.mp3",
     "poster": "https://i1.sndcdn.com/artworks-000231297698-mkthbe-t500x500.jpg",
     "transcript_id": "englishpod_0365",
     "transcript_url": "https://archive.org/download/englishpod_all/englishpod_0365.html"

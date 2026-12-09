@@ -1,6 +1,6 @@
 /**
- * Resolves an `audio_path` for every episode from the linyuanzky/englishpod365
- * GitHub repo and writes it into src/data/episodes.json.
+ * Resolves full-episode and dialogue-only audio paths from linyuanzky/englishpod365
+ * and writes them into src/data/episodes.json.
  *
  * File names in that repo carry a per-episode letter prefix that cannot be
  * derived from the episode number (englishpod_B0001pr, englishpod_C0019pb,
@@ -106,7 +106,7 @@ async function main() {
             unmapped.push(ep.id);
             // Drop any stale mapping rather than leaving a path that no longer
             // exists in the pinned commit.
-            const { audio_path: _p, audio_kind: _k, ...rest } = ep;
+            const { audio_path: _p, audio_kind: _k, dialogue_path: _d, ...rest } = ep;
             return rest;
         }
         kindCounts[kind] = (kindCounts[kind] || 0) + 1;
@@ -119,6 +119,7 @@ async function main() {
             mp3: ep.mp3,
             audio_path: available[kind],
             audio_kind: kind,
+            dialogue_path: available.dg,
             poster: ep.poster,
             transcript_id: ep.transcript_id,
             transcript_url: ep.transcript_url,

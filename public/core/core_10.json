@@ -2982,41 +2982,6 @@
     "exEp": 103
   },
   {
-    "word": "cat",
-    "ipa": "kæt",
-    "def": "a small furry pet",
-    "vi": "con mèo",
-    "viDef": "con vật nuôi nhỏ có lông",
-    "ex": "You brought your cat into the office?!",
-    "exHit": "cat",
-    "exVi": "Ông mang cả mèo lên văn phòng à?!",
-    "syn": [
-      {
-        "en": "kitty",
-        "vi": "mèo (thân mật)",
-        "ipa": "ˈkɪti"
-      }
-    ],
-    "col": [
-      {
-        "en": "scaredy cat",
-        "vi": "đồ nhát gan",
-        "ipa": "ˈskɛɹdi kæt"
-      },
-      {
-        "en": "let the cat out of the bag",
-        "vi": "lỡ lộ bí mật",
-        "ipa": "lɛt ðə kæt aʊt ʌv ðə bæɡ"
-      },
-      {
-        "en": "cat person",
-        "vi": "người thích mèo",
-        "ipa": "kæt ˈpɝsən"
-      }
-    ],
-    "exEp": 318
-  },
-  {
     "word": "square",
     "ipa": "skwɛɹ",
     "def": "a shape with four equal sides",

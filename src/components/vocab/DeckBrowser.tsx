@@ -3,7 +3,13 @@ import type { ReactNode } from 'react'
 import { Check, List, Loader2, Plus, Search } from 'lucide-react'
 import classNames from 'classnames'
 import { navigate } from '../../lib/hooks'
-import { CORE_DECK_IDS, coreDeckName, coreGroup } from '../../lib/coreDecks'
+import {
+  CORE_DECK_IDS,
+  CORE_STUDY_WORD_COUNT,
+  coreDeckName,
+  coreDeckSize,
+  coreGroup,
+} from '../../lib/coreDecks'
 import { addDeckById, removeDeck, useSrs } from '../../lib/srsStore'
 import type { Episode } from '../../types'
 
@@ -48,11 +54,11 @@ export default function DeckBrowser({ episodes, onOpenEpisode }: DeckBrowserProp
     <main className='max-w-2xl mx-auto px-4 pb-16'>
       <h1 className='pt-2 text-3xl font-bold tracking-tight'>Chọn bộ từ</h1>
       <p className='mt-1 text-sm text-zinc-500 dark:text-zinc-400'>
-        Chọn nhóm 1000 từ phổ biến, hoặc thêm bài podcast bạn đã nghe để ôn lại từ vựng của bài.
+        Chọn một nhóm từ phổ biến, hoặc thêm bài podcast bạn đã nghe để ôn lại từ vựng của bài.
       </p>
 
       <section className='mt-6'>
-        <h2 className='text-lg font-bold tracking-tight'>1000 từ phổ biến</h2>
+        <h2 className='text-lg font-bold tracking-tight'>{CORE_STUDY_WORD_COUNT} từ phổ biến</h2>
         <p className='mt-1 text-xs text-zinc-500 dark:text-zinc-400'>
           Những từ gặp nhiều nhất trong hội thoại, xếp theo{' '}
           <a
@@ -72,7 +78,7 @@ export default function DeckBrowser({ episodes, onOpenEpisode }: DeckBrowserProp
               id={id}
               badge={`T${coreGroup(id)}`}
               title={coreDeckName(id)}
-              detail='100 từ'
+              detail={`${coreDeckSize(id)} từ`}
               error='Nhóm này đang được soạn'
               added={srs.decks.includes(id)}
               status={status[id]}

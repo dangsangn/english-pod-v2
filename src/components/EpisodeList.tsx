@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { CircleCheck, PlayCircle, Search } from 'lucide-react'
 import classNames from 'classnames'
 import type { Episode } from '../types'
-import { nextLessonStep, useSrs } from '../lib/srsStore'
+import { nextLessonStep, useSrsValue } from '../lib/srsStore'
 
 interface EpisodeListProps {
   episodes: Episode[]
@@ -13,7 +13,7 @@ interface EpisodeListProps {
 export default function EpisodeList({ episodes, currentId, onSelect }: EpisodeListProps) {
   const [search, setSearch] = useState('')
   const currentRef = useRef<HTMLButtonElement>(null)
-  const srs = useSrs()
+  const lessons = useSrsValue((state) => state.lessons)
 
   // Keep the playing episode in view when it changes (next/previous, sync).
   useEffect(() => {
@@ -47,9 +47,12 @@ export default function EpisodeList({ episodes, currentId, onSelect }: EpisodeLi
       <ul className='flex-1 overflow-y-auto'>
         {filtered.map((ep) => {
           const current = ep.id === currentId
-          const loopDone = nextLessonStep(srs.lessons[ep.id]) === null
+          const loopDone = nextLessonStep(lessons[ep.id]) === null
           return (
-            <li key={ep.id}>
+            <li
+              key={ep.id}
+              className='[content-visibility:auto] [contain-intrinsic-size:auto_73px]'
+            >
               <button
                 type='button'
                 ref={current ? currentRef : undefined}

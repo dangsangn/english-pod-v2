@@ -733,34 +733,6 @@
     "exEp": 289
   },
   {
-    "word": "water",
-    "ipa": "ˈwɔtɚ",
-    "def": "the clear liquid we drink",
-    "vi": "nước",
-    "viDef": "chất lỏng trong suốt mà ta uống",
-    "ex": "Oh, the electric company, gas company and water company!",
-    "exHit": "water",
-    "exVi": "Ồ, công ty điện, công ty gas và công ty nước ạ!",
-    "col": [
-      {
-        "en": "a glass of water",
-        "vi": "một ly nước",
-        "ipa": "ə ɡlæs ʌv ˈwɔtɚ"
-      },
-      {
-        "en": "bottled water",
-        "vi": "nước đóng chai",
-        "ipa": "ˈbɑtəld ˈwɔtɚ"
-      },
-      {
-        "en": "tap water",
-        "vi": "nước máy",
-        "ipa": "tæp ˈwɔtɚ"
-      }
-    ],
-    "exEp": 188
-  },
-  {
     "word": "follow",
     "ipa": "ˈfɑloʊ",
     "def": "go or come after someone",
@@ -1916,36 +1888,6 @@
       }
     ],
     "exEp": 318
-  },
-  {
-    "word": "girl",
-    "ipa": "ɡɝl",
-    "def": "a female child or young woman",
-    "vi": "cô gái, bé gái",
-    "viDef": "trẻ em gái hoặc phụ nữ trẻ",
-    "ex": "Stupid girl, making me spend so much money, now I have to get it from the ATM...",
-    "exHit": "girl",
-    "exVi": "Con bé ngốc, bắt mình tiêu nhiều tiền thế này, giờ mình phải ra cây ATM rút...",
-    "syn": [
-      {
-        "en": "lady",
-        "vi": "quý cô",
-        "ipa": "ˈleɪdi"
-      }
-    ],
-    "col": [
-      {
-        "en": "little girl",
-        "vi": "bé gái",
-        "ipa": "ˈlɪtəl ɡɝl"
-      },
-      {
-        "en": "girls' night out",
-        "vi": "buổi đi chơi của hội chị em",
-        "ipa": "ɡɝlz naɪt aʊt"
-      }
-    ],
-    "exEp": 83
   },
   {
     "word": "real",
@@ -3309,46 +3251,6 @@
       }
     ],
     "exEp": 364
-  },
-  {
-    "word": "drink",
-    "ipa": "dɹɪŋk",
-    "def": "take liquid into your mouth",
-    "vi": "uống",
-    "viDef": "đưa chất lỏng vào miệng",
-    "ex": "Would you like anything to drink?",
-    "exHit": "drink",
-    "exVi": "Anh có muốn uống gì không ạ?",
-    "syn": [
-      {
-        "en": "sip",
-        "vi": "nhấp, uống từng ngụm",
-        "ipa": "sɪp"
-      },
-      {
-        "en": "have",
-        "vi": "uống, dùng",
-        "ipa": "hæv"
-      }
-    ],
-    "col": [
-      {
-        "en": "something to drink",
-        "vi": "gì đó để uống",
-        "ipa": "ˈsʌmθɪŋ tu dɹɪŋk"
-      },
-      {
-        "en": "drink water",
-        "vi": "uống nước",
-        "ipa": "dɹɪŋk ˈwɔtɚ"
-      },
-      {
-        "en": "go for a drink",
-        "vi": "đi uống nước",
-        "ipa": "ɡoʊ fɔɹ ə dɹɪŋk"
-      }
-    ],
-    "exEp": 303
   },
   {
     "word": "step",

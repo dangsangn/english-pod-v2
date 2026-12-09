@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useImperativeHandle, useRef, useState } from 'react'
+import { flushSync } from 'react-dom'
 import {
   Play,
   Pause,
@@ -13,15 +14,17 @@ import {
   Loader2,
   AlertTriangle,
   RotateCw,
+  MessagesSquare,
 } from 'lucide-react'
-import type { MouseEvent } from 'react'
+import type { MouseEvent, Ref } from 'react'
 import classNames from 'classnames'
-import { getAudioSources } from '../lib/audioSources'
+import { getAudioSources, getDialogueSources } from '../lib/audioSources'
 import type { Episode } from '../types'
 
 const SPEEDS = [0.5, 0.75, 1, 1.25, 1.5, 2]
 const SKIP_SECONDS = 10
 const KEY_SEEK_SECONDS = 5
+type Track = 'full' | 'dialogue'
 
 function formatTime(time: number) {
   if (!time || isNaN(time)) return '0:00'
@@ -30,7 +33,12 @@ function formatTime(time: number) {
   return `${minutes}:${seconds.toString().padStart(2, '0')}`
 }
 
+export interface AudioPlayerHandle {
+  playFullEpisode: () => void
+}
+
 interface AudioPlayerProps {
+  ref?: Ref<AudioPlayerHandle>
   episode: Episode
   onNext: () => void
   onPrev: () => void
@@ -41,11 +49,10 @@ interface AudioPlayerProps {
   onPlayingChange?: (playing: boolean) => void
   /** The episode played to its end (before any loop or move to the next one). */
   onEnded?: (episodeId: number) => void
-  /** Bumped to ask for the episode from the top; ignored while it is playing. */
-  playRequest?: number
 }
 
 const AudioPlayer = ({
+  ref,
   episode,
   onNext,
   onPrev,
@@ -57,7 +64,6 @@ const AudioPlayer = ({
   autoPlay = true,
   onPlayingChange,
   onEnded,
-  playRequest = 0,
 }: AudioPlayerProps) => {
   const audioRef = useRef<HTMLAudioElement>(null)
   // Read by the load effect, which must not autoplay while suspended.
@@ -79,7 +85,9 @@ const AudioPlayer = ({
 
   // Source failover: no single host is reliable, so we walk an ordered list and
   // move to the next one whenever the current URL errors out.
-  const sources = getAudioSources(episode)
+  const [track, setTrack] = useState<Track>('full')
+  const isDialogue = track === 'dialogue'
+  const sources = isDialogue ? getDialogueSources(episode) : getAudioSources(episode)
   const [sourceIndex, setSourceIndex] = useState(0)
   const [loadFailed, setLoadFailed] = useState(false)
   const [reloadNonce, setReloadNonce] = useState(0)
@@ -92,6 +100,7 @@ const AudioPlayer = ({
   // fallback URL and kicks off a wasted request.
   if (renderedEpisodeId !== episode.id) {
     setRenderedEpisodeId(episode.id)
+    setTrack('full')
     setSourceIndex(0)
     setLoadFailed(false)
     setProgress(0)
@@ -124,8 +133,9 @@ const AudioPlayer = ({
     const shouldPlay = (sourceIndex === 0 && autoPlay) || wasPlaying
 
     const onLoadedMetadata = () => {
+      resumeRef.current = { time: 0, wasPlaying: false }
       if (time > 0) audio.currentTime = time
-      if (!shouldPlay || suspendedRef.current) return
+      if (!shouldPlay || suspendedRef.current || !audio.paused) return
       audio
         .play()
         .then(() => setIsPlaying(true))
@@ -140,7 +150,9 @@ const AudioPlayer = ({
   const handleError = () => {
     // Read the position from state, not from the element: a failed load has
     // already reset audio.currentTime to 0 by the time this fires.
-    resumeRef.current = { time: currentTime, wasPlaying: isPlaying }
+    if (!resumeRef.current.wasPlaying) {
+      resumeRef.current = { time: currentTime, wasPlaying: isPlaying }
+    }
 
     if (sourceIndex < sources.length - 1) {
       setSourceIndex(sourceIndex + 1)
@@ -161,6 +173,39 @@ const AudioPlayer = ({
     // Forces the load effect to re-run even when sourceIndex is already 0.
     setReloadNonce((n) => n + 1)
   }
+
+  const selectTrack = (nextTrack: Track) => {
+    resumeRef.current = { time: 0, wasPlaying: true }
+    setTrack(nextTrack)
+    setSourceIndex(0)
+    setLoadFailed(false)
+    setIsPlaying(false)
+    setProgress(0)
+    setCurrentTime(0)
+    setDuration(0)
+  }
+
+  const playTrackFromStart = (nextTrack: Track) => {
+    const audio = audioRef.current
+    if (!audio) return
+
+    if (nextTrack !== track || loadFailed) {
+      // Commit the new source before calling play in the tap's call stack (iOS).
+      flushSync(() => {
+        selectTrack(nextTrack)
+        setReloadNonce((n) => n + 1)
+      })
+    } else {
+      audio.currentTime = 0
+    }
+    audio.play().catch(() => {})
+  }
+
+  useImperativeHandle(ref, () => ({
+    playFullEpisode() {
+      if (isDialogue || audioRef.current?.paused) playTrackFromStart('full')
+    },
+  }))
 
   // Volume & Mute effect
   useEffect(() => {
@@ -189,21 +234,6 @@ const AudioPlayer = ({
         .catch(() => setIsPlaying(false))
     }
   }, [suspended])
-
-  // The lesson bar's Nghe / Nghe lại: the episode from the top, unless it is
-  // already playing. The first value is where we start, not a request.
-  const playRequestRef = useRef(playRequest)
-  useEffect(() => {
-    if (playRequest === playRequestRef.current) return
-    playRequestRef.current = playRequest
-    const audio = audioRef.current
-    if (!audio || !audio.paused) return
-    audio.currentTime = 0
-    audio
-      .play()
-      .then(() => setIsPlaying(true))
-      .catch(() => setIsPlaying(false))
-  }, [playRequest])
 
   // Playback Speed effect
   useEffect(() => {
@@ -257,15 +287,14 @@ const AudioPlayer = ({
   }
 
   const handleEnded = () => {
-    onEnded?.(episode.id)
+    if (!isDialogue) onEnded?.(episode.id)
     setIsPlaying(false)
     if (isLooping) {
       // onEnded comes from the element, so it is there.
       const audio = audioRef.current!
       audio.currentTime = 0
-      audio.play()
-      setIsPlaying(true)
-    } else if (autoPlayNext && hasNext) {
+      audio.play().catch(() => {})
+    } else if (!isDialogue && autoPlayNext && hasNext) {
       onNext()
     }
   }
@@ -280,10 +309,17 @@ const AudioPlayer = ({
         onTimeUpdate={handleTimeUpdate}
         // From the element itself, so pausing from headphones or the lock
         // screen counts too.
-        onPlay={() => onPlayingChange?.(true)}
-        onPause={() => onPlayingChange?.(false)}
+        onPlay={() => {
+          setIsPlaying(true)
+          onPlayingChange?.(true)
+        }}
+        onPause={() => {
+          setIsPlaying(false)
+          onPlayingChange?.(false)
+        }}
         onEnded={handleEnded}
         onError={handleError}
+        onLoadedMetadata={handleTimeUpdate}
         onWaiting={() => setIsBuffering(true)}
         onCanPlay={() => setIsBuffering(false)}
         onLoadStart={() => setIsBuffering(true)}
@@ -293,7 +329,11 @@ const AudioPlayer = ({
         <div className='flex items-center justify-between gap-3 rounded-lg border border-red-200 bg-red-50 px-3 py-2 dark:border-red-900/50 dark:bg-red-950/30'>
           <div className='flex items-center gap-2 text-sm text-red-700 dark:text-red-300'>
             <AlertTriangle size={16} className='shrink-0' />
-            <span>Couldn&apos;t load this episode from any source.</span>
+            <span>
+              {isDialogue
+                ? 'Không tải được đoạn hội thoại.'
+                : 'Couldn’t load this episode from any source.'}
+            </span>
           </div>
           <button
             type='button'
@@ -305,6 +345,32 @@ const AudioPlayer = ({
           </button>
         </div>
       )}
+
+      <div className='flex flex-wrap items-center gap-2'>
+        <button
+          type='button'
+          aria-pressed={isDialogue}
+          onClick={() => playTrackFromStart('dialogue')}
+          className={classNames(
+            'inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-sm font-semibold transition-colors',
+            isDialogue
+              ? 'bg-indigo-600 text-white hover:bg-indigo-700'
+              : 'bg-indigo-50 text-indigo-700 hover:bg-indigo-100 dark:bg-indigo-500/15 dark:text-indigo-300 dark:hover:bg-indigo-500/25',
+          )}
+        >
+          <MessagesSquare size={16} aria-hidden='true' />
+          Play Dialogue
+        </button>
+        {isDialogue && (
+          <button
+            type='button'
+            onClick={() => playTrackFromStart('full')}
+            className='rounded-full px-3 py-1.5 text-sm font-medium text-zinc-600 hover:bg-zinc-100 dark:text-zinc-300 dark:hover:bg-zinc-800'
+          >
+            Full Episode
+          </button>
+        )}
+      </div>
 
       {/* Progress Bar */}
       <div
@@ -435,8 +501,9 @@ const AudioPlayer = ({
             type='button'
             onClick={() => setAutoPlayNext((on) => !on)}
             aria-pressed={autoPlayNext}
+            disabled={isDialogue}
             className={classNames(
-              'p-2 rounded-lg transition-colors',
+              'p-2 rounded-lg transition-colors disabled:opacity-40',
               autoPlayNext
                 ? 'text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-900/30'
                 : 'text-zinc-400 hover:text-zinc-600 dark:hover:text-zinc-300',

@@ -7,7 +7,7 @@ import { addLineTranslateButtons } from '../lib/lineTranslate'
 import { speakWord } from '../lib/speech'
 import { highlightVocab } from '../lib/highlightVocab'
 import { isLeech, stageOf } from '../lib/srs'
-import { useSrs } from '../lib/srsStore'
+import { useSrsValue } from '../lib/srsStore'
 import TranslatePopover from './TranslatePopover'
 import WordPopover from './WordPopover'
 import type { WordTarget } from './WordPopover'
@@ -34,13 +34,13 @@ const dialogueFetcher = (url: string): Promise<string[] | null> =>
 // One card at a time, for a line's translation or a highlighted word.
 type Lookup = { kind: 'line'; target: LineTarget } | { kind: 'word'; target: WordTarget }
 
-const Transcript = ({ episode }: { episode: Episode }) => {
+const Transcript = ({ episode, suspended }: { episode: Episode; suspended: boolean }) => {
   const [isVisible, setIsVisible] = useState(false)
   // The open card (a line's translation or a word), and the element it is for.
   const [lookup, setLookup] = useState<Lookup | null>(null)
   const contentRef = useRef<HTMLDivElement>(null)
   const activeButtonRef = useRef<HTMLElement | null>(null)
-  const srs = useSrs()
+  const cards = useSrsValue((state) => (isVisible && !suspended ? state.cards : null))
 
   const swrKey =
     isVisible && episode.transcript_id ? `./transcripts/${episode.transcript_id}.html` : null
@@ -89,13 +89,17 @@ const Transcript = ({ episode }: { episode: Episode }) => {
   // effect above, so answering a card recolours the words without injecting
   // the transcript again; it re-runs whenever that effect does.
   useEffect(() => {
+    if (!cards) return
     contentRef.current?.querySelectorAll<HTMLElement>('mark.vocab-hit').forEach((mark) => {
-      const card = srs.cards[mark.dataset.card ?? '']
-      if (card) mark.dataset.stage = stageOf(card)
-      else delete mark.dataset.stage
+      const card = cards[mark.dataset.card ?? '']
+      const stage = card ? stageOf(card) : undefined
+      if (mark.dataset.stage !== stage) {
+        if (stage) mark.dataset.stage = stage
+        else delete mark.dataset.stage
+      }
       mark.toggleAttribute('data-leech', Boolean(card && isLeech(card)))
     })
-  }, [srs.cards, content, loading, vocab, lineTranslations])
+  }, [cards, content, loading, vocab, lineTranslations])
 
   const ACTIVE_CLASSES = ['line-translate-active', 'vocab-hit-active']
 
@@ -207,6 +211,7 @@ const Transcript = ({ episode }: { episode: Episode }) => {
 
       {lookup &&
         isVisible &&
+        !suspended &&
         (lookup.kind === 'line' ? (
           <TranslatePopover target={lookup.target} anchor={activeButtonRef} onClose={closeLookup} />
         ) : (

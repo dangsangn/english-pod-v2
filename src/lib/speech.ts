@@ -26,7 +26,7 @@ import { pickVoice } from './voices.ts'
 import { normalizeText } from './vocabulary.ts'
 
 const synth = typeof window !== 'undefined' ? window.speechSynthesis : undefined
-export const dictionaryPronunciationEnabled =
+const dictionaryPronunciationEnabled =
   import.meta.env?.VITE_MERRIAM_WEBSTER_PRONUNCIATION === 'true'
 
 /** False where the browser has no speech synthesis at all (the games skip listening then). */

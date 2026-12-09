@@ -9,6 +9,7 @@
 
 import fs from 'fs';
 import path from 'path';
+import { CORE_BASE, coreDeckSize, isCoreStudyWord } from '../src/lib/coreDecks.ts';
 import { cardId } from '../src/lib/srs.ts';
 import {
     CORE_GROUPS, CORE_GROUP_SIZE, CORE_OUT_DIR, CORE_SIZE, coreFileFor, coreFileForGroup, coreOutFor,
@@ -104,7 +105,9 @@ for (let g = 1; g <= CORE_GROUPS; g++) {
         .filter((r) => r.file === coreFileForGroup(g))
         .map((r) => r.row)
         .sort((a, b) => a.rank - b.rank);
-    const complete = source.length === CORE_GROUP_SIZE && source.every(isCoreComplete);
+    const selected = source.filter((row) => isCoreStudyWord(cardId(row.w)));
+    expect(`${name} selected count`, selected.length, coreDeckSize(CORE_BASE + g));
+    const complete = source.length === CORE_GROUP_SIZE && selected.every(isCoreComplete);
     if (!fs.existsSync(out)) {
         if (complete) problems.push(`${name} is missing — run node scripts/build_core.js`);
         continue;
@@ -118,7 +121,7 @@ for (let g = 1; g <= CORE_GROUPS; g++) {
     const noIpa = (items) => items?.map(({ en, vi }) => ({ en, vi }));
     const comparable = (e) => ({ ...e, ipa: undefined, syn: noIpa(e.syn), col: noIpa(e.col) });
     expect(`${name} matches its source`, built.map(comparable),
-        source.map((row) => comparable(toCoreEntry(row, () => ''))));
+        selected.map((row) => comparable(toCoreEntry(row, () => ''))));
 }
 
 // ------------------------------------------------------------------ report

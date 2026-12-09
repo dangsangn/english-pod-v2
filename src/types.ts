@@ -9,6 +9,7 @@ export interface Episode {
   mp3: string
   audio_path?: string
   audio_kind?: string
+  dialogue_path?: string
   poster: string
   transcript_id: string
   transcript_url: string

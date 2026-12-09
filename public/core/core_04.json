@@ -2375,50 +2375,6 @@
     "exEp": 196
   },
   {
-    "word": "boy",
-    "ipa": "bɔɪ",
-    "def": "a male child or young man",
-    "vi": "con trai, cậu bé",
-    "viDef": "trẻ em hoặc thanh niên nam",
-    "ex": "Is it a boy or a girl?",
-    "exHit": "boy",
-    "exVi": "Con trai hay con gái vậy?",
-    "syn": [
-      {
-        "en": "kid",
-        "vi": "đứa trẻ",
-        "ipa": "kɪd"
-      },
-      {
-        "en": "lad",
-        "vi": "chàng trai (thân mật)",
-        "ipa": "læd"
-      },
-      {
-        "en": "guy",
-        "vi": "anh chàng",
-        "ipa": "ɡaɪ"
-      }
-    ],
-    "col": [
-      {
-        "en": "little boy",
-        "vi": "cậu bé",
-        "ipa": "ˈlɪtəl bɔɪ"
-      },
-      {
-        "en": "oh boy",
-        "vi": "trời ơi",
-        "ipa": "oʊ bɔɪ"
-      },
-      {
-        "en": "good boy",
-        "vi": "ngoan lắm",
-        "ipa": "ɡʊd bɔɪ"
-      }
-    ]
-  },
-  {
     "word": "evidence",
     "ipa": "ˈɛvədəns",
     "def": "something that shows a thing is true",
@@ -3518,46 +3474,6 @@
         "ipa": "ˈtɹævəl laɪt"
       }
     ]
-  },
-  {
-    "word": "red",
-    "ipa": "ɹɛd",
-    "def": "the color of blood",
-    "vi": "đỏ, màu đỏ",
-    "viDef": "màu của máu",
-    "ex": "I'm not going to run a red light!",
-    "exHit": "red",
-    "exVi": "Tôi không vượt đèn đỏ đâu!",
-    "syn": [
-      {
-        "en": "scarlet",
-        "vi": "đỏ tươi",
-        "ipa": "ˈskɑɹlət"
-      },
-      {
-        "en": "crimson",
-        "vi": "đỏ thẫm",
-        "ipa": "ˈkɹɪmzən"
-      }
-    ],
-    "col": [
-      {
-        "en": "red wine",
-        "vi": "rượu vang đỏ",
-        "ipa": "ɹɛd waɪn"
-      },
-      {
-        "en": "red light",
-        "vi": "đèn đỏ",
-        "ipa": "ɹɛd laɪt"
-      },
-      {
-        "en": "turn red",
-        "vi": "đỏ mặt",
-        "ipa": "tɝn ɹɛd"
-      }
-    ],
-    "exEp": 16
   },
   {
     "word": "animal",

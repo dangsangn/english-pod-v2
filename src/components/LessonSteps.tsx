@@ -2,7 +2,14 @@ import { useState } from 'react'
 import { Check, Loader2 } from 'lucide-react'
 import classNames from 'classnames'
 import { navigate } from '../lib/hooks'
-import { addEpisodeDeck, LESSON_STEPS, markLesson, nextLessonStep, useSrs } from '../lib/srsStore'
+import {
+  addEpisodeDeck,
+  getSrsState,
+  LESSON_STEPS,
+  markLesson,
+  nextLessonStep,
+  useSrsValue,
+} from '../lib/srsStore'
 import type { LessonStep } from '../lib/srsStore'
 import type { Episode } from '../types'
 
@@ -27,8 +34,7 @@ interface LessonStepsProps {
  * audio plays to the end (srsStore.listenedTo) or by "Đã nghe xong".
  */
 export default function LessonSteps({ episode, onListen }: LessonStepsProps) {
-  const srs = useSrs()
-  const progress = srs.lessons[episode.id]
+  const progress = useSrsValue((state) => state.lessons[episode.id])
   const next = nextLessonStep(progress)
   const [status, setStatus] = useState<{ id: number | null; state: 'idle' | 'loading' | 'error' }>({
     id: null,
@@ -39,7 +45,7 @@ export default function LessonSteps({ episode, onListen }: LessonStepsProps) {
 
   // The study steps need the episode's words: add its deck on first use.
   const study = async (page: 'study' | 'play') => {
-    if (!srs.decks.includes(episode.id)) {
+    if (!getSrsState().decks.includes(episode.id)) {
       setStatus({ id: episode.id, state: 'loading' })
       try {
         await addEpisodeDeck(episode)

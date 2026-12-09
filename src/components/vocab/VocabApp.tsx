@@ -1,17 +1,17 @@
-import { useEffect } from 'react'
+import { lazy, Suspense, useEffect } from 'react'
 import type { ReactNode } from 'react'
-import { ChevronLeft, Headphones } from 'lucide-react'
+import { ChevronLeft, Headphones, Loader2 } from 'lucide-react'
 import ThemeToggle from '../ThemeToggle'
-import PronunciationCredit from '../PronunciationCredit'
 import { navigate } from '../../lib/hooks'
 import { isCoreDeck } from '../../lib/coreDecks'
 import { backfillCardContent } from '../../lib/srsStore'
 import VocabHome from './VocabHome'
-import DeckBrowser from './DeckBrowser'
-import GameSession from './GameSession'
-import StudySession from './StudySession'
-import WordList from './WordList'
 import type { Episode } from '../../types'
+
+const StudySession = lazy(() => import('./StudySession'))
+const GameSession = lazy(() => import('./GameSession'))
+const DeckBrowser = lazy(() => import('./DeckBrowser'))
+const WordList = lazy(() => import('./WordList'))
 
 interface VocabAppProps {
   route: string
@@ -37,15 +37,17 @@ export default function VocabApp({ route, episodes, onOpenEpisode }: VocabAppPro
     const lessonStep = mode === 'lesson' ? (page === 'play' ? 'review' : 'preview') : undefined
     return (
       <Shell>
-        <Session
-          // A new scope is a new session: remount rather than patch state.
-          key={route}
-          episodeId={episodeId}
-          episode={episodes.find((e) => e.id === episodeId)}
-          lessonStep={lessonStep}
-          // From the lesson bar, back to the episode page it came from.
-          onExit={() => navigate(lessonStep ? '' : 'vocab')}
-        />
+        <Suspense fallback={<Loading label='Đang tải buổi học' />}>
+          <Session
+            // A new scope is a new session: remount rather than patch state.
+            key={route}
+            episodeId={episodeId}
+            episode={episodes.find((e) => e.id === episodeId)}
+            lessonStep={lessonStep}
+            // From the lesson bar, back to the episode page it came from.
+            onExit={() => navigate(lessonStep ? '' : 'vocab')}
+          />
+        </Suspense>
       </Shell>
     )
   }
@@ -80,21 +82,32 @@ export default function VocabApp({ route, episodes, onOpenEpisode }: VocabAppPro
         </div>
       </header>
 
-      {page === 'decks' ? (
-        <DeckBrowser episodes={episodes} onOpenEpisode={onOpenEpisode} />
-      ) : episode || coreDeckId !== null ? (
-        <WordList
-          key={route}
-          episode={episode}
-          coreDeckId={coreDeckId}
-          onOpenEpisode={onOpenEpisode}
-        />
-      ) : page === 'words' ? (
-        <WordList key={route} initialFilter={param} onOpenEpisode={onOpenEpisode} />
-      ) : (
-        <VocabHome episodes={episodes} onOpenEpisode={onOpenEpisode} />
-      )}
+      <Suspense fallback={<Loading label='Đang tải danh sách từ vựng' />}>
+        {page === 'decks' ? (
+          <DeckBrowser episodes={episodes} onOpenEpisode={onOpenEpisode} />
+        ) : episode || coreDeckId !== null ? (
+          <WordList
+            key={route}
+            episode={episode}
+            coreDeckId={coreDeckId}
+            onOpenEpisode={onOpenEpisode}
+          />
+        ) : page === 'words' ? (
+          <WordList key={route} initialFilter={param} onOpenEpisode={onOpenEpisode} />
+        ) : (
+          <VocabHome episodes={episodes} onOpenEpisode={onOpenEpisode} />
+        )}
+      </Suspense>
     </Shell>
+  )
+}
+
+function Loading({ label }: { label: string }) {
+  return (
+    <div role='status' className='grid min-h-[50vh] place-items-center text-zinc-500'>
+      <Loader2 className='animate-spin' aria-hidden='true' />
+      <span className='sr-only'>{label}</span>
+    </div>
   )
 }
 
@@ -104,9 +117,6 @@ function Shell({ children }: { children: ReactNode }) {
   return (
     <div className='fixed inset-0 z-[60] overflow-y-auto overflow-x-hidden bg-[#fbf6ef] dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 vocab-fade-in'>
       {children}
-      <div className='text-center empty:hidden'>
-        <PronunciationCredit />
-      </div>
     </div>
   )
 }

@@ -1,45 +1,5 @@
 [
   {
-    "word": "go",
-    "ipa": "ɡoʊ",
-    "def": "move or travel somewhere",
-    "vi": "đi",
-    "viDef": "di chuyển hoặc đi đến đâu đó",
-    "ex": "Whatever dude, I'm going to go watch the opening match.",
-    "exHit": "go",
-    "exVi": "Kệ đi ông bạn, tôi đi xem trận khai mạc đây.",
-    "syn": [
-      {
-        "en": "head",
-        "vi": "đi về phía",
-        "ipa": "hɛd"
-      },
-      {
-        "en": "travel",
-        "vi": "đi lại, di chuyển",
-        "ipa": "ˈtɹævəl"
-      }
-    ],
-    "col": [
-      {
-        "en": "let's go",
-        "vi": "đi thôi",
-        "ipa": "lɛts ɡoʊ"
-      },
-      {
-        "en": "go on",
-        "vi": "tiếp tục; xảy ra",
-        "ipa": "ɡoʊ ɑn"
-      },
-      {
-        "en": "go out",
-        "vi": "ra ngoài, đi chơi",
-        "ipa": "ɡoʊ aʊt"
-      }
-    ],
-    "exEp": 257
-  },
-  {
     "word": "get",
     "ipa": "ɡɛt",
     "def": "obtain or receive",
@@ -83,41 +43,6 @@
       }
     ],
     "exEp": 134
-  },
-  {
-    "word": "know",
-    "ipa": "noʊ",
-    "def": "have information in your mind",
-    "vi": "biết",
-    "viDef": "có thông tin trong đầu",
-    "ex": "You know what I mean.",
-    "exHit": "know",
-    "exVi": "Anh biết em muốn nói gì mà.",
-    "syn": [
-      {
-        "en": "be aware",
-        "vi": "biết, nhận thức được",
-        "ipa": "bi əˈwɛɹ"
-      }
-    ],
-    "col": [
-      {
-        "en": "you know",
-        "vi": "bạn biết đấy",
-        "ipa": "ju noʊ"
-      },
-      {
-        "en": "I don't know",
-        "vi": "tôi không biết",
-        "ipa": "aɪ doʊnt noʊ"
-      },
-      {
-        "en": "want to know",
-        "vi": "muốn biết",
-        "ipa": "wɑnt tu noʊ"
-      }
-    ],
-    "exEp": 103
   },
   {
     "word": "like",
@@ -240,91 +165,6 @@
     "exEp": 54
   },
   {
-    "word": "see",
-    "ipa": "si",
-    "def": "notice or look at with your eyes",
-    "vi": "nhìn thấy, xem",
-    "viDef": "nhận ra hoặc nhìn bằng mắt",
-    "ex": "Hi! We are the Christianson's! We are here to see the apartment.",
-    "exHit": "see",
-    "exVi": "Chào anh! Chúng tôi là nhà Christianson! Chúng tôi đến xem căn hộ.",
-    "syn": [
-      {
-        "en": "notice",
-        "vi": "để ý, nhận thấy",
-        "ipa": "ˈnoʊtəs"
-      },
-      {
-        "en": "spot",
-        "vi": "phát hiện ra",
-        "ipa": "spɑt"
-      }
-    ],
-    "col": [
-      {
-        "en": "let's see",
-        "vi": "để xem nào",
-        "ipa": "lɛts si"
-      },
-      {
-        "en": "I see",
-        "vi": "tôi hiểu rồi",
-        "ipa": "aɪ si"
-      },
-      {
-        "en": "see you",
-        "vi": "hẹn gặp lại",
-        "ipa": "si ju"
-      }
-    ],
-    "exEp": 86
-  },
-  {
-    "word": "good",
-    "ipa": "ɡʊd",
-    "def": "of high quality; pleasant",
-    "vi": "tốt, hay, ngon",
-    "viDef": "có chất lượng cao; dễ chịu",
-    "ex": "And you think this is a good wine?",
-    "exHit": "good",
-    "exVi": "Và anh nghĩ đây là rượu ngon?",
-    "syn": [
-      {
-        "en": "nice",
-        "vi": "dễ chịu, tốt",
-        "ipa": "naɪs"
-      },
-      {
-        "en": "fine",
-        "vi": "ổn, tốt",
-        "ipa": "faɪn"
-      },
-      {
-        "en": "great",
-        "vi": "tuyệt vời",
-        "ipa": "ɡɹeɪt"
-      }
-    ],
-    "col": [
-      {
-        "en": "sounds good",
-        "vi": "nghe được đấy",
-        "ipa": "saʊndz ɡʊd"
-      },
-      {
-        "en": "good idea",
-        "vi": "ý hay",
-        "ipa": "ɡʊd aɪˈdiə"
-      },
-      {
-        "en": "good at",
-        "vi": "giỏi về",
-        "ipa": "ɡʊd æt"
-      }
-    ],
-    "exEp": 346
-  },
-  {
     "word": "just",
     "ipa": "dʒʌst",
     "def": "only; simply",
@@ -438,46 +278,6 @@
     "exEp": 69
   },
   {
-    "word": "say",
-    "ipa": "seɪ",
-    "def": "speak words",
-    "vi": "nói",
-    "viDef": "nói ra lời",
-    "ex": "Well, as we say, the rest is history...",
-    "exHit": "say",
-    "exVi": "À, như người ta vẫn nói, phần còn lại đã thuộc về lịch sử...",
-    "syn": [
-      {
-        "en": "state",
-        "vi": "phát biểu, nói rõ",
-        "ipa": "steɪt"
-      },
-      {
-        "en": "mention",
-        "vi": "nhắc đến, đề cập",
-        "ipa": "ˈmɛnʃən"
-      }
-    ],
-    "col": [
-      {
-        "en": "say hello",
-        "vi": "chào hỏi",
-        "ipa": "seɪ həˈloʊ"
-      },
-      {
-        "en": "say sorry",
-        "vi": "xin lỗi",
-        "ipa": "seɪ ˈsɑɹi"
-      },
-      {
-        "en": "it says",
-        "vi": "có ghi là",
-        "ipa": "ɪt sɛz"
-      }
-    ],
-    "exEp": 78
-  },
-  {
     "word": "take",
     "ipa": "teɪk",
     "def": "get hold of, or accept and have",
@@ -518,46 +318,6 @@
     "exEp": 38
   },
   {
-    "word": "come",
-    "ipa": "kʌm",
-    "def": "move toward the speaker",
-    "vi": "đến, tới",
-    "viDef": "di chuyển về phía người nói",
-    "ex": "Come in! Quickly!",
-    "exHit": "Come",
-    "exVi": "Vào đi! Nhanh lên!",
-    "syn": [
-      {
-        "en": "arrive",
-        "vi": "đến nơi",
-        "ipa": "ɚˈaɪv"
-      },
-      {
-        "en": "approach",
-        "vi": "tiến lại gần",
-        "ipa": "əˈpɹoʊtʃ"
-      }
-    ],
-    "col": [
-      {
-        "en": "come on",
-        "vi": "thôi nào; nhanh lên",
-        "ipa": "kʌm ɑn"
-      },
-      {
-        "en": "come in",
-        "vi": "mời vào",
-        "ipa": "kʌm ɪn"
-      },
-      {
-        "en": "come back",
-        "vi": "quay lại",
-        "ipa": "kʌm bæk"
-      }
-    ],
-    "exEp": 148
-  },
-  {
     "word": "look",
     "ipa": "lʊk",
     "def": "turn your eyes to see",
@@ -591,159 +351,6 @@
       }
     ],
     "exEp": 181
-  },
-  {
-    "word": "now",
-    "ipa": "naʊ",
-    "def": "at the present time",
-    "vi": "bây giờ, hiện giờ",
-    "viDef": "vào thời điểm hiện tại",
-    "ex": "I work in advertising right now. How about you?",
-    "exHit": "now",
-    "exVi": "Hiện giờ tôi làm trong ngành quảng cáo. Còn bạn?",
-    "syn": [
-      {
-        "en": "at the moment",
-        "vi": "lúc này, hiện giờ",
-        "ipa": "æt ðə ˈmoʊmənt"
-      },
-      {
-        "en": "currently",
-        "vi": "hiện tại",
-        "ipa": "ˈkɝəntli"
-      }
-    ],
-    "col": [
-      {
-        "en": "right now",
-        "vi": "ngay bây giờ",
-        "ipa": "ɹaɪt naʊ"
-      },
-      {
-        "en": "for now",
-        "vi": "tạm thời",
-        "ipa": "fɔɹ naʊ"
-      },
-      {
-        "en": "from now on",
-        "vi": "từ nay trở đi",
-        "ipa": "fɹʌm naʊ ɑn"
-      }
-    ],
-    "exEp": 310
-  },
-  {
-    "word": "very",
-    "ipa": "ˈvɛɹi",
-    "def": "to a great degree",
-    "vi": "rất",
-    "viDef": "ở mức độ cao",
-    "ex": "I hope to hear from you very soon.",
-    "exHit": "very",
-    "exVi": "Tôi mong sớm nhận được tin từ ông.",
-    "syn": [
-      {
-        "en": "really",
-        "vi": "thật sự, rất",
-        "ipa": "ˈɹɪli"
-      },
-      {
-        "en": "extremely",
-        "vi": "cực kỳ",
-        "ipa": "ɛkˈstɹimli"
-      },
-      {
-        "en": "so",
-        "vi": "quá, thật là",
-        "ipa": "soʊ"
-      }
-    ],
-    "col": [
-      {
-        "en": "thank you very much",
-        "vi": "cảm ơn rất nhiều",
-        "ipa": "θæŋk ju ˈvɛɹi mʌtʃ"
-      },
-      {
-        "en": "very good",
-        "vi": "rất tốt",
-        "ipa": "ˈvɛɹi ɡʊd"
-      },
-      {
-        "en": "very important",
-        "vi": "rất quan trọng",
-        "ipa": "ˈvɛɹi ˌɪmˈpɔɹtənt"
-      }
-    ],
-    "exEp": 262
-  },
-  {
-    "word": "want",
-    "ipa": "wɑnt",
-    "def": "wish to have or do",
-    "vi": "muốn",
-    "viDef": "mong có hoặc mong làm",
-    "ex": "Oh, you want to get a maid?",
-    "exHit": "want",
-    "exVi": "Ồ, cậu muốn thuê người hầu à?",
-    "syn": [
-      {
-        "en": "wish",
-        "vi": "ước, mong muốn",
-        "ipa": "wɪʃ"
-      },
-      {
-        "en": "would like",
-        "vi": "muốn (lịch sự)",
-        "ipa": "wʊd laɪk"
-      },
-      {
-        "en": "desire",
-        "vi": "khao khát",
-        "ipa": "dɪˈzaɪɚ"
-      }
-    ],
-    "col": [
-      {
-        "en": "want to know",
-        "vi": "muốn biết",
-        "ipa": "wɑnt tu noʊ"
-      },
-      {
-        "en": "if you want",
-        "vi": "nếu bạn muốn",
-        "ipa": "ɪf ju wɑnt"
-      }
-    ],
-    "exEp": 364
-  },
-  {
-    "word": "here",
-    "ipa": "hiɹ",
-    "def": "in or to this place",
-    "vi": "ở đây, đến đây",
-    "viDef": "ở hoặc đến nơi này",
-    "ex": "One hundred and fifty dollars? What about this other one over here?",
-    "exHit": "here",
-    "exVi": "Một trăm năm mươi đô à? Thế còn cái ở đằng này thì sao?",
-    "col": [
-      {
-        "en": "over here",
-        "vi": "ở đằng này",
-        "ipa": "ˈoʊvɚ hiɹ"
-      },
-      {
-        "en": "here you are",
-        "vi": "của bạn đây",
-        "ipa": "hiɹ ju ɑɹ"
-      },
-      {
-        "en": "come here",
-        "vi": "lại đây",
-        "ipa": "kʌm hiɹ"
-      }
-    ],
-    "exEp": 51
   },
   {
     "word": "work",
@@ -971,62 +578,6 @@
     "exEp": 84
   },
   {
-    "word": "day",
-    "ipa": "deɪ",
-    "def": "a period of 24 hours",
-    "vi": "ngày",
-    "viDef": "khoảng thời gian 24 giờ",
-    "ex": "Have a nice day, Ma'am.",
-    "exHit": "day",
-    "exVi": "Chúc chị một ngày tốt lành ạ.",
-    "col": [
-      {
-        "en": "have a nice day",
-        "vi": "chúc một ngày tốt lành",
-        "ipa": "hæv ə naɪs deɪ"
-      },
-      {
-        "en": "day off",
-        "vi": "ngày nghỉ",
-        "ipa": "deɪ ɔf"
-      },
-      {
-        "en": "every day",
-        "vi": "mỗi ngày",
-        "ipa": "ˈɛvɚi deɪ"
-      }
-    ],
-    "exEp": 231
-  },
-  {
-    "word": "year",
-    "ipa": "jɪɹ",
-    "def": "a period of twelve months",
-    "vi": "năm",
-    "viDef": "khoảng thời gian mười hai tháng",
-    "ex": "You didn’t hear? Frank passed away last year.",
-    "exHit": "year",
-    "exVi": "Cậu chưa nghe à? Frank mất năm ngoái rồi.",
-    "col": [
-      {
-        "en": "last year",
-        "vi": "năm ngoái",
-        "ipa": "læst jɪɹ"
-      },
-      {
-        "en": "new year",
-        "vi": "năm mới",
-        "ipa": "nu jɪɹ"
-      },
-      {
-        "en": "years old",
-        "vi": "tuổi",
-        "ipa": "jɪɹz oʊld"
-      }
-    ],
-    "exEp": 287
-  },
-  {
     "word": "first",
     "ipa": "fɝst",
     "def": "before anything or anyone else",
@@ -1065,46 +616,6 @@
       }
     ],
     "exEp": 256
-  },
-  {
-    "word": "new",
-    "ipa": "nu",
-    "def": "recently made or bought",
-    "vi": "mới",
-    "viDef": "vừa được làm ra hoặc vừa mua",
-    "ex": "I got offered a new job!",
-    "exHit": "new",
-    "exVi": "Em vừa nhận được lời mời làm việc mới!",
-    "syn": [
-      {
-        "en": "brand-new",
-        "vi": "mới tinh",
-        "ipa": "bɹænd nu"
-      },
-      {
-        "en": "recent",
-        "vi": "gần đây, mới",
-        "ipa": "ˈɹisənt"
-      }
-    ],
-    "col": [
-      {
-        "en": "new year",
-        "vi": "năm mới",
-        "ipa": "nu jɪɹ"
-      },
-      {
-        "en": "brand new",
-        "vi": "mới tinh",
-        "ipa": "bɹænd nu"
-      },
-      {
-        "en": "what's new?",
-        "vi": "có gì mới không?",
-        "ipa": "wʌts nu"
-      }
-    ],
-    "exEp": 108
   },
   {
     "word": "give",
@@ -1795,46 +1306,6 @@
       }
     ],
     "exEp": 33
-  },
-  {
-    "word": "man",
-    "ipa": "mæn",
-    "def": "an adult male person",
-    "vi": "đàn ông, người đàn ông",
-    "viDef": "người nam đã trưởng thành",
-    "ex": "Alright, was this the man you saw?",
-    "exHit": "man",
-    "exVi": "Được rồi, đây có phải người đàn ông anh đã thấy không?",
-    "syn": [
-      {
-        "en": "guy",
-        "vi": "anh chàng, gã",
-        "ipa": "ɡaɪ"
-      },
-      {
-        "en": "gentleman",
-        "vi": "quý ông",
-        "ipa": "ˈdʒɛntəlmən"
-      }
-    ],
-    "col": [
-      {
-        "en": "oh man",
-        "vi": "trời ơi",
-        "ipa": "oʊ mæn"
-      },
-      {
-        "en": "hey man",
-        "vi": "này ông bạn",
-        "ipa": "heɪ mæn"
-      },
-      {
-        "en": "old man",
-        "vi": "ông già; ông bố",
-        "ipa": "oʊld mæn"
-      }
-    ],
-    "exEp": 223
   },
   {
     "word": "let",
@@ -2577,34 +2048,6 @@
       }
     ],
     "exEp": 161
-  },
-  {
-    "word": "home",
-    "ipa": "hoʊm",
-    "def": "the place where you live",
-    "vi": "nhà",
-    "viDef": "nơi bạn sống",
-    "ex": "Maybe there's no one home.",
-    "exHit": "home",
-    "exVi": "Chắc không có ai ở nhà đâu.",
-    "col": [
-      {
-        "en": "at home",
-        "vi": "ở nhà",
-        "ipa": "æt hoʊm"
-      },
-      {
-        "en": "go home",
-        "vi": "về nhà",
-        "ipa": "ɡoʊ hoʊm"
-      },
-      {
-        "en": "back home",
-        "vi": "ở quê nhà",
-        "ipa": "bæk hoʊm"
-      }
-    ],
-    "exEp": 226
   },
   {
     "word": "always",

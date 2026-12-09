@@ -9,6 +9,8 @@ import FloatingCard from '../FloatingCard'
 
 interface ExampleSentenceProps {
   example: Example
+  /** The flashcard face containing this sentence is currently interactive. */
+  active?: boolean
   /**
    * Show the Vietnamese under the sentence (a question's answer). Otherwise a
    * button after the sentence opens it in a floating card (a flashcard).
@@ -35,6 +37,7 @@ interface ExampleSentenceProps {
  */
 export default function ExampleSentence({
   example,
+  active = true,
   showTranslation = false,
   onOpenEpisode,
   className,
@@ -44,6 +47,7 @@ export default function ExampleSentence({
   // Where the sentence was when the button was pressed; the floating card
   // sits right under it, so the English stays readable next to the Vietnamese.
   const [openAt, setOpenAt] = useState<DOMRect | null>(null)
+  if (!active && openAt) setOpenAt(null)
   const stop = (e: SyntheticEvent) => e.stopPropagation()
 
   const toggle = () =>

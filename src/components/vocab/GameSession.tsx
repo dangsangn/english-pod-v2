@@ -1,6 +1,13 @@
 import { useEffect, useState } from 'react'
 import { isLeech, schedule } from '../../lib/srs'
-import { buildQueue, getSrsState, markLesson, rateCard, useSrs } from '../../lib/srsStore'
+import {
+  buildQueue,
+  getSrsState,
+  markLesson,
+  rateCard,
+  studyCards,
+  useSrs,
+} from '../../lib/srsStore'
 import { gradeFor, makeQuestion } from '../../lib/quiz'
 import type { Question, QuestionKind } from '../../lib/quiz'
 import type { SrsState } from '../../lib/srsStore'
@@ -33,7 +40,7 @@ interface Round {
 }
 
 function nextRound(srs: SrsState, queue: string[], recent: QuestionKind[]): Round {
-  const pool = Object.values(srs.cards)
+  const pool = studyCards(srs)
   let rest = queue
   while (rest.length) {
     const card = srs.cards[rest[0]]

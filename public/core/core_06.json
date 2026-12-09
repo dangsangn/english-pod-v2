@@ -1878,34 +1878,6 @@
     "exEp": 324
   },
   {
-    "word": "blue",
-    "ipa": "blu",
-    "def": "the color of a clear sky",
-    "vi": "màu xanh dương",
-    "viDef": "màu của bầu trời quang đãng",
-    "ex": "Alright. We have a blue Ford Focus for you Mr. Fox. Would you like insurance?",
-    "exHit": "blue",
-    "exVi": "Được rồi. Chúng tôi có một chiếc Ford Focus màu xanh cho ông, ông Fox. Ông có muốn mua bảo hiểm không?",
-    "col": [
-      {
-        "en": "feel blue",
-        "vi": "cảm thấy buồn",
-        "ipa": "fil blu"
-      },
-      {
-        "en": "out of the blue",
-        "vi": "bất ngờ",
-        "ipa": "aʊt ʌv ðə blu"
-      },
-      {
-        "en": "dark blue",
-        "vi": "xanh đậm",
-        "ipa": "dɑɹk blu"
-      }
-    ],
-    "exEp": 138
-  },
-  {
     "word": "press",
     "ipa": "pɹɛs",
     "def": "push with your finger",

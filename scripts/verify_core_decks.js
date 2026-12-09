@@ -17,7 +17,7 @@ globalThis.fetch = async (url) =>
         : { ok: false, status: 404, json: async () => null };
 
 const { CORE_DECK_IDS, coreDeckName, isCoreDeck, vocabFile } = await import('../src/lib/coreDecks.ts');
-const { addDeckById, getSrsState, markLesson, rateCard, removeDeck } = await import('../src/lib/srsStore.ts');
+const { addDeckById, buildQueue, getSrsState, markLesson, rateCard, removeDeck, studyCards, summarize } = await import('../src/lib/srsStore.ts');
 const { collocationsOf, exampleOf, loadExamples, synonymsOf } = await import('../src/lib/examples.ts');
 
 const problems = [];
@@ -41,13 +41,14 @@ files.set('./vocab/englishpod_0001.json', [
 ]);
 files.set('./core/core_01.json', [
     { word: 'buy', def: 'get by paying', vi: 'mua', ex: 'Buy one.', exHit: 'Buy', exVi: 'Mua một cái.', exEp: 42, syn: [{ en: 'purchase', vi: 'mua sắm', ipa: 'ˈpɝtʃəs' }, { en: 'get', vi: 'mua' }], col: [{ en: 'buy time', vi: 'câu giờ' }] },
+    { word: 'travel', def: 'move from place to place', vi: 'đi lại' },
     { word: 'go', def: 'move', vi: 'đi', ex: 'Let us go.', exHit: 'go', exVi: 'Đi nào.', syn: [{ en: 'leave', vi: 'rời đi' }] },
 ]);
 
 await addDeckById(1);
 rateCard('buy', 'good', Date.now());
 const before = getSrsState().cards.buy;
-await addDeckById(10001);
+expect('old files only add selected words', await addDeckById(10001), 2);
 let s = getSrsState();
 for (const k of ['state', 'step', 'ease', 'interval', 'due', 'reps', 'lapses', 'addedAt', 'lastReview']) {
     expect(`progress survives: ${k}`, s.cards.buy[k], before[k]);
@@ -59,7 +60,8 @@ expect('a shared word is one card in both decks', s.cards.buy.episodeIds, [1, 10
 expect('the shared card takes the Top 1000 content', s.cards.buy.def, 'get by paying');
 markLesson(10001, 'preview');
 expect('no lesson progress for a core deck', getSrsState().lessons[10001], undefined);
-expect('a core-only card', s.cards.go.episodeIds, [10001]);
+expect('a core-only card', s.cards.travel.episodeIds, [10001]);
+expect('a basic word from a stale file is skipped', s.cards.go, undefined);
 let threw = false;
 try {
     await addDeckById(10002);
@@ -78,19 +80,32 @@ expect('synonyms from the deck that has them', synonymsOf(s.cards.buy),
     [{ en: 'purchase', vi: 'mua sắm', ipa: 'ˈpɝtʃəs' }, { en: 'get', vi: 'mua' }]);
 expect('no synonyms', synonymsOf(s.cards.grab), []);
 expect('collocations', collocationsOf(s.cards.buy), [{ en: 'buy time', vi: 'câu giờ' }]);
-expect('synonyms without collocations', collocationsOf(s.cards.go), []);
+expect('no collocations for the core-only card', collocationsOf(s.cards.travel), []);
 
 files.set('./vocab/englishpod_0002.json', [{ word: 'go', def: 'leave', vi: 'rời đi' }]);
 await addDeckById(2);
 s = getSrsState();
-expect('an episode deck keeps the core content', s.cards.go.def, 'move');
-expect('and links the episode', s.cards.go.episodeIds, [10001, 2]);
+expect('the podcast still teaches the basic word', s.cards.go.def, 'leave');
+expect('and links only the episode', s.cards.go.episodeIds, [2]);
+
+const oldShared = { ...s.cards.go, episodeIds: [10001, 2] };
+const oldCoreOnly = { ...oldShared, episodeIds: [10001] };
+const legacy = { ...s, cards: { ...s.cards, go: oldCoreOnly } };
+const now = Date.now();
+expect('legacy core-only word is hidden in the garden', studyCards(legacy).some((card) => card.id === 'go'), false);
+expect('legacy core-only word stays out of the study queue', buildQueue(legacy, now, 10001).includes('go'), false);
+expect('legacy core-only word stays out of the deck counts', summarize(legacy, now, 10001).total, 2);
+expect('no old cards are erased', legacy.cards.go, oldCoreOnly);
+const legacyShared = { ...s, cards: { ...s.cards, go: oldShared } };
+expect('a shared legacy word stays out of the core deck', studyCards(legacyShared, 10001).some((card) => card.id === 'go'), false);
+expect('a shared legacy word stays in the podcast deck', studyCards(legacyShared, 2).map((card) => card.id), ['go']);
 
 removeDeck(10001);
 s = getSrsState();
 expect('removing the core deck keeps the shared card', s.cards.buy?.episodeIds, [1]);
 expect('and drops the cards only it had', s.cards.grab?.episodeIds, [1]);
-expect('a card kept by another deck keeps its content', [s.cards.go.episodeIds, s.cards.go.def], [[2], 'move']);
+expect('the core-only card is dropped', s.cards.travel, undefined);
+expect('the podcast card stays', [s.cards.go.episodeIds, s.cards.go.def], [[2], 'leave']);
 
 if (problems.length) {
     console.log(`${problems.length} problem(s):`);

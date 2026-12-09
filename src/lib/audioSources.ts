@@ -12,6 +12,14 @@
 const REPO = 'linyuanzky/englishpod365'
 const REF = '459a08ed310883985a0fcda9d75e3f0e5f139392'
 
+function pinnedSources(path?: string): string[] {
+  if (!path) return []
+  return [
+    `https://cdn.jsdelivr.net/gh/${REPO}@${REF}/${path}`,
+    `https://raw.githubusercontent.com/${REPO}/${REF}/${path}`,
+  ]
+}
+
 /**
  * Ordered list of URLs to try for an episode's audio.
  *
@@ -26,13 +34,19 @@ export function getAudioSources(
   episode: { audio_path?: string; mp3?: string } | null | undefined,
 ): string[] {
   if (!episode) return []
-  const p = episode.audio_path
+  const urls = pinnedSources(episode.audio_path)
+  if (episode.mp3) urls.push(episode.mp3)
+  return urls
+}
 
+/** Dialogue files have their own fallback chain so playback stays in the clip. */
+export function getDialogueSources(episode: { id: number; dialogue_path?: string }): string[] {
+  const id = String(episode.id)
   return [
-    p && `https://cdn.jsdelivr.net/gh/${REPO}@${REF}/${p}`,
-    p && `https://raw.githubusercontent.com/${REPO}/${REF}/${p}`,
-    episode.mp3,
-  ].filter((url): url is string => Boolean(url))
+    ...pinnedSources(episode.dialogue_path),
+    `https://github.com/songmeng20/englishpod/releases/download/audio-v1/EP${id.padStart(3, '0')}-dialogue.mp3`,
+    `https://archive.org/download/englishpod_all/englishpod_${id.padStart(4, '0')}dg.mp3`,
+  ]
 }
 
 export const AUDIO_REPO = REPO

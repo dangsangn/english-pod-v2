@@ -1,10 +1,10 @@
-import { useState } from 'react'
+import { useDeferredValue, useState } from 'react'
 import { Check, ChevronDown, Headphones, Play, RotateCcw, Search, Volume2 } from 'lucide-react'
 import classNames from 'classnames'
 import { navigate, useNow } from '../../lib/hooks'
 import { formatDelay, isDue, isLeech, stageOf } from '../../lib/srs'
 import type { Stage } from '../../lib/srs'
-import { relearnCard, summarize, useSrs } from '../../lib/srsStore'
+import { relearnCard, studyCards, summarize, useSrs } from '../../lib/srsStore'
 import type { StoredCard, Summary } from '../../lib/srsStore'
 import type { Episode } from '../../types'
 import { coreDeckName } from '../../lib/coreDecks'
@@ -17,6 +17,7 @@ import LeechBadge from './LeechBadge'
 
 type FilterKey = 'all' | 'learned' | 'leech' | Stage
 type SortKey = keyof typeof SORTERS
+const PAGE_SIZE = 120
 
 // "learned" = every card that has been studied at least once.
 const FILTERS: { key: FilterKey; label: string }[] = [
@@ -82,13 +83,18 @@ export default function WordList({
   const [sort, setSort] = useState<SortKey>(deckId !== null ? 'lesson' : 'due')
   const [query, setQuery] = useState('')
   const [openId, setOpenId] = useState<string | null>(null)
+  const [limit, setLimit] = useState(PAGE_SIZE)
 
-  const all = Object.values(srs.cards).filter(
-    (c) => deckId === null || c.episodeIds.includes(deckId),
-  )
-  const countOf = (key: FilterKey) => all.filter((c) => matches(c, key)).length
+  const all = studyCards(srs, deckId)
+  const counts: Partial<Record<FilterKey, number>> = { all: all.length, learned: 0, leech: 0 }
+  for (const card of all) {
+    const stage = stageOf(card)
+    counts[stage] = (counts[stage] ?? 0) + 1
+    if (card.state !== 'new') counts.learned = (counts.learned ?? 0) + 1
+    if (isLeech(card)) counts.leech = (counts.leech ?? 0) + 1
+  }
 
-  const q = query.trim().toLowerCase()
+  const q = useDeferredValue(query.trim().toLowerCase())
   const words = all
     .filter((c) => matches(c, filter))
     .filter(
@@ -109,7 +115,7 @@ export default function WordList({
       ) : coreDeckId !== null ? (
         <DeckHeader
           deckId={coreDeckId}
-          kicker='1000 từ phổ biến'
+          kicker='Từ phổ biến đã chọn lọc'
           title={coreDeckName(coreDeckId)}
           counts={summarize(srs, now, coreDeckId)}
         />
@@ -117,7 +123,7 @@ export default function WordList({
         <>
           <h1 className='pt-2 text-3xl font-bold tracking-tight'>Danh sách từ</h1>
           <p className='mt-1 text-sm text-zinc-500 dark:text-zinc-400'>
-            {countOf('learned')} / {all.length} từ đã học
+            {counts.learned} / {all.length} từ đã học
           </p>
         </>
       )}
@@ -127,7 +133,10 @@ export default function WordList({
           <Search size={18} className='text-zinc-400' />
           <input
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={(e) => {
+              setQuery(e.target.value)
+              setLimit(PAGE_SIZE)
+            }}
             placeholder='Tìm từ hoặc nghĩa (Anh / Việt)…'
             className='flex-1 bg-transparent outline-none text-base placeholder:text-zinc-400'
           />
@@ -137,7 +146,10 @@ export default function WordList({
             <button
               type='button'
               key={f.key}
-              onClick={() => setFilter(f.key)}
+              onClick={() => {
+                setFilter(f.key)
+                setLimit(PAGE_SIZE)
+              }}
               className={classNames(
                 'flex-none px-3.5 py-1.5 rounded-full text-sm font-medium transition-colors',
                 filter === f.key
@@ -145,7 +157,7 @@ export default function WordList({
                   : 'bg-white text-zinc-600 hover:bg-zinc-100 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:bg-zinc-800',
               )}
             >
-              {f.label} <span className='opacity-60 tabular-nums'>{countOf(f.key)}</span>
+              {f.label} <span className='opacity-60 tabular-nums'>{counts[f.key] ?? 0}</span>
             </button>
           ))}
         </div>
@@ -155,7 +167,10 @@ export default function WordList({
             <button
               type='button'
               key={s.key}
-              onClick={() => setSort(s.key)}
+              onClick={() => {
+                setSort(s.key)
+                setLimit(PAGE_SIZE)
+              }}
               className={classNames(
                 'px-2.5 py-1 rounded-full font-medium',
                 sort === s.key
@@ -170,7 +185,7 @@ export default function WordList({
       </div>
 
       <ul className='mt-2 space-y-2'>
-        {words.map((card) => (
+        {words.slice(0, limit).map((card) => (
           <WordRow
             key={card.id}
             card={card}
@@ -192,6 +207,15 @@ export default function WordList({
           </li>
         )}
       </ul>
+      {words.length > limit && (
+        <button
+          type='button'
+          onClick={() => setLimit((current) => current + PAGE_SIZE)}
+          className='mt-4 w-full rounded-2xl border border-zinc-200 bg-white py-3 text-sm font-semibold text-zinc-700 hover:bg-zinc-50 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200 dark:hover:bg-zinc-800'
+        >
+          Xem thêm {Math.min(PAGE_SIZE, words.length - limit)} từ
+        </button>
+      )}
     </main>
   )
 }

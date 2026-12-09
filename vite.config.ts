@@ -1,9 +1,11 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { flashcardIllustrationPlugin } from './scripts/lib/flashcardIllustrationPlugin'
 
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [
+    flashcardIllustrationPlugin(),
     react({
       babel: {
         plugins: ['babel-plugin-react-compiler'],

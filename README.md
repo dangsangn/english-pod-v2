@@ -5,6 +5,7 @@ A modern, interactive web application for learning English through EnglishPod tr
 ## Features
 
 - Browse and listen to EnglishPod episodes
+- Play just the original dialogue from any episode
 - Interactive transcripts with synchronized audio playback
 - Dark/Light theme support
 - Responsive design for mobile and desktop
@@ -33,3 +34,8 @@ For sign-in and sync, run the API too (see [`server/README.md`](server/README.md
 ```bash
 pnpm build
 ```
+
+EnglishPod episode and dialogue recordings are by EnglishPod (Praxis Language),
+licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+Dialogue sources are [linyuanzky/englishpod365](https://github.com/linyuanzky/englishpod365)
+and the [EnglishPod dialogue archive](https://github.com/songmeng20/englishpod/blob/main/audio/dialogue/README.md).
