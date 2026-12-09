@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import type { ReactNode } from 'react'
 import { ChevronLeft, Headphones } from 'lucide-react'
 import ThemeToggle from '../ThemeToggle'
+import PronunciationCredit from '../PronunciationCredit'
 import { navigate } from '../../lib/hooks'
 import { isCoreDeck } from '../../lib/coreDecks'
 import { backfillCardContent } from '../../lib/srsStore'
@@ -103,6 +104,9 @@ function Shell({ children }: { children: ReactNode }) {
   return (
     <div className='fixed inset-0 z-[60] overflow-y-auto overflow-x-hidden bg-[#fbf6ef] dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 vocab-fade-in'>
       {children}
+      <div className='text-center empty:hidden'>
+        <PronunciationCredit />
+      </div>
     </div>
   )
 }

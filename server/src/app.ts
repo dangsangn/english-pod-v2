@@ -2,6 +2,7 @@ import express from 'express'
 import type { AppConfig } from './config.js'
 import { errorHandler, notFound } from './errors.js'
 import { authRoutes } from './routes/auth.js'
+import { pronunciationRoutes } from './routes/pronunciation.js'
 import { syncRoutes } from './routes/sync.js'
 import { sameOriginPosts } from './sameOrigin.js'
 
@@ -22,6 +23,7 @@ export function createApp(config: AppConfig) {
 
   app.use(authRoutes(config))
   app.use(syncRoutes())
+  if (config.merriamWebsterApiKey) app.use(pronunciationRoutes(config.merriamWebsterApiKey))
 
   app.use(notFound)
   app.use(errorHandler)

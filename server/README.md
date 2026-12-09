@@ -23,6 +23,14 @@ pnpm dev                    # http://localhost:3001
 
 Frontend, in the repo root: copy `.env.example` to `.env.local`, then `pnpm dev`.
 
+### Vocabulary pronunciation
+
+Request a key for [Merriam-Webster's Learner's Dictionary with Audio](https://dictionaryapi.com/register/index).
+Set `MERRIAM_WEBSTER_API_KEY` in `server/.env` (or Render) and set
+`VITE_MERRIAM_WEBSTER_PRONUNCIATION=true` in `.env.local` (or Vercel). Restart both
+dev servers or redeploy both services. Keep the key on the API server. The
+vocabulary speaker falls back to browser speech if audio is unavailable.
+
 | Command | What it does |
 | --- | --- |
 | `pnpm dev` | API with reload |

@@ -1,4 +1,4 @@
-// Text-to-speech for vocabulary, via the Web Speech API.
+// Vocabulary recordings and Web Speech API fallback.
 //
 // iOS Safari (and every iOS browser, which all run WebKit) needs four things
 // desktop browsers don't:
@@ -26,6 +26,8 @@ import { pickVoice } from './voices.ts'
 import { normalizeText } from './vocabulary.ts'
 
 const synth = typeof window !== 'undefined' ? window.speechSynthesis : undefined
+export const dictionaryPronunciationEnabled =
+  import.meta.env?.VITE_MERRIAM_WEBSTER_PRONUNCIATION === 'true'
 
 /** False where the browser has no speech synthesis at all (the games skip listening then). */
 export const canSpeak = Boolean(synth)
@@ -151,6 +153,7 @@ function holdPlaybackSession(utterance: SpeechSynthesisUtterance): Promise<void>
 
 // iOS garbage-collects an utterance that nothing references, cutting it off.
 let current: SpeechSynthesisUtterance | null = null
+let stopRecording: (() => void) | undefined
 
 const VOICE_ERRORS = new Set<SpeechSynthesisErrorCode>([
   'network',
@@ -164,24 +167,72 @@ function applyVoice(utterance: SpeechSynthesisUtterance, voice: SpeechSynthesisV
   if (voice) utterance.voice = voice
 }
 
-/** Read a headword or phrase at the selected voice's natural pace. */
+/** Play a dictionary recording when available, with speech synthesis as a fallback. */
 export function speakWord(text: string | null | undefined) {
   // Parentheses mark a slot in entries such as "ask (someone) out".
   const word = normalizeText(text).replace(/\((some(?:one|body|thing)(?:['’]s)?)\)/gi, '$1')
-  speak(word, { rate: 1 })
+  if (!word) return
+
+  const speakFallback = () => speakWithBrowser(word, 1, true)
+  stopRecording?.()
+  if (!dictionaryPronunciationEnabled || typeof Audio === 'undefined') {
+    speakFallback()
+    return
+  }
+
+  current = null
+  if (synth && (synth.speaking || synth.pending)) synth.cancel()
+  setPlaybackSession()
+
+  // Start playback inside the tap handler so Safari can follow the audio redirect.
+  const audio = new Audio()
+  const stop = () => {
+    stopRecording = undefined
+    clearTimeout(timer)
+    audio.pause()
+    audio.removeAttribute('src')
+    audio.load()
+  }
+  const fallback = () => {
+    if (stopRecording !== stop) return
+    stop()
+    speakFallback()
+  }
+  const timer = setTimeout(fallback, 3000)
+  stopRecording = stop
+  audio.addEventListener('error', fallback, { once: true })
+  audio.addEventListener(
+    'ended',
+    () => {
+      if (stopRecording === stop) stop()
+    },
+    { once: true },
+  )
+  audio.src = `/api/pronunciation?${new URLSearchParams({ word })}`
+  audio.play().then(() => clearTimeout(timer), fallback)
 }
 
 /**
  * Read sentences a little slower for learners. Dictation can set its own rate.
  */
 export function speak(text: string | null | undefined, { rate = 0.9 }: { rate?: number } = {}) {
+  if (!text) return
+  stopRecording?.()
+  speakWithBrowser(text, rate)
+}
+
+function speakWithBrowser(text: string, rate: number, preferUs = false) {
   if (!text || !synth) return
   const available = voices.length ? voices : refreshVoices()
+  const usVoices = preferUs
+    ? available.filter((voice) => /^en[-_]US(?:[-_]|$)/i.test(voice.lang))
+    : []
+  const candidates = usVoices.length ? usVoices : available
   playUtterance(
     text,
     rate,
-    pickVoice(available),
-    pickVoice(available.filter((voice) => voice.localService)),
+    pickVoice(candidates),
+    pickVoice(candidates.filter((voice) => voice.localService)),
   )
 }
 
