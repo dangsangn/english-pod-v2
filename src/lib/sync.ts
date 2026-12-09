@@ -1,4 +1,4 @@
-// Background sync between this device's localStorage and the backend.
+// Background sync between this device's study store and the backend.
 //
 // Signed in means the server set an HttpOnly session cookie (see api.ts); this
 // module only keeps the user for the UI (auth.ts) and drops it on a 401.
@@ -24,6 +24,7 @@ import {
   applySyncResult,
   clearLocalProgress,
   collectSrsChanges,
+  flushSrs,
   getSrsState,
   setReviewLogging,
   subscribeLocalChanges,
@@ -107,6 +108,8 @@ let timer: ReturnType<typeof setTimeout> | null = null
 let timerDue = Infinity
 let inFlight: Promise<boolean> | null = null
 let retries = 0
+let changingAccount = false
+let localVersion = 0
 
 function cancelScheduled() {
   if (timer) clearTimeout(timer)
@@ -116,7 +119,7 @@ function cancelScheduled() {
 
 /** Sync in `delay` ms, unless one is already due sooner. */
 function scheduleSync(delay: number) {
-  if (!getAuth()) return
+  if (!getAuth() || changingAccount) return
   const due = Date.now() + delay
   if (timer && timerDue <= due) return
   cancelScheduled()
@@ -137,20 +140,22 @@ export function syncNow(): Promise<boolean> {
 }
 
 async function runSync(): Promise<boolean> {
-  if (!getAuth()) return false
+  if (!getAuth() || changingAccount) return false
   cancelScheduled()
   setStatus({ state: 'syncing', error: null })
 
-  const since = meta.cursor === null ? null : meta.lastPushAt
-  const srs = collectSrsChanges(since)
-  const pushStartedAt = Date.now()
-
   try {
+    await flushSrs()
+    const since = meta.cursor === null ? null : meta.lastPushAt
+    const srs = collectSrsChanges(since)
+    const pushStartedAt = Date.now()
+    const sentVersion = localVersion
     const response = await api<SyncResponse>('/sync', {
       method: 'POST',
       body: { cursor: meta.cursor, changes: { ...srs, legacyDays: meta.legacyDays } },
     })
     applySyncResult(srs, response)
+    await flushSrs()
     saveMeta({
       cursor: response.cursor,
       lastPushAt: pushStartedAt,
@@ -159,6 +164,8 @@ async function runSync(): Promise<boolean> {
     })
     retries = 0
     setStatus({ state: 'idle', lastSyncedAt: meta.lastSyncedAt })
+    // A timer may have joined this request during a slow connection.
+    if (sentVersion !== localVersion) scheduleSync(CHANGE_DELAY_MS)
     return true
   } catch (error) {
     if (error instanceof ApiError && error.status === 401) {
@@ -186,7 +193,8 @@ async function completeSignIn(result: Auth) {
   if (meta.ownerId !== result.user.id) {
     if (meta.ownerId !== null) {
       // Progress of a different account: never merge it into this one.
-      clearLocalProgress()
+      clearAuth()
+      await clearLocalProgress()
       saveMeta({ ...EMPTY_META, ownerId: result.user.id })
     } else {
       // Made before signing in: it joins this account on the first sync.
@@ -200,36 +208,54 @@ async function completeSignIn(result: Auth) {
   }
   setAuth(result)
   setReviewLogging(true)
+}
+
+async function signIn(getResult: () => Promise<Auth>) {
+  if (changingAccount) return
+  changingAccount = true
+  cancelScheduled()
+  setStatus({ state: 'signing-in', error: null })
+  try {
+    await inFlight
+    await completeSignIn(await getResult())
+  } catch (error) {
+    console.error('Sign-in failed:', error)
+    const reason = error instanceof ApiError ? error.code : 'không thể lưu tiến độ trên thiết bị'
+    setStatus({ state: 'error', error: `Đăng nhập thất bại (${reason}).` })
+    return
+  } finally {
+    changingAccount = false
+  }
   await syncNow()
 }
 
-async function loginWithGoogle(credential: string) {
-  setStatus({ state: 'signing-in', error: null })
-  let result: Auth
-  try {
-    result = await api<Auth>('/auth/google', { method: 'POST', body: { credential } })
-  } catch (error) {
-    console.error('Sign-in failed:', error)
-    const code = error instanceof ApiError ? error.code : 'unknown'
-    setStatus({ state: 'error', error: `Đăng nhập thất bại (${code}), thử lại sau.` })
-    return
-  }
-  await completeSignIn(result)
+function loginWithGoogle(credential: string) {
+  return signIn(() => api<Auth>('/auth/google', { method: 'POST', body: { credential } }))
 }
 
 export async function logout() {
+  if (changingAccount) return
   if (inFlight) await inFlight
   const synced = await syncNow()
+  if (changingAccount) return
   if (!synced && !window.confirm('Còn thay đổi chưa đồng bộ lên server. Vẫn đăng xuất?')) return
 
+  changingAccount = true
   // Clears the cookie too; if it fails the session just expires server-side.
   api('/auth/logout', { method: 'POST' }).catch(() => {})
   cancelScheduled()
   clearAuth()
   setReviewLogging(false)
-  clearLocalProgress()
-  saveMeta(EMPTY_META)
-  setStatus({ state: 'idle', lastSyncedAt: null, error: null })
+  try {
+    await clearLocalProgress()
+    saveMeta(EMPTY_META)
+    setStatus({ state: 'idle', lastSyncedAt: null, error: null })
+  } catch (error) {
+    console.error('Error clearing local vocabulary progress:', error)
+    setStatus({ state: 'error', error: 'Chưa thể xóa tiến độ trên thiết bị.' })
+  } finally {
+    changingAccount = false
+  }
 }
 
 // ---------------------------------------------------------------------------
@@ -243,19 +269,34 @@ declare global {
 let started = false
 
 /** Hook everything up once, at app start. A no-op when the backend is not configured. */
-export function startSync() {
+export function startSync(restored: boolean) {
   if (!apiEnabled || started) return
   started = true
 
+  // A fresh browser store must fetch the full copy, even when it still has a
+  // legacy cursor from before IndexedDB was cleared.
+  if (!restored && meta.cursor !== null) {
+    saveMeta({ cursor: null, lastPushAt: null, lastSyncedAt: null })
+    setStatus({ lastSyncedAt: null })
+  }
   setCredentialHandler(loginWithGoogle)
   setReviewLogging(meta.ownerId !== null)
-  subscribeLocalChanges(() => scheduleSync(CHANGE_DELAY_MS))
+  subscribeLocalChanges(() => {
+    localVersion++
+    scheduleSync(CHANGE_DELAY_MS)
+  })
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible') scheduleSync(0)
   })
   window.addEventListener('online', () => scheduleSync(0))
+  window.addEventListener('storage', (event) => {
+    if (event.key !== META_KEY || loadMeta().ownerId === meta.ownerId) return
+    changingAccount = true
+    cancelScheduled()
+    window.location.reload()
+  })
   scheduleSync(0)
 
   // `npm run session` in server/ prints a __devSignIn(...) call for this.
-  if (import.meta.env.DEV) window.__devSignIn = completeSignIn
+  if (import.meta.env.DEV) window.__devSignIn = (result) => signIn(() => Promise.resolve(result))
 }

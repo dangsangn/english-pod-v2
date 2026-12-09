@@ -1,4 +1,4 @@
-// Persistent state for vocabulary study, kept in localStorage.
+// In-memory state for vocabulary study, persisted incrementally in IndexedDB.
 //
 // Components read it through useSrs() (useSyncExternalStore), and change it only
 // through the exported actions, so every write is saved and every subscriber
@@ -26,6 +26,8 @@ import {
 import type { Card, CardContent, CardState, Rating, Stage } from './srs'
 import { uuid } from './uuid.ts'
 import { isCoreDeck, vocabFile } from './coreDecks.ts'
+import { hasMigratedSrs, LEGACY_SRS_KEY, openSrsPersistence } from './srsPersistence.ts'
+import type { SrsPersistence } from './srsPersistence.ts'
 
 export interface StoredCard extends Card {
   updatedAt: number
@@ -106,7 +108,6 @@ export interface SyncResponse {
   resetAt: number | null
 }
 
-const STORAGE_KEY = 'englishpod_srs_v1'
 // Before settings.lastEpisodeId, App.tsx kept the last episode under this key.
 const LEGACY_LAST_EPISODE_KEY = 'englishpod_last_episode_id'
 
@@ -123,19 +124,22 @@ const DEFAULT_STATE: SrsState = {
   lessons: {}, // episode id → LessonProgress
 }
 
-function load(): SrsState {
+function loadLegacy() {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY)
+    const raw = localStorage.getItem(LEGACY_SRS_KEY)
     const saved = raw ? JSON.parse(raw) : {}
-    return migrate({
-      ...DEFAULT_STATE,
-      ...saved,
-      settings: { ...DEFAULT_STATE.settings, ...saved.settings },
-      tombstones: { ...DEFAULT_STATE.tombstones, ...saved.tombstones },
-    })
+    return {
+      raw,
+      state: migrate({
+        ...DEFAULT_STATE,
+        ...saved,
+        settings: { ...DEFAULT_STATE.settings, ...saved.settings },
+        tombstones: { ...DEFAULT_STATE.tombstones, ...saved.tombstones },
+      }),
+    }
   } catch (error) {
     console.error('Error reading vocabulary progress:', error)
-    return DEFAULT_STATE
+    return { raw: null, state: DEFAULT_STATE }
   }
 }
 
@@ -163,22 +167,108 @@ function migrate(s: SrsState, now = Date.now()): SrsState {
   return { ...s, cards, deckMeta, settings, settingsUpdatedAt }
 }
 
-let state = load()
+let state = DEFAULT_STATE
+let savedState = state
+let persistence: SrsPersistence | undefined
+let initialization: Promise<boolean> | undefined
+let saving: Promise<void> | undefined
+let clearVersion = 0
+let savedClearVersion = 0
 const listeners = new Set<() => void>()
 const localChangeListeners = new Set<() => void>()
 let logReviews = false
 
-/** `remote` marks merged sync results, which must not schedule another sync. */
-function setState(updater: (s: SrsState) => SrsState, { remote = false } = {}) {
-  const next = updater(state)
-  if (next === state) return
-  state = next
-  try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(state))
-  } catch (error) {
-    console.error('Error saving vocabulary progress:', error)
+/** Restore progress before mounting the app or starting sync. */
+export function initializeSrs(): Promise<boolean> {
+  initialization ??= (async () => {
+    if (typeof indexedDB !== 'undefined') {
+      try {
+        const disk = await openSrsPersistence(loadLegacy)
+        persistence = disk.persistence
+        state = savedState = disk.state
+        return disk.restored
+      } catch (error) {
+        // An existing IndexedDB copy may be temporarily inaccessible. Starting
+        // with empty state here could hide progress or advance the sync cursor.
+        if (hasMigratedSrs()) throw error
+        console.warn('IndexedDB unavailable for new or legacy progress:', error)
+      }
+    } else if (hasMigratedSrs()) {
+      throw new Error('IndexedDB is unavailable')
+    }
+    const legacy = loadLegacy()
+    state = savedState = legacy.state
+    return legacy.raw !== null
+  })()
+  return initialization
+}
+
+const logPersistenceError = (error: unknown) =>
+  console.error('Error saving vocabulary progress:', error)
+
+function savePending(before?: SrsState, cardId?: string): Promise<void> {
+  if (saving) return saving
+  if (savedState === state) return Promise.resolve()
+  const next = state
+  const version = clearVersion
+  if (!persistence) {
+    try {
+      localStorage.setItem(LEGACY_SRS_KEY, JSON.stringify(next))
+      savedState = next
+      savedClearVersion = version
+      return Promise.resolve()
+    } catch (error) {
+      return Promise.reject(error)
+    }
   }
-  listeners.forEach((listener) => listener())
+  // A failed write keeps the previous durable snapshot so the next attempt
+  // includes everything that did not commit.
+  saving = persistence
+    .save(
+      savedState,
+      next,
+      version !== savedClearVersion,
+      before === savedState ? cardId : undefined,
+    )
+    .then(() => {
+      savedState = next
+      savedClearVersion = version
+    })
+    .finally(() => {
+      saving = undefined
+    })
+  void saving.then(
+    () => savePending().catch(logPersistenceError),
+    () => {},
+  )
+  return saving
+}
+
+/** Wait for the local commit before acknowledging a sync cursor. */
+export async function flushSrs(): Promise<void> {
+  while (savedState !== state) await savePending()
+  await persistence?.checkGeneration()
+}
+
+/** `remote` marks merged sync results, which must not schedule another sync. */
+function setState(
+  updater: (s: SrsState) => SrsState,
+  {
+    remote = false,
+    replace = false,
+    cardId,
+  }: { remote?: boolean; replace?: boolean; cardId?: string } = {},
+) {
+  const before = state
+  const next = updater(before)
+  if (next === before) return
+  state = next
+  if (replace) clearVersion++
+  // Queue the transaction immediately so a quick reload can see its commit.
+  void savePending(before, cardId).catch(logPersistenceError)
+  for (const listener of listeners) {
+    listener()
+  }
   if (!remote) localChangeListeners.forEach((listener) => listener())
 }
 
@@ -207,8 +297,7 @@ export function subscribeLocalChanges(listener: () => void) {
 
 /**
  * Keep a log entry per answer. sync.ts turns this on while the progress belongs
- * to an account; signed-out use keeps only the daily counts, so localStorage
- * does not fill up with logs nothing will ever read.
+ * to an account; signed-out use keeps only the daily counts.
  */
 export function setReviewLogging(enabled: boolean) {
   logReviews = enabled
@@ -295,35 +384,38 @@ export function removeDeck(episodeId: number, now = Date.now()) {
 }
 
 export function rateCard(id: string, rating: Rating, now = Date.now()) {
-  setState((s) => {
-    const card = s.cards[id]
-    if (!card) return s
-    const next = { ...schedule(card, rating, now), updatedAt: now }
-    const key = dayKey(now)
-    const today = s.days[key] || { reviews: 0, learned: 0 }
-    const log: ReviewLog = {
-      id: uuid(),
-      cardId: id,
-      rating,
-      stateBefore: card.state,
-      intervalBefore: card.interval,
-      intervalAfter: next.interval,
-      reviewedAt: now,
-      day: key,
-    }
-    return {
-      ...s,
-      cards: { ...s.cards, [id]: next },
-      days: {
-        ...s.days,
-        [key]: {
-          reviews: today.reviews + 1,
-          learned: today.learned + (card.state === 'new' ? 1 : 0),
+  setState(
+    (s) => {
+      const card = s.cards[id]
+      if (!card) return s
+      const next = { ...schedule(card, rating, now), updatedAt: now }
+      const key = dayKey(now)
+      const today = s.days[key] || { reviews: 0, learned: 0 }
+      const log: ReviewLog = {
+        id: uuid(),
+        cardId: id,
+        rating,
+        stateBefore: card.state,
+        intervalBefore: card.interval,
+        intervalAfter: next.interval,
+        reviewedAt: now,
+        day: key,
+      }
+      return {
+        ...s,
+        cards: { ...s.cards, [id]: next },
+        days: {
+          ...s.days,
+          [key]: {
+            reviews: today.reviews + 1,
+            learned: today.learned + (card.state === 'new' ? 1 : 0),
+          },
         },
-      },
-      pendingLogs: logReviews ? [...s.pendingLogs, log] : s.pendingLogs,
-    }
-  })
+        pendingLogs: logReviews ? [...s.pendingLogs, log] : s.pendingLogs,
+      }
+    },
+    { cardId: id },
+  )
 }
 
 /**
@@ -332,18 +424,21 @@ export function rateCard(id: string, rating: Rating, now = Date.now()) {
  * review, so the daily counts and the review count stay as they were.
  */
 export function relearnCard(id: string, now = Date.now()) {
-  setState((s) => {
-    const card = s.cards[id]
-    if (!card || card.state === 'new') return s
-    const next = schedule(card, 'again', now)
-    return {
-      ...s,
-      cards: {
-        ...s.cards,
-        [id]: { ...next, reps: card.reps, lastReview: card.lastReview, due: now, updatedAt: now },
-      },
-    }
-  })
+  setState(
+    (s) => {
+      const card = s.cards[id]
+      if (!card || card.state === 'new') return s
+      const next = schedule(card, 'again', now)
+      return {
+        ...s,
+        cards: {
+          ...s.cards,
+          [id]: { ...next, reps: card.reps, lastReview: card.lastReview, due: now, updatedAt: now },
+        },
+      }
+    },
+    { cardId: id },
+  )
 }
 
 /** Record that a step of an episode's lesson loop is done (never for Top 1000 decks). A step already done keeps its time. */
@@ -374,17 +469,21 @@ export function updateSettings(patch: Partial<Settings>, now = Date.now()) {
 
 /** Wipe the study progress on every device of the account (settings stay). */
 export function resetProgress(now = Date.now()) {
-  setState((s) => ({
-    ...DEFAULT_STATE,
-    settings: s.settings,
-    settingsUpdatedAt: s.settingsUpdatedAt,
-    resetAt: now,
-  }))
+  setState(
+    (s) => ({
+      ...DEFAULT_STATE,
+      settings: s.settings,
+      settingsUpdatedAt: s.settingsUpdatedAt,
+      resetAt: now,
+    }),
+    { replace: true },
+  )
 }
 
 /** Forget this device's copy (sign-out, or another account signing in). Not a reset. */
 export function clearLocalProgress() {
-  setState(() => DEFAULT_STATE, { remote: true })
+  setState(() => ({ ...DEFAULT_STATE }), { remote: true, replace: true })
+  return flushSrs()
 }
 
 // ---------------------------------------------------------------------------
